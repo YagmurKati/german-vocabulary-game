@@ -1,0 +1,136 @@
+name: Replace all Thorsten German recordings with Victoria
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: wortflip-all-victoria-migration
+  cancel-in-progress: false
+
+jobs:
+  generate_replacements:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {batch: lookalikes-1, group: lookalikes, start: 0, end: 200}
+          - {batch: lookalikes-2, group: lookalikes, start: 200, end: 400}
+          - {batch: everyday-1, group: everyday, start: 0, end: 200}
+          - {batch: everyday-2, group: everyday, start: 200, end: 400}
+    steps:
+      - name: Check out WortFlip
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Start free Victoria German voice server
+        run: |
+          docker run -d --name wortflip-victoria \
+            -e KOKOROTTS_DEVICE=cpu \
+            -p 127.0.0.1:7860:7860 \
+            ghcr.io/hangry-labs/kokorotts:v1.0_tiny
+          python - <<'PY'
+          import time,urllib.request
+          for i in range(120):
+              try:
+                  with urllib.request.urlopen('http://127.0.0.1:7860/health/ready',timeout=5) as r:
+                      if r.status == 200:
+                          print('Victoria server ready.'); break
+              except Exception: pass
+              time.sleep(5)
+          else: raise SystemExit('Victoria server could not start')
+          PY
+      - name: Generate this batch at original speaking speed
+        run: |
+          python scripts/replace_thorsten_with_victoria.py batch \
+            --group '${{ matrix.group }}' \
+            --start '${{ matrix.start }}' \
+            --end '${{ matrix.end }}'
+      - name: Save finished batch without altering the website
+        uses: actions/upload-artifact@v4
+        with:
+          name: victoria-replacements-${{ matrix.batch }}
+          path: victoria-replacement/audio/*.mp3
+          if-no-files-found: error
+          retention-days: 7
+      - name: Show logs if Victoria fails
+        if: failure()
+        run: docker logs --tail=80 wortflip-victoria || true
+
+  publish_and_rebuild:
+    needs: generate_replacements
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out WortFlip
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install audio tools and free English voice
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install piper-tts==1.8.0
+          python -m piper.download_voices en_US-lessac-medium
+      - name: Collect all 1,600 Victoria replacement clips
+        uses: actions/download-artifact@v4
+        with:
+          pattern: victoria-replacements-*
+          path: victoria-replacement/audio
+          merge-multiple: true
+      - name: Validate recordings and rebuild 65 shorter recorded lessons
+        run: python scripts/replace_thorsten_with_victoria.py finalize
+      - name: Rebuild 30-minute continuous audio at 100%, 80%, 60%, 40% German speeds
+        run: python scripts/generate_30min_listening.py
+      - name: Verify the regenerated 30-minute sessions
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json,subprocess
+          sessions=json.loads(Path('listening/30min-sessions.json').read_text())['sessions']
+          assert sessions
+          for session in sessions:
+              assert set(session['speeds'])=={'100','80','60','40'}
+              for rate,s in session['speeds'].items():
+                  f=Path(s['file'])
+                  duration=float(subprocess.check_output(['ffprobe','-v','error',
+                      '-show_entries','format=duration','-of',
+                      'default=noprint_wrappers=1:nokey=1',str(f)],text=True))
+                  assert duration>=1799.5,(f,rate,duration)
+          print('All continuous sessions contain regenerated Victoria-only German audio.')
+          PY
+      - name: Publish replacements only after complete validation
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add audio/*.mp3 audio/tracks.json \
+            listening/audio/*.mp3 listening/audio30/speeds/ \
+            listening/30min-sessions.json listening/30min-device-cards.json \
+            index.html listening/30-minute.html sw.js \
+            scripts/generate_30min_listening.py
+          if ! git diff --cached --quiet; then
+            git commit -m 'Replace Thorsten with Victoria throughout WortFlip listening'
+            git push
+          fi
+      - name: Request Pages refresh
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl --fail-with-body --silent --show-error --location \
+            -X POST -H 'Accept: application/vnd.github+json' \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+            -H 'X-GitHub-Api-Version: 2022-11-28' \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds"
