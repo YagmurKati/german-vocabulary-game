@@ -1,0 +1,112 @@
+name: WortFlip CI and gated GitHub Pages deployment
+
+# CI runs on every change to main, on PRs into main, and on demand.
+# Deploy is ONLY possible from main AFTER both validation and browser tests pass.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wortflip-ci-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate JavaScript, vocabulary, JSON and assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate all inline JavaScript, sw.js, card data, JSON, MP3s and images
+        run: python3 tests/validate_repo.py
+      - name: Check Python generator syntax
+        run: python3 -m compileall -q scripts tests
+
+  browser:
+    name: Playwright end-to-end game tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Playwright test runner
+        run: npm install --no-save @playwright/test@1.58.2
+      - name: Install Chromium and OS dependencies
+        run: npx playwright install --with-deps chromium
+      - name: Start the app on a real HTTP origin
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/wortflip-ci-http.log 2>&1 &
+          curl --fail --silent --show-error --retry 30 --retry-connrefused --retry-delay 1 \
+            http://127.0.0.1:4173/ -o /dev/null
+      - name: Test flip, progress, filters, voices and 30-minute player
+        run: npx playwright test tests/wortflip.spec.cjs --browser=chromium --workers=1 --reporter=line
+      - name: Upload Playwright failure traces and screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wortflip-playwright-failures
+          path: |
+            test-results/
+            /tmp/wortflip-ci-http.log
+          if-no-files-found: ignore
+          retention-days: 7
+
+  package_site:
+    name: Package website only after tests pass
+    needs: [validate, browser]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Stage static site (exclude private tooling and workflows)
+        run: |
+          mkdir -p public
+          cp index.html sw.js manifest.webmanifest icon-192.png icon-512.png \
+             icon-maskable-512.png apple-touch-icon.png public/
+          cp -R audio images listening public/
+          cp CREDITS.md CITATION.cff RIGHTS.md public/
+          touch public/.nojekyll
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    name: Publish only if CI passed
+    needs: [validate, browser, package_site]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy validated version
+        id: deployment
+        uses: actions/deploy-pages@v4
