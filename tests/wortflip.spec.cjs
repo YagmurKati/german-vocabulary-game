@@ -26,6 +26,11 @@ test('library selection, CEFR filtering and card navigation work', async ({ page
   await page.locator('#next').click();
   await expect(page.locator('#session-count')).toContainText('2 /');
   await page.locator('#tab-lookalikes').click();
+  // The Lookalikes library defaults to the first 100 words, retaining B1 filtering.
+  // Of those first 100, 29 are B1. The entire 500-word library contains 117 B1 cards.
+  await expect(page.locator('#deck')).toHaveValue('original');
+  await expect(page.locator('#total-count')).toHaveText('29');
+  await page.locator('#deck').selectOption('all');
   await expect(page.locator('#total-count')).toHaveText('117');
 });
 
