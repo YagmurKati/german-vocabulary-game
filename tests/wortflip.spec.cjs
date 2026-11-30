@@ -1,0 +1,86 @@
+const { test, expect } = require('@playwright/test');
+
+const HOME = 'http://127.0.0.1:4173/';
+
+// A fresh isolated browser context is created for each test. In particular,
+// no test can alter another test's saved progress or audio preferences.
+test('flashcards flip, rate and remember progress after reload', async ({ page }) => {
+  await page.goto(HOME);
+  await expect(page.locator('#word')).toHaveText('organize');
+  await page.locator('#flashcard').click();
+  await expect(page.locator('#word')).toHaveText('organisieren');
+  await expect(page.locator('#example-de')).toContainText('Umzug');
+  await expect(page.locator('#known-btn')).toBeEnabled();
+  await page.locator('#known-btn').click();
+  await expect(page.locator('#known')).toHaveText('1');
+  await page.reload();
+  await expect(page.locator('#known')).toHaveText('1');
+});
+
+test('library selection, CEFR filtering and card navigation work', async ({ page }) => {
+  await page.goto(HOME);
+  await page.locator('#tab-everyday').click();
+  await expect(page.locator('#total-count')).toHaveText('800');
+  await page.locator('#cefr-level').selectOption('B1');
+  await expect(page.locator('#total-count')).toHaveText('240');
+  await page.locator('#next').click();
+  await expect(page.locator('#session-count')).toContainText('2 /');
+  await page.locator('#tab-lookalikes').click();
+  await expect(page.locator('#total-count')).toHaveText('117');
+});
+
+test('flashcards allow recorded/device voice and persist selected German pace', async ({ page }) => {
+  await page.goto(HOME);
+  await expect(page.locator('#audio-mode')).toBeVisible();
+  await page.locator('#audio-mode').selectOption('device');
+  await expect(page.locator('#device-voice-box')).toBeVisible();
+  await page.locator('#audio-mode').selectOption('recorded');
+  await expect(page.locator('#device-voice-box')).toBeHidden();
+  await page.locator('#german-speed').selectOption('0.8');
+  await page.reload();
+  await expect(page.locator('#german-speed')).toHaveValue('0.8');
+});
+
+test('one Listen screen exposes the continuous player and CEFR-filtered lessons', async ({ page }) => {
+  await page.goto(HOME);
+  await page.locator('#listen-toggle').click();
+  await expect(page.locator('#listening-screen')).toBeVisible();
+  const frame = page.frameLocator('#listen-long-iframe');
+  await expect(frame.locator('#voice-source')).toBeVisible();
+  await expect(frame.locator('#german-speed')).toBeVisible();
+  await expect(frame.locator('#german-speed option')).toHaveCount(4);
+  await expect(frame.locator('#german-device-voice')).toHaveCount(1);
+  await page.locator('#listen-by-level-details summary').click();
+  await expect(page.locator('#listen-cefr')).toBeVisible();
+  await page.locator('#listen-cefr').selectOption('B1');
+  await page.locator('#listen-progress').selectOption('all');
+  await expect(page.locator('#listen-selection-summary')).toContainText('B1');
+  await expect(page.locator('#listen-play')).toBeEnabled();
+  // Duplicate voice/rate menus should not be shown in filtered lessons.
+  await expect(page.locator('#listen-voice-source')).toBeHidden();
+  await expect(page.locator('#listen-speed')).toBeHidden();
+});
+
+test('30-minute recorded player selects MP3s for German-only speed options', async ({ page }) => {
+  await page.goto(HOME + 'listening/30-minute.html');
+  await expect(page.locator('#session')).toBeEnabled();
+  await page.locator('#voice-source').selectOption('recorded');
+  for (const speed of ['100', '80', '60', '40']) {
+    await page.locator('#german-speed').selectOption(speed);
+    await expect(page.locator('#audio')).toHaveAttribute(
+      'src', new RegExp(`/listening/audio30/speeds/${speed}/[^?]+\\.mp3`),
+    );
+  }
+  await page.locator('#voice-source').selectOption('device');
+  await expect(page.locator('#device-settings')).toBeVisible();
+  await expect(page.locator('#german-device-voice')).toHaveCount(1);
+});
+
+test('mobile viewport can access flashcards and the unified listening player', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(HOME);
+  await expect(page.locator('#flashcard')).toBeVisible();
+  await page.locator('#listen-toggle').click();
+  await expect(page.locator('#listening-screen')).toBeVisible();
+  await expect(page.frameLocator('#listen-long-iframe').locator('#german-speed')).toBeVisible();
+});
