@@ -10427,14 +10427,17 @@
   "additional_voice": {
     "id": "df_victoria",
     "source": "Free German Victoria Kokoro voice",
-    "scope": "500 additional cards and their German example sentences",
-    "existing_clips_preserved": true,
+    "scope": "All 1,300 German cards and their example sentences",
     "recorded_speed": 1.0,
     "playback_speed_options": [
-      1.0,
+      1,
       0.8,
       0.6,
       0.4
-    ]
-  }
+    ],
+    "original_thorsten_restorable_from_git_history": true
+  },
+  "recorded_german_voice": "df_victoria",
+  "all_german_voice": "df_victoria",
+  "replaced_legacy_german_clips": 1600
 }

@@ -2,7 +2,7 @@
 """Build uninterrupted WortFlip MP3 sessions for four German-only playback rates.
 
 All English prompts/examples are synthesized at the original 100% speed.
-All stored German Thorsten and Victoria MP3s remain untouched at 100%.
+All stored German Victoria MP3s remain untouched at 100%.
 For screen-locked listening, each speed is rendered as ONE continuous MP3,
 with pitch-preserving slowdown applied ONLY to German segments.
 
@@ -182,7 +182,7 @@ def main():
         'description':'Each listening session has four continuous bilingual MP3 versions; English always 100%',
         'speeds':[100,80,60,40],
         'english_speed':1.0,
-        'german_voices':'existing Thorsten and additional Victoria at original source speed',
+        'german_voices':'Victoria for all 1300 German cards at original source speed',
         'sequence':'English prompt, 2.5s pause, German answer, English example, 2.5s pause, German example',
         'sessions':sessions,
     },ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

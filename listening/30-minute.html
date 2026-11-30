@@ -41,7 +41,7 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
 <label for="session">Listening session</label>
 <select id="session" disabled><option>Loading sessions…</option></select>
 <label for="voice-source">German voice source</label>
-<select id="voice-source"><option value="recorded">Recorded MP3 · Thorsten / Victoria</option><option value="device">Phone / computer's German voice</option></select>
+<select id="voice-source"><option value="recorded">Recorded MP3 · Victoria</option><option value="device">Phone / computer's German voice</option></select>
 <label for="german-speed">German speaking speed (English always 100%)</label>
 <select id="german-speed">
  <option value="100" selected>100% · Natural speed</option>
@@ -89,7 +89,7 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
    if(hasVariants(s))return s.speeds[speed()];
    return s&&s.file?{file:s.file,seconds:s.seconds,minutes:s.minutes,legacy:true}:null;
  };
- const urlFor=info=>new URL(info.file,root).href;
+ const urlFor=info=>new URL(info.file,root).href+'?voice=victoria-all-20261130';
  function savePreference(key,value){try{localStorage.setItem(key,value);}catch(e){}}
  function setMediaSession(s){
    if(!s||!('mediaSession' in navigator)||!('MediaMetadata' in window))return;

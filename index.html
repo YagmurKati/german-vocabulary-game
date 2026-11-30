@@ -315,7 +315,7 @@ html[data-theme="dark"] #listen-toggle{background:#2f2950;color:#e8dcff;border-c
 </style>
 <details id="listen-by-level-details" class="listen-by-level-details">
 <summary>🎯 Listen by level (A1–C1), topic or review status</summary>
-<p class="listen-unified-explain">Choose words by level, topic, or learning progress. The German voice and speed selected above also apply here. In Recorded mode, German words and examples use the existing Thorsten/Victoria MP3 clips; English is spoken by your device at normal speed. Filtered lessons may pause when the phone locks.</p>
+<p class="listen-unified-explain">Choose words by level, topic, or learning progress. The German voice and speed selected above also apply here. In Recorded mode, German words and examples use the existing Victoria MP3 clips; English is spoken by your device at normal speed. Filtered lessons may pause when the phone locks.</p>
 <div class="listen-grid"><label>Collection<select id="listen-group" aria-label="Listening collection"></select></label><label>Topic / situation<select id="listen-topic" aria-label="Listening topic or situation"></select></label><label>Lesson<select id="listen-lesson" aria-label="Listening lesson"></select></label></div>
 <div class="listen-filter-row" role="group" aria-label="Choose what you need to hear">
 <label>German level<select id="listen-cefr" aria-label="Listening CEFR level"><option value="all">All levels</option><option value="A1–A2">A1–A2</option><option value="B1">B1</option><option value="B2">B2</option><option value="C1">C1</option></select></label>
@@ -689,8 +689,8 @@ function playRecorded(example=false){
  player.playbackRate=germanPlaybackSpeed();
  player.preservesPitch=true;
  recordingPlayer=player;
- const siteUrl='./'+file;
- const githubUrl=DIRECT_AUDIO_ROOT+file;
+ const siteUrl='./'+file+'?voice=victoria-all-20261130';
+ const githubUrl=DIRECT_AUDIO_ROOT+file+'?voice=victoria-all-20261130';
  function showError(err){
   if(recordingPlayer!==player)return;
   toast('Unable to play the German recording. Check your connection or saved offline audio.');
@@ -747,7 +747,7 @@ async function downloadAudioForOffline(){
   status.textContent='Downloading '+entries.length+' recordings. Use Wi-Fi; keep this page open.';
   async function worker(){
    while(index<entries.length){
-    const track=entries[index++],url=new URL('./'+track.file, location.href).href;
+    const track=entries[index++],url=new URL('./'+track.file+'?voice=victoria-all-20261130', location.href).href;
     try{
      if(!(await cache.match(url))){
       let r;
@@ -756,7 +756,7 @@ async function downloadAudioForOffline(){
        if(!r.ok)throw Error('Website audio HTTP '+r.status);
       }catch(e){
        // Same recordings; direct source bypasses a faulty Pages/service-worker response.
-       r=await fetch(DIRECT_AUDIO_ROOT+track.file);
+       r=await fetch(DIRECT_AUDIO_ROOT+track.file+'?voice=victoria-all-20261130');
        if(!r.ok)throw Error('Direct audio HTTP '+r.status);
       }
       await cache.put(url,r.clone());
@@ -926,7 +926,7 @@ window.addEventListener('appinstalled', () => {
  }
  function updateSharedVoiceSummary(){
    const p=sharedGermanPrefs();
-   const label=p.source==='recorded'?'Thorsten/Victoria recorded German MP3 clips':'your phone/computer German voice';
+   const label=p.source==='recorded'?'Victoria recorded German MP3 clips':'your phone/computer German voice';
    L('listen-shared-settings-note').textContent=`German: ${label} · ${Math.round(p.rate*100)}% · English: device speech 100%. Settings are shared with the 30-minute player above.`;
  }
  const state={session:0,device:false,paused:false,playing:false,card:0,step:0,pending:null,timer:null,wait:null,recorded:false,activeItems:[]};
@@ -1055,7 +1055,7 @@ window.addEventListener('appinstalled', () => {
  function recordedGermanFile(group,index,isExample){
    const prefixes={lookalikes:['l','y'],everyday:['e','x'],nouns:['n','z'],speaking:['s','t'],verbs:['v','w']};
    const two=prefixes[group];if(!two)return null;
-   return './audio/'+two[isExample?1:0]+String(index).padStart(3,'0')+'.mp3';
+   return './audio/'+two[isExample?1:0]+String(index).padStart(3,'0')+'.mp3?voice=victoria-all-20261130';
  }
  function speakRecordedGerman(group,index,isExample,session){
    return new Promise(resolve=>{
@@ -1089,7 +1089,7 @@ window.addEventListener('appinstalled', () => {
    setPlayState();const session=state.session;
    player.removeAttribute('src');player.load();
    setStatus(fromFallback?'Recording unavailable; using device speech.':
-     `Playing ${selected.length} selected cards: German ${useGermanRecordings?'Thorsten/Victoria recordings':'device voice'} ${Math.round(sharedGermanPrefs().rate*100)}%, English device voice 100%. Keep the screen awake.`);
+     `Playing ${selected.length} selected cards: German ${useGermanRecordings?'Victoria recordings':'device voice'} ${Math.round(sharedGermanPrefs().rate*100)}%, English device voice 100%. Keep the screen awake.`);
    for(let j=0;j<selected.length;j++){
      if(session!==state.session)break;
      state.card=j;
@@ -1117,7 +1117,7 @@ window.addEventListener('appinstalled', () => {
    if(!canPlayRecording(lesson)){playDevice();return;}
    stop();state.recorded=true;state.playing=true;setPlayState();
    const session=state.session;
-   const url='./'+lesson.file;
+   const url='./'+lesson.file+'?voice=victoria-all-20261130';
    player.onerror=()=>{if(session!==state.session)return;player.onerror=null;playDevice(true);};
    player.onloadedmetadata=()=>{if(session!==state.session)return;L('listen-download').href=url;L('listen-download').hidden=false;};
    player.src=url;player.playbackRate=1;
