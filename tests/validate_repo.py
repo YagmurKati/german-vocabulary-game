@@ -251,9 +251,23 @@ def validate_images(html: str) -> None:
     expected = set(GROUPS)
     expect(expected.issubset(pictures), f"Missing illustration groups: {expected - set(pictures)}")
     for group, mapping in pictures.items():
-        if group not in GROUPS:
+        # wortflip-bonus-picture-validator-v1: support separately installed bonus decks.
+        if group not in GROUPS and group not in ('post','chapter8','chapter9'):
             error(f"Unknown picture group: {group}")
             continue
+        if group not in GROUPS:
+            if not isinstance(mapping,dict):
+                error(f'Malformed picture mapping for {group}')
+                continue
+            data = read_json(ROOT / f'data/{group}-cards.json')
+            if not isinstance(data, dict) or not isinstance(data.get('cards'), list):
+                error(f"Missing data for picture group {group}")
+                continue
+            upper = len(data['cards'])
+            expect(len(mapping) == upper, f'{group}: every card must have an illustration')
+            expect(set(mapping) == {str(j) for j in range(upper)}, f'{group}: picture index mapping is incomplete')
+        else:
+            upper = GROUPS[group][1]
         if not isinstance(mapping, dict):
             error(f"Malformed picture mapping for {group}")
             continue
@@ -263,7 +277,7 @@ def validate_images(html: str) -> None:
             except (TypeError, ValueError):
                 error(f"Invalid illustration card index {group}.{key}")
                 continue
-            if not (0 <= index < GROUPS[group][1]):
+            if not (0 <= index < upper):
                 error(f"Image index out of bounds: {group}[{index}]")
             if not isinstance(stem, str) or not re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]*", stem):
                 error(f"Unsafe image ID {group}.{key}: {stem!r}")

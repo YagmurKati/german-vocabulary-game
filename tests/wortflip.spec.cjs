@@ -143,3 +143,24 @@ test('mobile viewport can access flashcards and the unified listening player', a
    await page.locator('#bonus-topic').selectOption('Homework: asking politely');
    await expect(page.locator('#total-count')).toHaveText('4');
  });
+// wortflip-bonus-pictures-playwright-v1
+ test('bonus flashcards display topic pictures after the German answer', async ({page}) => {
+   await page.goto(HOME);
+   for (const [tab, stem] of [['post','bonus-post-000'], ['chapter8','bonus-chapter8-000']]) {
+     await page.locator('#tab-' + tab).click();
+     await expect(page.locator('#picture-toggle')).toBeChecked();
+     await page.locator('#flashcard').click();
+     const picture = page.locator('#word-picture');
+     await expect(page.locator('#word-picture-frame')).toBeVisible();
+     await expect(picture).toHaveAttribute('src', './images/' + stem + '.webp');
+     await expect.poll(async () => picture.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+   }
+   const hasChapter9 = await page.evaluate(() => typeof WORD_PICTURES !== 'undefined' && !!WORD_PICTURES.chapter9);
+   if (hasChapter9) {
+     await page.locator('#tab-chapter9').click();
+     await page.locator('#flashcard').click();
+     await expect(page.locator('#word-picture')).toHaveAttribute('src','./images/bonus-chapter9-000.webp');
+     await expect(page.locator('#word-picture-frame')).toBeVisible();
+   }
+ });
+
