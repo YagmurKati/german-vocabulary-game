@@ -89,3 +89,35 @@ test('mobile viewport can access flashcards and the unified listening player', a
   await expect(page.locator('#listening-screen')).toBeVisible();
   await expect(page.frameLocator('#listen-long-iframe').locator('#german-speed')).toBeVisible();
 });
+
+// wortflip-bonus-victoria-playwright-v1
+ test('Post & Pakete bonus flashcards flip and use Victoria word/example clips', async ({page}) => {
+   await page.goto(HOME);
+   await page.locator('#tab-post').click();
+   await expect(page.locator('#total-count')).toHaveText('32');
+   await expect(page.locator('#word')).toHaveText('shipment / parcel');
+   await page.locator('#flashcard').click();
+   await expect(page.locator('#word')).toHaveText('die Sendung');
+   await expect(page.locator('#example-de')).toContainText('Meine Sendung kommt heute an.');
+   await page.locator('#sound').click();
+   await expect.poll(async () => page.evaluate(() => typeof recordingPlayer !== 'undefined' && recordingPlayer ? new URL(recordingPlayer.src).pathname : '')).toContain('/audio/bonus/post/word-000.mp3');
+   await page.locator('#example-audio-btn').click();
+   await expect.poll(async () => page.evaluate(() => typeof recordingPlayer !== 'undefined' && recordingPlayer ? new URL(recordingPlayer.src).pathname : '')).toContain('/audio/bonus/post/example-000.mp3');
+ });
+
+ test('Chapter 8 vocabulary supports topics, CEFR and retained rating IDs', async ({page}) => {
+   await page.goto(HOME);
+   await page.locator('#tab-chapter8').click();
+   await expect(page.locator('#total-count')).toHaveText('113');
+   await expect(page.locator('#word')).toHaveText('stay fit and healthy');
+   await page.locator('#flashcard').click();
+   await expect(page.locator('#word')).toHaveText('fit und gesund bleiben');
+   await expect(page.locator('#example-de')).toContainText('im Winter fit und gesund bleiben');
+   await page.locator('#known-btn').click();
+   await expect(page.locator('#known')).toHaveText('1');
+   await page.reload();
+   await page.locator('#tab-chapter8').click();
+   await expect(page.locator('#known')).toHaveText('1');
+   await page.locator('#bonus-topic').selectOption('At the hospital');
+   await expect(page.locator('#total-count')).toHaveText('22');
+ });

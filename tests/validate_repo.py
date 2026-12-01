@@ -381,6 +381,54 @@ def validate_pwa() -> None:
                 check_file(local_file(rel), "service-worker pre-cache file")
 
 
+# wortflip-bonus-victoria-validator-v1
+BONUS_EXPECTED = {'post': ('POST_CARDS', 32), 'chapter8': ('CHAPTER8_CARDS', 113)}
+
+def validate_bonus_victoria(html: str) -> None:
+    manifest = read_json(ROOT / 'audio/tracks.json')
+    if not isinstance(manifest, dict):
+        return
+    collections = manifest.get('bonus_collections')
+    if not isinstance(collections, dict):
+        error('Victoria bonus audio collections are missing')
+        return
+    total = 0
+    for deck, (constant, count) in BONUS_EXPECTED.items():
+        data = read_json(ROOT / f'data/{deck}-cards.json')
+        embedded = js_json_constant(html, constant)
+        if not isinstance(data, dict) or not isinstance(data.get('cards'), list):
+            error(f'{deck}: missing bonus card data')
+            continue
+        cards = data['cards']
+        expect(len(cards) == count, f'{deck}: expected {count} bonus cards')
+        expect(embedded == cards, f'{deck}: flashcard data differs from source JSON')
+        normalized = []
+        for i, card in enumerate(cards):
+            if not isinstance(card, dict):
+                error(f'{deck}[{i}]: not a flashcard')
+                continue
+            for field in ('de','en','example','exampleEn','topic','type','cefr'):
+                if not isinstance(card.get(field), str) or not card[field].strip():
+                    error(f'{deck}[{i}]: missing {field}')
+            if card.get('cefr') not in LEVELS:
+                error(f'{deck}[{i}]: unknown CEFR level')
+            normalized.append(str(card.get('de','')).casefold().strip())
+        expect(len(normalized) == len(set(normalized)), f'{deck}: duplicate German card text')
+        for example in (False, True):
+            name = f'{deck}_{"examples" if example else "words"}'
+            rows = collections.get(name)
+            if not isinstance(rows, list) or len(rows) != len(cards):
+                error(f'{name}: incorrect recorded audio manifest')
+                continue
+            for i, card in enumerate(cards):
+                expected = f'audio/bonus/{deck}/{"example" if example else "word"}-{i:03d}.mp3'
+                entry = rows[i]
+                if not isinstance(entry, dict) or entry.get('file') != expected or entry.get('text') != card['example' if example else 'de']:
+                    error(f'{name}[{i}]: recorded file or text mismatch')
+                check_mp3(ROOT / expected)
+                total += 1
+    print(f'Victoria bonus cards validated: 145 cards; {total} word/example audio files.')
+
 def main() -> int:
     if not (ROOT / "index.html").is_file():
         error("Run the validator in the WortFlip repository checkout")
@@ -389,6 +437,7 @@ def main() -> int:
     html = (ROOT / "index.html").read_text(encoding="utf-8") if (ROOT / "index.html").exists() else ""
     cards = validate_vocabulary(html)
     validate_audio_manifest(cards)
+    validate_bonus_victoria(html)
     validate_images(html)
     validate_lessons(cards)
     validate_sessions(cards)

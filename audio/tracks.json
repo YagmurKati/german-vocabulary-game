@@ -10439,5 +10439,1185 @@
   },
   "recorded_german_voice": "df_victoria",
   "all_german_voice": "df_victoria",
-  "replaced_legacy_german_clips": 1600
+  "replaced_legacy_german_clips": 1600,
+  "bonus_collections": {
+    "post_words": [
+      {
+        "text": "die Sendung",
+        "file": "audio/bonus/post/word-000.mp3"
+      },
+      {
+        "text": "die Sendungsnummer",
+        "file": "audio/bonus/post/word-001.mp3"
+      },
+      {
+        "text": "die Sendungsverfolgung",
+        "file": "audio/bonus/post/word-002.mp3"
+      },
+      {
+        "text": "unterwegs sein",
+        "file": "audio/bonus/post/word-003.mp3"
+      },
+      {
+        "text": "elektronisch angekündigt",
+        "file": "audio/bonus/post/word-004.mp3"
+      },
+      {
+        "text": "in der Region angekommen",
+        "file": "audio/bonus/post/word-005.mp3"
+      },
+      {
+        "text": "voraussichtlich",
+        "file": "audio/bonus/post/word-006.mp3"
+      },
+      {
+        "text": "zugestellt",
+        "file": "audio/bonus/post/word-007.mp3"
+      },
+      {
+        "text": "die Lieferadresse",
+        "file": "audio/bonus/post/word-008.mp3"
+      },
+      {
+        "text": "der Empfänger / die Empfängerin",
+        "file": "audio/bonus/post/word-009.mp3"
+      },
+      {
+        "text": "der Ablageort",
+        "file": "audio/bonus/post/word-010.mp3"
+      },
+      {
+        "text": "die Zustellbenachrichtigung",
+        "file": "audio/bonus/post/word-011.mp3"
+      },
+      {
+        "text": "der Zustellhinweis",
+        "file": "audio/bonus/post/word-012.mp3"
+      },
+      {
+        "text": "beim Nachbarn abgeben",
+        "file": "audio/bonus/post/word-013.mp3"
+      },
+      {
+        "text": "der Briefkasten",
+        "file": "audio/bonus/post/word-014.mp3"
+      },
+      {
+        "text": "die Postleitzahl",
+        "file": "audio/bonus/post/word-015.mp3"
+      },
+      {
+        "text": "die Packstation",
+        "file": "audio/bonus/post/word-016.mp3"
+      },
+      {
+        "text": "der Paketshop",
+        "file": "audio/bonus/post/word-017.mp3"
+      },
+      {
+        "text": "der Abholort",
+        "file": "audio/bonus/post/word-018.mp3"
+      },
+      {
+        "text": "ein Paket abholen",
+        "file": "audio/bonus/post/word-019.mp3"
+      },
+      {
+        "text": "ein Paket umleiten",
+        "file": "audio/bonus/post/word-020.mp3"
+      },
+      {
+        "text": "den Liefertag ändern",
+        "file": "audio/bonus/post/word-021.mp3"
+      },
+      {
+        "text": "eine Abholung buchen",
+        "file": "audio/bonus/post/word-022.mp3"
+      },
+      {
+        "text": "eine Lieferung verpassen",
+        "file": "audio/bonus/post/word-023.mp3"
+      },
+      {
+        "text": "das Paket / das Päckchen",
+        "file": "audio/bonus/post/word-024.mp3"
+      },
+      {
+        "text": "ein Paket verschicken",
+        "file": "audio/bonus/post/word-025.mp3"
+      },
+      {
+        "text": "ein Paket abgeben",
+        "file": "audio/bonus/post/word-026.mp3"
+      },
+      {
+        "text": "online frankieren",
+        "file": "audio/bonus/post/word-027.mp3"
+      },
+      {
+        "text": "die Versandmarke",
+        "file": "audio/bonus/post/word-028.mp3"
+      },
+      {
+        "text": "ein Paket richtig verpacken",
+        "file": "audio/bonus/post/word-029.mp3"
+      },
+      {
+        "text": "die Retoure / die Rücksendung",
+        "file": "audio/bonus/post/word-030.mp3"
+      },
+      {
+        "text": "das Rücksendeetikett",
+        "file": "audio/bonus/post/word-031.mp3"
+      }
+    ],
+    "post_examples": [
+      {
+        "text": "Meine Sendung kommt heute an.",
+        "file": "audio/bonus/post/example-000.mp3"
+      },
+      {
+        "text": "Kannst du mir die Sendungsnummer schicken?",
+        "file": "audio/bonus/post/example-001.mp3"
+      },
+      {
+        "text": "In der Sendungsverfolgung steht, dass das Paket unterwegs ist.",
+        "file": "audio/bonus/post/example-002.mp3"
+      },
+      {
+        "text": "Mein Paket ist schon unterwegs.",
+        "file": "audio/bonus/post/example-003.mp3"
+      },
+      {
+        "text": "Die Sendung wurde elektronisch angekündigt, aber noch nicht abgegeben.",
+        "file": "audio/bonus/post/example-004.mp3"
+      },
+      {
+        "text": "Mein Paket ist schon in der Region angekommen.",
+        "file": "audio/bonus/post/example-005.mp3"
+      },
+      {
+        "text": "Das Paket kommt voraussichtlich morgen.",
+        "file": "audio/bonus/post/example-006.mp3"
+      },
+      {
+        "text": "Laut Sendungsverfolgung wurde das Paket zugestellt.",
+        "file": "audio/bonus/post/example-007.mp3"
+      },
+      {
+        "text": "Ich muss die Lieferadresse ändern.",
+        "file": "audio/bonus/post/example-008.mp3"
+      },
+      {
+        "text": "Der Empfänger muss das Paket nicht persönlich annehmen.",
+        "file": "audio/bonus/post/example-009.mp3"
+      },
+      {
+        "text": "Ich habe die Garage als Ablageort angegeben.",
+        "file": "audio/bonus/post/example-010.mp3"
+      },
+      {
+        "text": "Ich habe eine Zustellbenachrichtigung per E-Mail bekommen.",
+        "file": "audio/bonus/post/example-011.mp3"
+      },
+      {
+        "text": "Im Zustellhinweis steht, dass der Fahrer klingeln soll.",
+        "file": "audio/bonus/post/example-012.mp3"
+      },
+      {
+        "text": "Kann der Bote das Paket beim Nachbarn abgeben?",
+        "file": "audio/bonus/post/example-013.mp3"
+      },
+      {
+        "text": "Die Benachrichtigung lag in meinem Briefkasten.",
+        "file": "audio/bonus/post/example-014.mp3"
+      },
+      {
+        "text": "Welche Postleitzahl muss ich eingeben?",
+        "file": "audio/bonus/post/example-015.mp3"
+      },
+      {
+        "text": "Ich lasse das Paket an eine Packstation liefern.",
+        "file": "audio/bonus/post/example-016.mp3"
+      },
+      {
+        "text": "Ich hole das Paket im Paketshop ab.",
+        "file": "audio/bonus/post/example-017.mp3"
+      },
+      {
+        "text": "Ich möchte einen anderen Abholort wählen.",
+        "file": "audio/bonus/post/example-018.mp3"
+      },
+      {
+        "text": "Ich muss mein Paket heute noch abholen.",
+        "file": "audio/bonus/post/example-019.mp3"
+      },
+      {
+        "text": "Kann ich das Paket an eine Packstation umleiten?",
+        "file": "audio/bonus/post/example-020.mp3"
+      },
+      {
+        "text": "Ich möchte den Liefertag auf Freitag ändern.",
+        "file": "audio/bonus/post/example-021.mp3"
+      },
+      {
+        "text": "Kann ich die Abholung für morgen buchen?",
+        "file": "audio/bonus/post/example-022.mp3"
+      },
+      {
+        "text": "Ich habe die Lieferung verpasst, weil ich nicht zu Hause war.",
+        "file": "audio/bonus/post/example-023.mp3"
+      },
+      {
+        "text": "Ich möchte dieses Päckchen nach Hamburg schicken.",
+        "file": "audio/bonus/post/example-024.mp3"
+      },
+      {
+        "text": "Ich will meiner Schwester ein Paket verschicken.",
+        "file": "audio/bonus/post/example-025.mp3"
+      },
+      {
+        "text": "Wo kann ich das Paket abgeben?",
+        "file": "audio/bonus/post/example-026.mp3"
+      },
+      {
+        "text": "Ich möchte mein Paket online frankieren.",
+        "file": "audio/bonus/post/example-027.mp3"
+      },
+      {
+        "text": "Ich habe die Versandmarke ausgedruckt.",
+        "file": "audio/bonus/post/example-028.mp3"
+      },
+      {
+        "text": "Ich muss das Glas gut verpacken, damit es nicht kaputtgeht.",
+        "file": "audio/bonus/post/example-029.mp3"
+      },
+      {
+        "text": "Ich habe die Retoure gestern abgeschickt.",
+        "file": "audio/bonus/post/example-030.mp3"
+      },
+      {
+        "text": "Wo finde ich das Rücksendeetikett?",
+        "file": "audio/bonus/post/example-031.mp3"
+      }
+    ],
+    "chapter8_words": [
+      {
+        "text": "fit und gesund bleiben",
+        "file": "audio/bonus/chapter8/word-000.mp3"
+      },
+      {
+        "text": "die Gymnastik",
+        "file": "audio/bonus/chapter8/word-001.mp3"
+      },
+      {
+        "text": "sich anstrengen",
+        "file": "audio/bonus/chapter8/word-002.mp3"
+      },
+      {
+        "text": "das Gehirn",
+        "file": "audio/bonus/chapter8/word-003.mp3"
+      },
+      {
+        "text": "der Geist",
+        "file": "audio/bonus/chapter8/word-004.mp3"
+      },
+      {
+        "text": "jemandem zu etwas raten",
+        "file": "audio/bonus/chapter8/word-005.mp3"
+      },
+      {
+        "text": "kühlen",
+        "file": "audio/bonus/chapter8/word-006.mp3"
+      },
+      {
+        "text": "sich eincremen",
+        "file": "audio/bonus/chapter8/word-007.mp3"
+      },
+      {
+        "text": "der Schatten",
+        "file": "audio/bonus/chapter8/word-008.mp3"
+      },
+      {
+        "text": "die Flüssigkeit",
+        "file": "audio/bonus/chapter8/word-009.mp3"
+      },
+      {
+        "text": "die Hauptmahlzeit",
+        "file": "audio/bonus/chapter8/word-010.mp3"
+      },
+      {
+        "text": "der Knödel",
+        "file": "audio/bonus/chapter8/word-011.mp3"
+      },
+      {
+        "text": "der Pfannkuchen",
+        "file": "audio/bonus/chapter8/word-012.mp3"
+      },
+      {
+        "text": "der Schweinebraten",
+        "file": "audio/bonus/chapter8/word-013.mp3"
+      },
+      {
+        "text": "das Steak",
+        "file": "audio/bonus/chapter8/word-014.mp3"
+      },
+      {
+        "text": "roh",
+        "file": "audio/bonus/chapter8/word-015.mp3"
+      },
+      {
+        "text": "blutig",
+        "file": "audio/bonus/chapter8/word-016.mp3"
+      },
+      {
+        "text": "essbar",
+        "file": "audio/bonus/chapter8/word-017.mp3"
+      },
+      {
+        "text": "eiskalt",
+        "file": "audio/bonus/chapter8/word-018.mp3"
+      },
+      {
+        "text": "atmen",
+        "file": "audio/bonus/chapter8/word-019.mp3"
+      },
+      {
+        "text": "blass",
+        "file": "audio/bonus/chapter8/word-020.mp3"
+      },
+      {
+        "text": "schwindelig",
+        "file": "audio/bonus/chapter8/word-021.mp3"
+      },
+      {
+        "text": "die Brust",
+        "file": "audio/bonus/chapter8/word-022.mp3"
+      },
+      {
+        "text": "die Schulter",
+        "file": "audio/bonus/chapter8/word-023.mp3"
+      },
+      {
+        "text": "an etwas leiden",
+        "file": "audio/bonus/chapter8/word-024.mp3"
+      },
+      {
+        "text": "die Heilung",
+        "file": "audio/bonus/chapter8/word-025.mp3"
+      },
+      {
+        "text": "die Medizin",
+        "file": "audio/bonus/chapter8/word-026.mp3"
+      },
+      {
+        "text": "das Schmerzmittel",
+        "file": "audio/bonus/chapter8/word-027.mp3"
+      },
+      {
+        "text": "Medikamente einnehmen",
+        "file": "audio/bonus/chapter8/word-028.mp3"
+      },
+      {
+        "text": "auflösen",
+        "file": "audio/bonus/chapter8/word-029.mp3"
+      },
+      {
+        "text": "verschreiben",
+        "file": "audio/bonus/chapter8/word-030.mp3"
+      },
+      {
+        "text": "jemanden krankschreiben",
+        "file": "audio/bonus/chapter8/word-031.mp3"
+      },
+      {
+        "text": "der Krankenwagen",
+        "file": "audio/bonus/chapter8/word-032.mp3"
+      },
+      {
+        "text": "die Notaufnahme",
+        "file": "audio/bonus/chapter8/word-033.mp3"
+      },
+      {
+        "text": "die Versichertenkarte",
+        "file": "audio/bonus/chapter8/word-034.mp3"
+      },
+      {
+        "text": "der Klinikaufenthalt",
+        "file": "audio/bonus/chapter8/word-035.mp3"
+      },
+      {
+        "text": "die Entlassung",
+        "file": "audio/bonus/chapter8/word-036.mp3"
+      },
+      {
+        "text": "die Besuchszeit",
+        "file": "audio/bonus/chapter8/word-037.mp3"
+      },
+      {
+        "text": "der Haupteingang",
+        "file": "audio/bonus/chapter8/word-038.mp3"
+      },
+      {
+        "text": "der Notausgang",
+        "file": "audio/bonus/chapter8/word-039.mp3"
+      },
+      {
+        "text": "der Notruf",
+        "file": "audio/bonus/chapter8/word-040.mp3"
+      },
+      {
+        "text": "der Pfleger",
+        "file": "audio/bonus/chapter8/word-041.mp3"
+      },
+      {
+        "text": "zur Verfügung stehen",
+        "file": "audio/bonus/chapter8/word-042.mp3"
+      },
+      {
+        "text": "aufbewahren",
+        "file": "audio/bonus/chapter8/word-043.mp3"
+      },
+      {
+        "text": "untersagt sein",
+        "file": "audio/bonus/chapter8/word-044.mp3"
+      },
+      {
+        "text": "vor etwas warnen",
+        "file": "audio/bonus/chapter8/word-045.mp3"
+      },
+      {
+        "text": "zuständig sein für",
+        "file": "audio/bonus/chapter8/word-046.mp3"
+      },
+      {
+        "text": "der Bademantel",
+        "file": "audio/bonus/chapter8/word-047.mp3"
+      },
+      {
+        "text": "der Hausschuh",
+        "file": "audio/bonus/chapter8/word-048.mp3"
+      },
+      {
+        "text": "der Schlafanzug",
+        "file": "audio/bonus/chapter8/word-049.mp3"
+      },
+      {
+        "text": "die Zahnbürste",
+        "file": "audio/bonus/chapter8/word-050.mp3"
+      },
+      {
+        "text": "die Zahnpasta",
+        "file": "audio/bonus/chapter8/word-051.mp3"
+      },
+      {
+        "text": "sich kämmen",
+        "file": "audio/bonus/chapter8/word-052.mp3"
+      },
+      {
+        "text": "die Drogerie",
+        "file": "audio/bonus/chapter8/word-053.mp3"
+      },
+      {
+        "text": "der Alarmknopf",
+        "file": "audio/bonus/chapter8/word-054.mp3"
+      },
+      {
+        "text": "der Apparat",
+        "file": "audio/bonus/chapter8/word-055.mp3"
+      },
+      {
+        "text": "die Bedienungsanleitung",
+        "file": "audio/bonus/chapter8/word-056.mp3"
+      },
+      {
+        "text": "die Chipkarte",
+        "file": "audio/bonus/chapter8/word-057.mp3"
+      },
+      {
+        "text": "die Fernbedienung",
+        "file": "audio/bonus/chapter8/word-058.mp3"
+      },
+      {
+        "text": "das Festnetz",
+        "file": "audio/bonus/chapter8/word-059.mp3"
+      },
+      {
+        "text": "der Klang",
+        "file": "audio/bonus/chapter8/word-060.mp3"
+      },
+      {
+        "text": "der Jazz",
+        "file": "audio/bonus/chapter8/word-061.mp3"
+      },
+      {
+        "text": "die Klassik",
+        "file": "audio/bonus/chapter8/word-062.mp3"
+      },
+      {
+        "text": "klassisch",
+        "file": "audio/bonus/chapter8/word-063.mp3"
+      },
+      {
+        "text": "das Stück",
+        "file": "audio/bonus/chapter8/word-064.mp3"
+      },
+      {
+        "text": "beruhigend",
+        "file": "audio/bonus/chapter8/word-065.mp3"
+      },
+      {
+        "text": "die Wirkung",
+        "file": "audio/bonus/chapter8/word-066.mp3"
+      },
+      {
+        "text": "empfinden",
+        "file": "audio/bonus/chapter8/word-067.mp3"
+      },
+      {
+        "text": "spüren",
+        "file": "audio/bonus/chapter8/word-068.mp3"
+      },
+      {
+        "text": "die Forscherin",
+        "file": "audio/bonus/chapter8/word-069.mp3"
+      },
+      {
+        "text": "feierlich",
+        "file": "audio/bonus/chapter8/word-070.mp3"
+      },
+      {
+        "text": "barrierearm",
+        "file": "audio/bonus/chapter8/word-071.mp3"
+      },
+      {
+        "text": "familienfreundlich",
+        "file": "audio/bonus/chapter8/word-072.mp3"
+      },
+      {
+        "text": "fantasievoll",
+        "file": "audio/bonus/chapter8/word-073.mp3"
+      },
+      {
+        "text": "geeignet für",
+        "file": "audio/bonus/chapter8/word-074.mp3"
+      },
+      {
+        "text": "interaktiv",
+        "file": "audio/bonus/chapter8/word-075.mp3"
+      },
+      {
+        "text": "ungewöhnlich",
+        "file": "audio/bonus/chapter8/word-076.mp3"
+      },
+      {
+        "text": "sich wundern über",
+        "file": "audio/bonus/chapter8/word-077.mp3"
+      },
+      {
+        "text": "alltäglich",
+        "file": "audio/bonus/chapter8/word-078.mp3"
+      },
+      {
+        "text": "ausreichend",
+        "file": "audio/bonus/chapter8/word-079.mp3"
+      },
+      {
+        "text": "die Beerdigung",
+        "file": "audio/bonus/chapter8/word-080.mp3"
+      },
+      {
+        "text": "betragen",
+        "file": "audio/bonus/chapter8/word-081.mp3"
+      },
+      {
+        "text": "bisher",
+        "file": "audio/bonus/chapter8/word-082.mp3"
+      },
+      {
+        "text": "nicht zu brauchen",
+        "file": "audio/bonus/chapter8/word-083.mp3"
+      },
+      {
+        "text": "einigermaßen",
+        "file": "audio/bonus/chapter8/word-084.mp3"
+      },
+      {
+        "text": "einschließlich",
+        "file": "audio/bonus/chapter8/word-085.mp3"
+      },
+      {
+        "text": "vermutlich",
+        "file": "audio/bonus/chapter8/word-086.mp3"
+      },
+      {
+        "text": "gelangen",
+        "file": "audio/bonus/chapter8/word-087.mp3"
+      },
+      {
+        "text": "glatt",
+        "file": "audio/bonus/chapter8/word-088.mp3"
+      },
+      {
+        "text": "grundsätzlich",
+        "file": "audio/bonus/chapter8/word-089.mp3"
+      },
+      {
+        "text": "kleben",
+        "file": "audio/bonus/chapter8/word-090.mp3"
+      },
+      {
+        "text": "das Rätsel",
+        "file": "audio/bonus/chapter8/word-091.mp3"
+      },
+      {
+        "text": "auf eine Lösung kommen",
+        "file": "audio/bonus/chapter8/word-092.mp3"
+      },
+      {
+        "text": "durch den Kopf gehen",
+        "file": "audio/bonus/chapter8/word-093.mp3"
+      },
+      {
+        "text": "mithilfe von",
+        "file": "audio/bonus/chapter8/word-094.mp3"
+      },
+      {
+        "text": "der Moderator",
+        "file": "audio/bonus/chapter8/word-095.mp3"
+      },
+      {
+        "text": "die Motivation",
+        "file": "audio/bonus/chapter8/word-096.mp3"
+      },
+      {
+        "text": "motiviert",
+        "file": "audio/bonus/chapter8/word-097.mp3"
+      },
+      {
+        "text": "die Nachfrage",
+        "file": "audio/bonus/chapter8/word-098.mp3"
+      },
+      {
+        "text": "obere",
+        "file": "audio/bonus/chapter8/word-099.mp3"
+      },
+      {
+        "text": "die Reklame",
+        "file": "audio/bonus/chapter8/word-100.mp3"
+      },
+      {
+        "text": "der Rest",
+        "file": "audio/bonus/chapter8/word-101.mp3"
+      },
+      {
+        "text": "Rücksicht nehmen auf",
+        "file": "audio/bonus/chapter8/word-102.mp3"
+      },
+      {
+        "text": "zur Seite gehen",
+        "file": "audio/bonus/chapter8/word-103.mp3"
+      },
+      {
+        "text": "sichtbar",
+        "file": "audio/bonus/chapter8/word-104.mp3"
+      },
+      {
+        "text": "sinken",
+        "file": "audio/bonus/chapter8/word-105.mp3"
+      },
+      {
+        "text": "überprüfen",
+        "file": "audio/bonus/chapter8/word-106.mp3"
+      },
+      {
+        "text": "einerseits ... andererseits",
+        "file": "audio/bonus/chapter8/word-107.mp3"
+      },
+      {
+        "text": "entweder ... oder",
+        "file": "audio/bonus/chapter8/word-108.mp3"
+      },
+      {
+        "text": "nicht nur ... sondern auch",
+        "file": "audio/bonus/chapter8/word-109.mp3"
+      },
+      {
+        "text": "sowohl ... als auch",
+        "file": "audio/bonus/chapter8/word-110.mp3"
+      },
+      {
+        "text": "weder ... noch",
+        "file": "audio/bonus/chapter8/word-111.mp3"
+      },
+      {
+        "text": "zwar ... aber",
+        "file": "audio/bonus/chapter8/word-112.mp3"
+      }
+    ],
+    "chapter8_examples": [
+      {
+        "text": "Ich möchte auch im Winter fit und gesund bleiben.",
+        "file": "audio/bonus/chapter8/example-000.mp3"
+      },
+      {
+        "text": "Ich mache morgens zehn Minuten Gymnastik.",
+        "file": "audio/bonus/chapter8/example-001.mp3"
+      },
+      {
+        "text": "Ich muss mich mehr anstrengen, um Deutsch zu sprechen.",
+        "file": "audio/bonus/chapter8/example-002.mp3"
+      },
+      {
+        "text": "Nach der Arbeit braucht mein Gehirn eine Pause.",
+        "file": "audio/bonus/chapter8/example-003.mp3"
+      },
+      {
+        "text": "Spazierengehen ist gut für Körper und Geist.",
+        "file": "audio/bonus/chapter8/example-004.mp3"
+      },
+      {
+        "text": "Ich rate dir, regelmäßig Pausen zu machen.",
+        "file": "audio/bonus/chapter8/example-005.mp3"
+      },
+      {
+        "text": "Du solltest die Schwellung vorsichtig kühlen.",
+        "file": "audio/bonus/chapter8/example-006.mp3"
+      },
+      {
+        "text": "Ich creme meine Hände nach dem Waschen ein.",
+        "file": "audio/bonus/chapter8/example-007.mp3"
+      },
+      {
+        "text": "Im Sommer sitze ich lieber im Schatten.",
+        "file": "audio/bonus/chapter8/example-008.mp3"
+      },
+      {
+        "text": "Du solltest über den Tag genug Flüssigkeit trinken.",
+        "file": "audio/bonus/chapter8/example-009.mp3"
+      },
+      {
+        "text": "Meine Hauptmahlzeit esse ich meistens am Abend.",
+        "file": "audio/bonus/chapter8/example-010.mp3"
+      },
+      {
+        "text": "Zum Mittagessen gibt es Knödel mit Soße.",
+        "file": "audio/bonus/chapter8/example-011.mp3"
+      },
+      {
+        "text": "Am Wochenende mache ich gern Pfannkuchen.",
+        "file": "audio/bonus/chapter8/example-012.mp3"
+      },
+      {
+        "text": "Auf der Speisekarte steht Schweinebraten.",
+        "file": "audio/bonus/chapter8/example-013.mp3"
+      },
+      {
+        "text": "Ich hätte gern ein Steak mit Gemüse.",
+        "file": "audio/bonus/chapter8/example-014.mp3"
+      },
+      {
+        "text": "Ich esse lieber gekochtes als rohes Gemüse.",
+        "file": "audio/bonus/chapter8/example-015.mp3"
+      },
+      {
+        "text": "Ich möchte mein Steak nicht blutig.",
+        "file": "audio/bonus/chapter8/example-016.mp3"
+      },
+      {
+        "text": "Sind diese Pilze wirklich essbar?",
+        "file": "audio/bonus/chapter8/example-017.mp3"
+      },
+      {
+        "text": "Das Wasser aus dem Kühlschrank ist eiskalt.",
+        "file": "audio/bonus/chapter8/example-018.mp3"
+      },
+      {
+        "text": "Ich kann durch die Nase schlecht atmen.",
+        "file": "audio/bonus/chapter8/example-019.mp3"
+      },
+      {
+        "text": "Du siehst heute etwas blass aus.",
+        "file": "audio/bonus/chapter8/example-020.mp3"
+      },
+      {
+        "text": "Mir ist schwindelig, ich muss mich hinsetzen.",
+        "file": "audio/bonus/chapter8/example-021.mp3"
+      },
+      {
+        "text": "Ich habe ein unangenehmes Gefühl in der Brust.",
+        "file": "audio/bonus/chapter8/example-022.mp3"
+      },
+      {
+        "text": "Meine rechte Schulter tut weh.",
+        "file": "audio/bonus/chapter8/example-023.mp3"
+      },
+      {
+        "text": "Er leidet seit Monaten an Rückenschmerzen.",
+        "file": "audio/bonus/chapter8/example-024.mp3"
+      },
+      {
+        "text": "Die Heilung dauert wahrscheinlich einige Wochen.",
+        "file": "audio/bonus/chapter8/example-025.mp3"
+      },
+      {
+        "text": "Sie interessiert sich sehr für Medizin.",
+        "file": "audio/bonus/chapter8/example-026.mp3"
+      },
+      {
+        "text": "Kann ich ein Schmerzmittel bekommen?",
+        "file": "audio/bonus/chapter8/example-027.mp3"
+      },
+      {
+        "text": "Ich muss das Medikament zweimal täglich einnehmen.",
+        "file": "audio/bonus/chapter8/example-028.mp3"
+      },
+      {
+        "text": "Du kannst die Tablette in Wasser auflösen.",
+        "file": "audio/bonus/chapter8/example-029.mp3"
+      },
+      {
+        "text": "Der Arzt hat mir ein Medikament verschrieben.",
+        "file": "audio/bonus/chapter8/example-030.mp3"
+      },
+      {
+        "text": "Meine Ärztin hat mich für drei Tage krankgeschrieben.",
+        "file": "audio/bonus/chapter8/example-031.mp3"
+      },
+      {
+        "text": "Jemand hat einen Krankenwagen gerufen.",
+        "file": "audio/bonus/chapter8/example-032.mp3"
+      },
+      {
+        "text": "Wir fahren direkt in die Notaufnahme.",
+        "file": "audio/bonus/chapter8/example-033.mp3"
+      },
+      {
+        "text": "Bitte zeigen Sie Ihre Versichertenkarte.",
+        "file": "audio/bonus/chapter8/example-034.mp3"
+      },
+      {
+        "text": "Der Klinikaufenthalt dauert nur zwei Tage.",
+        "file": "audio/bonus/chapter8/example-035.mp3"
+      },
+      {
+        "text": "Die Entlassung aus dem Krankenhaus ist für Freitag geplant.",
+        "file": "audio/bonus/chapter8/example-036.mp3"
+      },
+      {
+        "text": "Wann beginnt die Besuchszeit?",
+        "file": "audio/bonus/chapter8/example-037.mp3"
+      },
+      {
+        "text": "Der Haupteingang ist auf der anderen Seite.",
+        "file": "audio/bonus/chapter8/example-038.mp3"
+      },
+      {
+        "text": "Bitte halten Sie den Notausgang frei.",
+        "file": "audio/bonus/chapter8/example-039.mp3"
+      },
+      {
+        "text": "Im Notfall wähle ich die 112.",
+        "file": "audio/bonus/chapter8/example-040.mp3"
+      },
+      {
+        "text": "Der Pfleger kommt gleich zu Ihnen.",
+        "file": "audio/bonus/chapter8/example-041.mp3"
+      },
+      {
+        "text": "Steht morgen noch ein Termin zur Verfügung?",
+        "file": "audio/bonus/chapter8/example-042.mp3"
+      },
+      {
+        "text": "Bewahren Sie das Medikament kühl auf.",
+        "file": "audio/bonus/chapter8/example-043.mp3"
+      },
+      {
+        "text": "Rauchen ist hier untersagt.",
+        "file": "audio/bonus/chapter8/example-044.mp3"
+      },
+      {
+        "text": "Die Ärztin hat mich vor Nebenwirkungen gewarnt.",
+        "file": "audio/bonus/chapter8/example-045.mp3"
+      },
+      {
+        "text": "Wer ist für diese Station zuständig?",
+        "file": "audio/bonus/chapter8/example-046.mp3"
+      },
+      {
+        "text": "Ich nehme meinen Bademantel mit ins Krankenhaus.",
+        "file": "audio/bonus/chapter8/example-047.mp3"
+      },
+      {
+        "text": "Zu Hause trage ich immer Hausschuhe.",
+        "file": "audio/bonus/chapter8/example-048.mp3"
+      },
+      {
+        "text": "Ich ziehe meinen Schlafanzug an.",
+        "file": "audio/bonus/chapter8/example-049.mp3"
+      },
+      {
+        "text": "Ich brauche eine neue Zahnbürste.",
+        "file": "audio/bonus/chapter8/example-050.mp3"
+      },
+      {
+        "text": "Wir haben keine Zahnpasta mehr.",
+        "file": "audio/bonus/chapter8/example-051.mp3"
+      },
+      {
+        "text": "Ich kämme mir vor dem Spiegel die Haare.",
+        "file": "audio/bonus/chapter8/example-052.mp3"
+      },
+      {
+        "text": "Ich kaufe Shampoo in der Drogerie.",
+        "file": "audio/bonus/chapter8/example-053.mp3"
+      },
+      {
+        "text": "Drücken Sie bei Bedarf den Alarmknopf.",
+        "file": "audio/bonus/chapter8/example-054.mp3"
+      },
+      {
+        "text": "Wie funktioniert dieser Apparat?",
+        "file": "audio/bonus/chapter8/example-055.mp3"
+      },
+      {
+        "text": "Ich muss erst die Bedienungsanleitung lesen.",
+        "file": "audio/bonus/chapter8/example-056.mp3"
+      },
+      {
+        "text": "Du musst die Chipkarte in das Gerät stecken.",
+        "file": "audio/bonus/chapter8/example-057.mp3"
+      },
+      {
+        "text": "Wo liegt die Fernbedienung?",
+        "file": "audio/bonus/chapter8/example-058.mp3"
+      },
+      {
+        "text": "Du kannst mich auch über das Festnetz anrufen.",
+        "file": "audio/bonus/chapter8/example-059.mp3"
+      },
+      {
+        "text": "Der Klang dieser Stimme gefällt mir.",
+        "file": "audio/bonus/chapter8/example-060.mp3"
+      },
+      {
+        "text": "Ich höre beim Kochen manchmal Jazz.",
+        "file": "audio/bonus/chapter8/example-061.mp3"
+      },
+      {
+        "text": "Beim Lesen höre ich gern Klassik.",
+        "file": "audio/bonus/chapter8/example-062.mp3"
+      },
+      {
+        "text": "Sie mag klassische Musik.",
+        "file": "audio/bonus/chapter8/example-063.mp3"
+      },
+      {
+        "text": "Kannst du dieses Stück noch einmal spielen?",
+        "file": "audio/bonus/chapter8/example-064.mp3"
+      },
+      {
+        "text": "Ich finde diese Musik sehr beruhigend.",
+        "file": "audio/bonus/chapter8/example-065.mp3"
+      },
+      {
+        "text": "Wie lange hält die Wirkung des Medikaments an?",
+        "file": "audio/bonus/chapter8/example-066.mp3"
+      },
+      {
+        "text": "Ich empfinde die Situation als sehr stressig.",
+        "file": "audio/bonus/chapter8/example-067.mp3"
+      },
+      {
+        "text": "Ich spüre, dass ich heute müde bin.",
+        "file": "audio/bonus/chapter8/example-068.mp3"
+      },
+      {
+        "text": "Die Forscherin arbeitet an einem neuen Projekt.",
+        "file": "audio/bonus/chapter8/example-069.mp3"
+      },
+      {
+        "text": "Die Eröffnung war sehr feierlich.",
+        "file": "audio/bonus/chapter8/example-070.mp3"
+      },
+      {
+        "text": "Wir suchen ein möglichst barrierearmes Hotel.",
+        "file": "audio/bonus/chapter8/example-071.mp3"
+      },
+      {
+        "text": "Der Park ist sehr familienfreundlich.",
+        "file": "audio/bonus/chapter8/example-072.mp3"
+      },
+      {
+        "text": "Die Ausstellung ist fantasievoll gestaltet.",
+        "file": "audio/bonus/chapter8/example-073.mp3"
+      },
+      {
+        "text": "Ist der Kurs auch für Anfänger geeignet?",
+        "file": "audio/bonus/chapter8/example-074.mp3"
+      },
+      {
+        "text": "Das Museum hat eine interaktive Ausstellung.",
+        "file": "audio/bonus/chapter8/example-075.mp3"
+      },
+      {
+        "text": "Das ist eine ungewöhnliche Idee.",
+        "file": "audio/bonus/chapter8/example-076.mp3"
+      },
+      {
+        "text": "Ich wundere mich über die lange Wartezeit.",
+        "file": "audio/bonus/chapter8/example-077.mp3"
+      },
+      {
+        "text": "Das ist für mich eine ganz alltägliche Situation.",
+        "file": "audio/bonus/chapter8/example-078.mp3"
+      },
+      {
+        "text": "Hast du heute ausreichend geschlafen?",
+        "file": "audio/bonus/chapter8/example-079.mp3"
+      },
+      {
+        "text": "Am Freitag gehe ich zu einer Beerdigung.",
+        "file": "audio/bonus/chapter8/example-080.mp3"
+      },
+      {
+        "text": "Die Versandkosten betragen fünf Euro.",
+        "file": "audio/bonus/chapter8/example-081.mp3"
+      },
+      {
+        "text": "Bisher hat alles gut funktioniert.",
+        "file": "audio/bonus/chapter8/example-082.mp3"
+      },
+      {
+        "text": "Du brauchst heute nicht zu kommen.",
+        "file": "audio/bonus/chapter8/example-083.mp3"
+      },
+      {
+        "text": "Ich habe einigermaßen gut geschlafen.",
+        "file": "audio/bonus/chapter8/example-084.mp3"
+      },
+      {
+        "text": "Der Preis gilt einschließlich Versand.",
+        "file": "audio/bonus/chapter8/example-085.mp3"
+      },
+      {
+        "text": "Vermutlich komme ich etwas später.",
+        "file": "audio/bonus/chapter8/example-086.mp3"
+      },
+      {
+        "text": "Wie gelange ich zum Haupteingang?",
+        "file": "audio/bonus/chapter8/example-087.mp3"
+      },
+      {
+        "text": "Vorsicht, der Boden ist glatt!",
+        "file": "audio/bonus/chapter8/example-088.mp3"
+      },
+      {
+        "text": "Grundsätzlich bin ich damit einverstanden.",
+        "file": "audio/bonus/chapter8/example-089.mp3"
+      },
+      {
+        "text": "Kannst du das Etikett auf den Karton kleben?",
+        "file": "audio/bonus/chapter8/example-090.mp3"
+      },
+      {
+        "text": "Ich kann dieses Rätsel nicht lösen.",
+        "file": "audio/bonus/chapter8/example-091.mp3"
+      },
+      {
+        "text": "Ich komme gerade nicht auf die Lösung.",
+        "file": "audio/bonus/chapter8/example-092.mp3"
+      },
+      {
+        "text": "Mir gehen so viele Dinge durch den Kopf.",
+        "file": "audio/bonus/chapter8/example-093.mp3"
+      },
+      {
+        "text": "Ich habe das Problem mithilfe einer Freundin gelöst.",
+        "file": "audio/bonus/chapter8/example-094.mp3"
+      },
+      {
+        "text": "Der Moderator stellt viele Fragen.",
+        "file": "audio/bonus/chapter8/example-095.mp3"
+      },
+      {
+        "text": "Manchmal fehlt mir die Motivation zum Lernen.",
+        "file": "audio/bonus/chapter8/example-096.mp3"
+      },
+      {
+        "text": "Heute bin ich richtig motiviert.",
+        "file": "audio/bonus/chapter8/example-097.mp3"
+      },
+      {
+        "text": "Wegen der großen Nachfrage gibt es einen zweiten Termin.",
+        "file": "audio/bonus/chapter8/example-098.mp3"
+      },
+      {
+        "text": "Die obere Schublade ist leer.",
+        "file": "audio/bonus/chapter8/example-099.mp3"
+      },
+      {
+        "text": "Die Reklame im Schaufenster ist sehr auffällig.",
+        "file": "audio/bonus/chapter8/example-100.mp3"
+      },
+      {
+        "text": "Den Rest können wir morgen erledigen.",
+        "file": "audio/bonus/chapter8/example-101.mp3"
+      },
+      {
+        "text": "Bitte nimm Rücksicht auf die Nachbarn.",
+        "file": "audio/bonus/chapter8/example-102.mp3"
+      },
+      {
+        "text": "Kannst du bitte kurz zur Seite gehen?",
+        "file": "audio/bonus/chapter8/example-103.mp3"
+      },
+      {
+        "text": "Die Hausnummer ist von der Straße aus sichtbar.",
+        "file": "audio/bonus/chapter8/example-104.mp3"
+      },
+      {
+        "text": "Die Temperaturen sind stark gesunken.",
+        "file": "audio/bonus/chapter8/example-105.mp3"
+      },
+      {
+        "text": "Ich muss meine Adresse noch einmal überprüfen.",
+        "file": "audio/bonus/chapter8/example-106.mp3"
+      },
+      {
+        "text": "Einerseits bin ich müde, andererseits möchte ich noch rausgehen.",
+        "file": "audio/bonus/chapter8/example-107.mp3"
+      },
+      {
+        "text": "Wir können entweder heute oder morgen fahren.",
+        "file": "audio/bonus/chapter8/example-108.mp3"
+      },
+      {
+        "text": "Sie spricht nicht nur Deutsch, sondern auch Englisch.",
+        "file": "audio/bonus/chapter8/example-109.mp3"
+      },
+      {
+        "text": "Ich brauche sowohl Brot als auch Milch.",
+        "file": "audio/bonus/chapter8/example-110.mp3"
+      },
+      {
+        "text": "Ich habe weder Zeit noch Energie.",
+        "file": "audio/bonus/chapter8/example-111.mp3"
+      },
+      {
+        "text": "Es ist zwar kalt, aber die Sonne scheint.",
+        "file": "audio/bonus/chapter8/example-112.mp3"
+      }
+    ]
+  },
+  "bonus_voice": {
+    "voice": "df_victoria",
+    "source": "free KokoroTTS",
+    "speed": 1.0,
+    "separate_word_and_example_recordings": true,
+    "counts": {
+      "post": 32,
+      "chapter8": 113
+    }
+  }
 }
