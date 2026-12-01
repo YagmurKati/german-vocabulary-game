@@ -482,6 +482,88 @@ def validate_chapter9_victoria(html: str) -> None:
             check_mp3(ROOT/expected)
     print('Chapter 9 Victoria cards checked: 132 cards and 264 MP3 clips.')
 
+
+# wortflip-bonus-30min-validator-v1
+# The original main-session generator/catalog remains unchanged.
+def validate_bonus_30min() -> None:
+    expected = {'post': 32, 'chapter8': 113, 'chapter9': 132}
+    catalog = read_json(ROOT / 'listening/30min-bonus-sessions.json')
+    device = read_json(ROOT / 'listening/30min-bonus-device-cards.json')
+    if not isinstance(catalog, dict) or not isinstance(catalog.get('sessions'), list):
+        error('Bonus 30-minute session catalog is missing or malformed')
+        return
+    if not isinstance(device, dict) or not isinstance(device.get('cards'), dict):
+        error('Bonus device-listening text catalog is missing or malformed')
+        return
+    expect(catalog.get('version') == 1, 'Bonus listening catalog version must be 1')
+    expect(set(map(str,catalog.get('speeds',[]))) == SPEEDS, 'Bonus sessions must support all 4 German speeds')
+    expect(catalog.get('english_speed') == 1.0, 'Bonus recordings must keep English at 100%')
+    covered = {group: [] for group in expected}
+    ids = set()
+    release_names = set()
+    for i, session in enumerate(catalog['sessions']):
+        if not isinstance(session, dict):
+            error(f'Bonus session {i} must be an object'); continue
+        sid, group = session.get('id'), session.get('group')
+        if not isinstance(sid,str) or sid in ids:
+            error(f'Invalid/duplicate bonus session id {sid!r}'); continue
+        ids.add(sid)
+        if group not in expected:
+            error(f'Unknown bonus group {group!r}'); continue
+        start, stop, total, repeats = (session.get(k) for k in ('first_card','last_new_card','cards','repeated_cards'))
+        if not all(isinstance(n,int) for n in (start,stop,total,repeats)):
+            error(f'Bonus session {sid}: invalid card counts');continue
+        expect(1<=start<=stop<=expected[group],f'Bonus session {sid}: range out of bounds')
+        expect(total==stop-start+1+repeats and repeats>=0,f'Bonus session {sid}: repeat count mismatch')
+        covered[group].extend(range(start-1,stop))
+        variants=session.get('speeds',{})
+        if not isinstance(variants,dict) or set(variants)!=SPEEDS:
+            error(f'Bonus session {sid}: must have four speed variants'); continue
+        offsets_len=None
+        for speed,meta in variants.items():
+            if not isinstance(meta,dict):
+                error(f'Bonus session {sid}/{speed}: metadata missing');continue
+            rel=meta.get('file','')
+            expected_url=f'https://github.com/YagmurKati/german-vocabulary-game/releases/download/wortflip-bonus-listening-20261201/{sid}-{speed}.mp3'
+            if not isinstance(rel,str) or rel!=expected_url:
+                error(f'Bonus session {sid}/{speed}: unexpected Release MP3 URL')
+            else:
+                release_names.add(f'{sid}-{speed}.mp3')
+            if not isinstance(meta.get('seconds'),(int,float)) or meta['seconds']<1799.5:
+                error(f'Bonus session {sid}/{speed}: below 30 minutes')
+            offsets=meta.get('card_offsets')
+            if not isinstance(offsets,list) or len(offsets)!=total or any(not isinstance(x,(int,float)) for x in offsets) or offsets!=sorted(offsets):
+                error(f'Bonus session {sid}/{speed}: invalid timeline offsets')
+    for group,size in expected.items():
+        expect(covered[group] == list(range(size)), f'Bonus {group}: catalog must cover each card exactly once')
+        original=read_json(ROOT/f'data/{group}-cards.json')
+        rows=original.get('cards') if isinstance(original,dict) else None
+        spoken=device['cards'].get(group)
+        if not isinstance(rows,list) or len(rows)!=size or not isinstance(spoken,list) or len(spoken)!=size:
+            error(f'Bonus {group}: device card count mismatch'); continue
+        for i,(card,voicecard) in enumerate(zip(rows,spoken)):
+            if not isinstance(voicecard,dict) or any(voicecard.get(k)!=card.get(k) for k in ('en','de','exampleEn','example')):
+                error(f'Bonus {group}: device text differs for card {i}')
+    # CI checks public Release asset existence and size without downloading huge MP3s.
+    import os, urllib.request
+    if os.environ.get('CI') == 'true':
+        api='https://api.github.com/repos/YagmurKati/german-vocabulary-game/releases/tags/wortflip-bonus-listening-20261201'
+        headers={'Accept':'application/vnd.github+json','User-Agent':'WortFlip-CI'}
+        token=os.environ.get('GH_TOKEN','')
+        if token:headers['Authorization']='Bearer '+token
+        try:
+            req=urllib.request.Request(api,headers=headers)
+            with urllib.request.urlopen(req,timeout=45) as response:
+                release=json.loads(response.read().decode('utf-8'))
+            remote={asset['name']:asset['size'] for asset in release.get('assets',[])}
+            for name in sorted(release_names):
+                if remote.get(name,0) < 300000:
+                    error(f'Missing/undersized public listening Release asset: {name}')
+            print(f'Checked {len(release_names)} GitHub Release MP3 assets against the GitHub API.')
+        except Exception as exc:
+            error(f'Cannot verify the bonus MP3 GitHub Release assets: {exc}')
+    print(f'Bonus listening checked: {len(catalog["sessions"])} continuous sessions, four speeds, all 277 cards.')
+
 def main() -> int:
     if not (ROOT / "index.html").is_file():
         error("Run the validator in the WortFlip repository checkout")
@@ -496,6 +578,7 @@ def main() -> int:
     validate_lessons(cards)
     validate_sessions(cards)
     validate_device_data(cards)
+    validate_bonus_30min()
     validate_pwa()
     if errors:
         print(f"FAILED: {len(errors)} checks failed.", file=sys.stderr)

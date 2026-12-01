@@ -73,7 +73,7 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
  const sourceKey = 'wortspiel-audio-mode-v1';
  const voiceKeyStorage = 'wortspiel-german-voice-v1';
  const rateKey = 'wortflip-german-speed-v1';
- const labels = {lookalikes:'English lookalikes',everyday:'Everyday expressions',nouns:'Practical nouns',speaking:'Conversational nouns',verbs:'Everyday verbs'};
+ const labels = {lookalikes:'English lookalikes',everyday:'Everyday expressions',nouns:'Practical nouns',speaking:'Conversational nouns',verbs:'Everyday verbs',post:'Post & Pakete',chapter8:'Chapter 8',chapter9:'Chapter 9'};
  const speedOptions = ['100','80','60','40'];
  let sessions=[],deviceCards=null,deviceCardsPromise=null,availableGermanVoices=[];
  let deviceRun=0,devicePlaying=false,devicePaused=false,currentAudioSession=null;
@@ -89,7 +89,7 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
    if(hasVariants(s))return s.speeds[speed()];
    return s&&s.file?{file:s.file,seconds:s.seconds,minutes:s.minutes,legacy:true}:null;
  };
- const urlFor=info=>new URL(info.file,root).href+'?voice=victoria-all-20261130';
+ const urlFor=info=>{const url=new URL(info.file,root);return url.hostname==='github.com'&&url.pathname.includes('/releases/download/')?url.href:url.href+'?voice=victoria-all-20261130';};
  function savePreference(key,value){try{localStorage.setItem(key,value);}catch(e){}}
  function setMediaSession(s){
    if(!s||!('mediaSession' in navigator)||!('MediaMetadata' in window))return;
@@ -178,12 +178,24 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
    if(subset.some(s=>s.id===old))$('session').value=old;
    $('session').disabled=!subset.length;chooseSession();
  }
+ // wortflip-bonus-30min-player-v1
  async function loadDeviceCards(){
    if(deviceCards)return deviceCards;
-   if(!deviceCardsPromise)deviceCardsPromise=fetch(new URL('30min-device-cards.json',location.href),{cache:'no-store'})
-     .then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();})
-     .then(data=>{if(!data||!data.cards)throw Error('No card texts found');deviceCards=data.cards;return deviceCards;})
-     .finally(()=>{deviceCardsPromise=null;});
+   if(!deviceCardsPromise){
+     const read=(name)=>fetch(new URL(name,location.href),{cache:'no-store'})
+       .then(r=>{if(!r.ok)throw Error(name+' HTTP '+r.status);return r.json();});
+     deviceCardsPromise=Promise.all([
+       read('30min-device-cards.json'),
+       read('30min-bonus-device-cards.json').catch(err=>{
+         console.warn('Bonus device-listening text unavailable:',err);
+         return {cards:{}};
+       })
+     ]).then(([existing,bonus])=>{
+       if(!existing?.cards)throw Error('Main listening card text unavailable');
+       deviceCards={...existing.cards,...(bonus.cards||{})};
+       return deviceCards;
+     }).finally(()=>{deviceCardsPromise=null;});
+   }
    return deviceCardsPromise;
  }
  function entriesFor(s,all){
@@ -311,15 +323,24 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
  }
  setTimeout(refreshGermanVoices,750);
  loadDeviceCards().catch(()=>{});
- fetch(new URL('30min-sessions.json',location.href),{cache:'no-store'})
-   .then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();})
-   .then(data=>{
-     sessions=data.sessions||[];
-     if(!sessions.length)throw Error('No listening sessions');
-     $('collection').replaceChildren(new Option('All available collections','all'),...Object.entries(labels).map(([v,n])=>new Option(n,v)));
-     populate();
-     currentAudioSession=currentAudioDetails();
-   }).catch(err=>status('Session list unavailable: '+err.message));
+ // Merge BONUS sessions from a separate catalog: do not touch older recordings.
+ const readSessionCatalog=name=>fetch(new URL(name,location.href),{cache:'no-store'})
+   .then(r=>{if(!r.ok)throw Error(name+' HTTP '+r.status);return r.json();});
+ Promise.all([
+   readSessionCatalog('30min-sessions.json'),
+   readSessionCatalog('30min-bonus-sessions.json').catch(err=>{
+     console.warn('Optional bonus sessions unavailable:',err);
+     return {sessions:[]};
+   })
+ ]).then(([existing,bonus])=>{
+   sessions=[...(existing.sessions||[]),...(bonus.sessions||[])];
+   if(!sessions.length)throw Error('No listening sessions');
+   if(new Set(sessions.map(s=>s.id)).size!==sessions.length)throw Error('Duplicate listening session ID');
+   $('collection').replaceChildren(new Option('All available collections','all'),
+     ...Object.entries(labels).filter(([g])=>sessions.some(s=>s.group===g)).map(([g,n])=>new Option(n,g)));
+   populate();
+   currentAudioSession=currentAudioDetails();
+ }).catch(err=>status('Session list unavailable: '+err.message));
  // Keep selected timeline synchronized when the user changes collection or session.
  $('session').addEventListener('change',()=>{currentAudioSession=currentAudioDetails();});
  $('collection').addEventListener('change',()=>{currentAudioSession=currentAudioDetails();});

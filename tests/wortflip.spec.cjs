@@ -164,3 +164,20 @@ test('mobile viewport can access flashcards and the unified listening player', a
    }
  });
 
+// wortflip-bonus-30min-playwright-v1
+// Verify that today's decks are accessible in the SAME 30-minute listening UI.
+test('today’s 277 Victoria flashcards have 30-minute recorded sessions at four German speeds', async ({page}) => {
+  await page.goto(HOME + 'listening/30-minute.html');
+  await expect(page.locator('#collection option[value="post"]')).toHaveCount(1);
+  for(const [group,id] of [['post','post-01'],['chapter8','chapter8-01'],['chapter9','chapter9-01']]){
+    await page.locator('#collection').selectOption(group);
+    await expect(page.locator('#session')).toBeEnabled();
+    await expect(page.locator('#session option').first()).toHaveAttribute('value',id);
+    for(const speed of ['100','80','60','40']){
+      await page.locator('#german-speed').selectOption(speed);
+      await expect(page.locator('#audio')).toHaveAttribute('src',new RegExp(`/releases/download/wortflip-bonus-listening-20261201/${id}-${speed}\\.mp3`));
+    }
+  }
+  await page.locator('#voice-source').selectOption('device');
+  await expect(page.locator('#device-settings')).toBeVisible();
+});
