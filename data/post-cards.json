@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "description": "Practical German for post, parcels, delivery and returns. Extra device-voice flashcards, independent of the existing 1300 recorded cards.",
+  "cards": [
+    {
+      "topic": "Tracking & status",
+      "de": "die Sendung",
+      "en": "shipment / parcel",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Meine Sendung kommt heute an.",
+      "exampleEn": "My parcel is arriving today.",
+      "note": "Sendung is a general word used in parcel tracking; Paket is a physical parcel."
+    },
+    {
+      "topic": "Tracking & status",
+      "de": "die Sendungsnummer",
+      "en": "tracking number",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Kannst du mir die Sendungsnummer schicken?",
+      "exampleEn": "Can you send me the tracking number?",
+      "note": "Also called die Trackingnummer in everyday speech."
+    },
+    {
+      "topic": "Tracking & status",
+      "de": "die Sendungsverfolgung",
+      "en": "parcel tracking",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "In der Sendungsverfolgung steht, dass das Paket unterwegs ist.",
+      "exampleEn": "The parcel tracking says the package is on its way.",
+      "note": "Use eine Sendung verfolgen = to track a shipment."
+    },
+    {
+      "topic": "Tracking & status",
+      "de": "unterwegs sein",
+      "en": "to be on the way",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Mein Paket ist schon unterwegs.",
+      "exampleEn": "My parcel is already on its way.",
+      "note": "Very useful for people and packages: Ich bin unterwegs."
+    },
+    {
+      "topic": "Tracking & status",
+      "de": "elektronisch angekündigt",
+      "en": "electronically registered / announced",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Die Sendung wurde elektronisch angekündigt, aber noch nicht abgegeben.",
+      "exampleEn": "The shipment has been registered electronically but not handed over yet.",
+      "note": "Ankündigen = to announce; this status does not mean the parcel was delivered."
+    },
+    {
+      "topic": "Tracking & status",
+      "de": "in der Region angekommen",
+      "en": "arrived in the local area",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Mein Paket ist schon in der Region angekommen.",
+      "exampleEn": "My parcel has already arrived in the local area.",
+      "note": "ankommen = to arrive; angekommen is the past participle."
+    },
+    {
+      "topic": "Tracking & status",
+      "de": "voraussichtlich",
+      "en": "expected to / probably",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Das Paket kommt voraussichtlich morgen.",
+      "exampleEn": "The parcel is expected to arrive tomorrow.",
+      "note": "Used frequently for expected delivery and travel times."
+    },
+    {
+      "topic": "Tracking & status",
+      "de": "zugestellt",
+      "en": "delivered",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Laut Sendungsverfolgung wurde das Paket zugestellt.",
+      "exampleEn": "According to the tracking, the parcel was delivered.",
+      "note": "zustellen = to deliver; zugestellt = delivered."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "die Lieferadresse",
+      "en": "delivery address",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich muss die Lieferadresse ändern.",
+      "exampleEn": "I need to change the delivery address.",
+      "note": "Not the same as die Rechnungsadresse (billing address)."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "der Empfänger / die Empfängerin",
+      "en": "recipient",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Empfänger muss das Paket nicht persönlich annehmen.",
+      "exampleEn": "The recipient does not have to accept the parcel in person.",
+      "note": "Sender = der Absender / die Absenderin; recipient = der Empfänger / die Empfängerin."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "der Ablageort",
+      "en": "designated safe place for delivery",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich habe die Garage als Ablageort angegeben.",
+      "exampleEn": "I specified the garage as the safe place to leave the parcel.",
+      "note": "An Ablageort is where a carrier may leave a parcel, if permitted."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "die Zustellbenachrichtigung",
+      "en": "delivery notification",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Ich habe eine Zustellbenachrichtigung per E-Mail bekommen.",
+      "exampleEn": "I received a delivery notification by email.",
+      "note": "Benachrichtigung = notification; zustellen = to deliver."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "der Zustellhinweis",
+      "en": "delivery instructions / note",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Im Zustellhinweis steht, dass der Fahrer klingeln soll.",
+      "exampleEn": "The delivery instructions say the driver should ring the doorbell.",
+      "note": "Hinweis = note or instruction; klingeln = to ring the bell."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "beim Nachbarn abgeben",
+      "en": "leave with a neighbor",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Kann der Bote das Paket beim Nachbarn abgeben?",
+      "exampleEn": "Can the courier leave the parcel with the neighbor?",
+      "note": "beim = bei dem; abgeben is a separable verb."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "der Briefkasten",
+      "en": "mailbox / letterbox",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Die Benachrichtigung lag in meinem Briefkasten.",
+      "exampleEn": "The notification was in my mailbox.",
+      "note": "The letterbox is der Briefkasten; parcel lockers are Packstationen."
+    },
+    {
+      "topic": "Delivery & notifications",
+      "de": "die Postleitzahl",
+      "en": "postal code / ZIP code",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Welche Postleitzahl muss ich eingeben?",
+      "exampleEn": "Which postal code do I need to enter?",
+      "note": "Common abbreviation: PLZ."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "die Packstation",
+      "en": "automated parcel locker",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich lasse das Paket an eine Packstation liefern.",
+      "exampleEn": "I am having the parcel delivered to a parcel locker.",
+      "note": "Packstation is commonly used as the name of DHL parcel lockers."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "der Paketshop",
+      "en": "parcel shop",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich hole das Paket im Paketshop ab.",
+      "exampleEn": "I am collecting the parcel at the parcel shop.",
+      "note": "Often located inside another store."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "der Abholort",
+      "en": "pickup location",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich möchte einen anderen Abholort wählen.",
+      "exampleEn": "I would like to choose a different pickup location.",
+      "note": "abholen = to collect / pick up."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "ein Paket abholen",
+      "en": "collect a parcel",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Ich muss mein Paket heute noch abholen.",
+      "exampleEn": "I still need to collect my parcel today.",
+      "note": "Separable verb: Ich hole das Paket ab."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "ein Paket umleiten",
+      "en": "redirect a parcel",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Kann ich das Paket an eine Packstation umleiten?",
+      "exampleEn": "Can I redirect the parcel to a parcel locker?",
+      "note": "umleiten is a separable verb: Ich leite das Paket um."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "den Liefertag ändern",
+      "en": "change the delivery day",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich möchte den Liefertag auf Freitag ändern.",
+      "exampleEn": "I would like to change the delivery day to Friday.",
+      "note": "den Termin auf Freitag verschieben = reschedule to Friday."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "eine Abholung buchen",
+      "en": "schedule a pickup",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Kann ich die Abholung für morgen buchen?",
+      "exampleEn": "Can I book a pickup for tomorrow?",
+      "note": "This is for a courier collecting a parcel from you."
+    },
+    {
+      "topic": "Pickup & redirection",
+      "de": "eine Lieferung verpassen",
+      "en": "miss a delivery",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Ich habe die Lieferung verpasst, weil ich nicht zu Hause war.",
+      "exampleEn": "I missed the delivery because I was not at home.",
+      "note": "verpassen is also used for missing a train or appointment."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "das Paket / das Päckchen",
+      "en": "parcel / small parcel",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich möchte dieses Päckchen nach Hamburg schicken.",
+      "exampleEn": "I would like to send this small parcel to Hamburg.",
+      "note": "das Päckchen is a small parcel; das Paket is more general."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "ein Paket verschicken",
+      "en": "send a parcel",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Ich will meiner Schwester ein Paket verschicken.",
+      "exampleEn": "I want to send my sister a parcel.",
+      "note": "verschicken and versenden both mean to send."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "ein Paket abgeben",
+      "en": "drop off a parcel",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Wo kann ich das Paket abgeben?",
+      "exampleEn": "Where can I drop off the parcel?",
+      "note": "At a post office or parcel shop."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "online frankieren",
+      "en": "buy postage online",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich möchte mein Paket online frankieren.",
+      "exampleEn": "I want to pay for postage for my parcel online.",
+      "note": "frankieren means paying for or applying postage, not packing."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "die Versandmarke",
+      "en": "shipping label",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich habe die Versandmarke ausgedruckt.",
+      "exampleEn": "I have printed the shipping label.",
+      "note": "ausdrucken = to print out."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "ein Paket richtig verpacken",
+      "en": "pack a parcel properly",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Ich muss das Glas gut verpacken, damit es nicht kaputtgeht.",
+      "exampleEn": "I need to wrap the glass well so it does not break.",
+      "note": "verpacken = to pack; versenden = to send."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "die Retoure / die Rücksendung",
+      "en": "returned parcel / return shipment",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich habe die Retoure gestern abgeschickt.",
+      "exampleEn": "I sent the return parcel yesterday.",
+      "note": "Retoure is common in online shopping; Rücksendung is the general term."
+    },
+    {
+      "topic": "Sending & returns",
+      "de": "das Rücksendeetikett",
+      "en": "return label",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wo finde ich das Rücksendeetikett?",
+      "exampleEn": "Where can I find the return label?",
+      "note": "Also often called das Retourenlabel."
+    }
+  ]
+}
