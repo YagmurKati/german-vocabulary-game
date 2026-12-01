@@ -29,10 +29,15 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check ffmpeg and install the free English speech synthesizer
+      - name: Install FFmpeg audio tools and verify they are available
         run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          command -v ffmpeg
+          command -v ffprobe
           ffmpeg -version | head -n 1
-          ffprobe -version | head -n 1
+      - name: Install the free English speech synthesizer
+        run: |
           python -m pip install piper-tts==1.8.0
           python -m piper.download_voices en_US-lessac-medium
       - name: Build new continuous Victoria recordings at 100%, 80%, 60%, 40% German speeds
