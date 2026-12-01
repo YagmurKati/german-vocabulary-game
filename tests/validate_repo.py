@@ -429,6 +429,45 @@ def validate_bonus_victoria(html: str) -> None:
                 total += 1
     print(f'Victoria bonus cards validated: 145 cards; {total} word/example audio files.')
 
+# wortflip-chapter9-validator-v1
+# The original 1,300 and earlier bonus decks retain their own CI tests.
+def validate_chapter9_victoria(html: str) -> None:
+    doc = read_json(ROOT / 'data/chapter9-cards.json')
+    if not isinstance(doc, dict) or not isinstance(doc.get('cards'), list):
+        error('Chapter 9 data file missing or invalid')
+        return
+    rows=doc['cards']
+    expect(len(rows)==132, f'Chapter 9 must have 132 cards, got {len(rows)}')
+    expect(js_json_constant(html,'CHAPTER9_CARDS')==rows, 'Embedded Chapter 9 cards differ from source JSON')
+    manifest=read_json(ROOT/'audio/tracks.json')
+    if not isinstance(manifest,dict): return
+    bonus=manifest.get('bonus_collections',{})
+    names=set()
+    for i,card in enumerate(rows):
+        if not isinstance(card,dict):
+            error(f'Chapter 9 card {i} is not an object')
+            continue
+        for k in ('de','en','example','exampleEn','topic','type','cefr','source'):
+            if not isinstance(card.get(k),str) or not card[k].strip():error(f'Chapter 9 {i} missing {k}')
+        expect(card.get('cefr') in LEVELS, f'Chapter 9 {i} invalid CEFR')
+        name=str(card.get('de','')).casefold().strip()
+        expect(name not in names, f'Chapter 9 duplicate {name!r}')
+        names.add(name)
+    for example in (False,True):
+        key=f'chapter9_{"examples" if example else "words"}'
+        entries=bonus.get(key)
+        if not isinstance(entries,list) or len(entries)!=len(rows):
+            error(f'Chapter 9 audio manifest {key} has the wrong length')
+            continue
+        for i,card in enumerate(rows):
+            if not isinstance(card,dict):continue
+            expected=f'audio/bonus/chapter9/{"example" if example else "word"}-{i:03d}.mp3'
+            e=entries[i]
+            if not isinstance(e,dict) or e.get('file')!=expected or e.get('text')!=card.get('example' if example else 'de'):
+                error(f'Chapter 9 audio manifest mismatch at {key}[{i}]')
+            check_mp3(ROOT/expected)
+    print('Chapter 9 Victoria cards checked: 132 cards and 264 MP3 clips.')
+
 def main() -> int:
     if not (ROOT / "index.html").is_file():
         error("Run the validator in the WortFlip repository checkout")
@@ -438,6 +477,7 @@ def main() -> int:
     cards = validate_vocabulary(html)
     validate_audio_manifest(cards)
     validate_bonus_victoria(html)
+    validate_chapter9_victoria(html)
     validate_images(html)
     validate_lessons(cards)
     validate_sessions(cards)

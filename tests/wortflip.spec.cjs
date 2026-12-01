@@ -121,3 +121,25 @@ test('mobile viewport can access flashcards and the unified listening player', a
    await page.locator('#bonus-topic').selectOption('At the hospital');
    await expect(page.locator('#total-count')).toHaveText('22');
  });
+
+// wortflip-chapter9-playwright-v1
+ test('Chapter 9 art and everyday expressions flip, filter, save, and play Victoria', async ({page}) => {
+   await page.goto(HOME);
+   await page.locator('#tab-chapter9').click();
+   await expect(page.locator('#total-count')).toHaveText('132');
+   await expect(page.locator('#word')).toHaveText("work of art");
+   await page.locator('#flashcard').click();
+   await expect(page.locator('#word')).toHaveText("das Kunstwerk");
+   await expect(page.locator('#example-de')).toHaveText("Das Kunstwerk gefällt mir, obwohl es sehr ungewöhnlich ist.");
+   await page.locator('#sound').click();
+   await expect.poll(async () => page.evaluate(() => typeof recordingPlayer !== 'undefined' && recordingPlayer ? new URL(recordingPlayer.src).pathname : '')).toContain('/audio/bonus/chapter9/word-000.mp3');
+   await page.locator('#example-audio-btn').click();
+   await expect.poll(async () => page.evaluate(() => typeof recordingPlayer !== 'undefined' && recordingPlayer ? new URL(recordingPlayer.src).pathname : '')).toContain('/audio/bonus/chapter9/example-000.mp3');
+   await page.locator('#known-btn').click();
+   await expect(page.locator('#known')).toHaveText('1');
+   await page.reload();
+   await page.locator('#tab-chapter9').click();
+   await expect(page.locator('#known')).toHaveText('1');
+   await page.locator('#bonus-topic').selectOption('Homework: asking politely');
+   await expect(page.locator('#total-count')).toHaveText('4');
+ });

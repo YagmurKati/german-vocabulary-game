@@ -11608,6 +11608,1066 @@
         "text": "Es ist zwar kalt, aber die Sonne scheint.",
         "file": "audio/bonus/chapter8/example-112.mp3"
       }
+    ],
+    "chapter9_words": [
+      {
+        "text": "das Kunstwerk",
+        "file": "audio/bonus/chapter9/word-000.mp3"
+      },
+      {
+        "text": "die Installation",
+        "file": "audio/bonus/chapter9/word-001.mp3"
+      },
+      {
+        "text": "die Statue",
+        "file": "audio/bonus/chapter9/word-002.mp3"
+      },
+      {
+        "text": "der Brunnen",
+        "file": "audio/bonus/chapter9/word-003.mp3"
+      },
+      {
+        "text": "die Auktion",
+        "file": "audio/bonus/chapter9/word-004.mp3"
+      },
+      {
+        "text": "das Original",
+        "file": "audio/bonus/chapter9/word-005.mp3"
+      },
+      {
+        "text": "original",
+        "file": "audio/bonus/chapter9/word-006.mp3"
+      },
+      {
+        "text": "die Galerie",
+        "file": "audio/bonus/chapter9/word-007.mp3"
+      },
+      {
+        "text": "die Eröffnung",
+        "file": "audio/bonus/chapter9/word-008.mp3"
+      },
+      {
+        "text": "zum Nachdenken anregen",
+        "file": "audio/bonus/chapter9/word-009.mp3"
+      },
+      {
+        "text": "jemanden ansprechen",
+        "file": "audio/bonus/chapter9/word-010.mp3"
+      },
+      {
+        "text": "die Ölfarbe",
+        "file": "audio/bonus/chapter9/word-011.mp3"
+      },
+      {
+        "text": "der Geschmack",
+        "file": "audio/bonus/chapter9/word-012.mp3"
+      },
+      {
+        "text": "der Käufer",
+        "file": "audio/bonus/chapter9/word-013.mp3"
+      },
+      {
+        "text": "die Käuferin",
+        "file": "audio/bonus/chapter9/word-014.mp3"
+      },
+      {
+        "text": "künstlerisch",
+        "file": "audio/bonus/chapter9/word-015.mp3"
+      },
+      {
+        "text": "es handelt sich um (+ Akk.)",
+        "file": "audio/bonus/chapter9/word-016.mp3"
+      },
+      {
+        "text": "beschädigen",
+        "file": "audio/bonus/chapter9/word-017.mp3"
+      },
+      {
+        "text": "die Putzfirma",
+        "file": "audio/bonus/chapter9/word-018.mp3"
+      },
+      {
+        "text": "musizieren",
+        "file": "audio/bonus/chapter9/word-019.mp3"
+      },
+      {
+        "text": "jemanden bewegen",
+        "file": "audio/bonus/chapter9/word-020.mp3"
+      },
+      {
+        "text": "der Schulchor",
+        "file": "audio/bonus/chapter9/word-021.mp3"
+      },
+      {
+        "text": "das Volkslied",
+        "file": "audio/bonus/chapter9/word-022.mp3"
+      },
+      {
+        "text": "der Gedanke",
+        "file": "audio/bonus/chapter9/word-023.mp3"
+      },
+      {
+        "text": "die Tradition",
+        "file": "audio/bonus/chapter9/word-024.mp3"
+      },
+      {
+        "text": "traditionell",
+        "file": "audio/bonus/chapter9/word-025.mp3"
+      },
+      {
+        "text": "das Theaterstück",
+        "file": "audio/bonus/chapter9/word-026.mp3"
+      },
+      {
+        "text": "das Impro-Theater",
+        "file": "audio/bonus/chapter9/word-027.mp3"
+      },
+      {
+        "text": "improvisieren",
+        "file": "audio/bonus/chapter9/word-028.mp3"
+      },
+      {
+        "text": "erfinden",
+        "file": "audio/bonus/chapter9/word-029.mp3"
+      },
+      {
+        "text": "anwenden",
+        "file": "audio/bonus/chapter9/word-030.mp3"
+      },
+      {
+        "text": "herumspringen",
+        "file": "audio/bonus/chapter9/word-031.mp3"
+      },
+      {
+        "text": "rennen",
+        "file": "audio/bonus/chapter9/word-032.mp3"
+      },
+      {
+        "text": "schreien",
+        "file": "audio/bonus/chapter9/word-033.mp3"
+      },
+      {
+        "text": "das Kostüm",
+        "file": "audio/bonus/chapter9/word-034.mp3"
+      },
+      {
+        "text": "die Uniform",
+        "file": "audio/bonus/chapter9/word-035.mp3"
+      },
+      {
+        "text": "der Dieb",
+        "file": "audio/bonus/chapter9/word-036.mp3"
+      },
+      {
+        "text": "die Diebin",
+        "file": "audio/bonus/chapter9/word-037.mp3"
+      },
+      {
+        "text": "aufführen",
+        "file": "audio/bonus/chapter9/word-038.mp3"
+      },
+      {
+        "text": "auftreten",
+        "file": "audio/bonus/chapter9/word-039.mp3"
+      },
+      {
+        "text": "umsetzen",
+        "file": "audio/bonus/chapter9/word-040.mp3"
+      },
+      {
+        "text": "veranstalten",
+        "file": "audio/bonus/chapter9/word-041.mp3"
+      },
+      {
+        "text": "sich schminken",
+        "file": "audio/bonus/chapter9/word-042.mp3"
+      },
+      {
+        "text": "die Frisur",
+        "file": "audio/bonus/chapter9/word-043.mp3"
+      },
+      {
+        "text": "die Mode",
+        "file": "audio/bonus/chapter9/word-044.mp3"
+      },
+      {
+        "text": "die Darstellung",
+        "file": "audio/bonus/chapter9/word-045.mp3"
+      },
+      {
+        "text": "die Vorstellung",
+        "file": "audio/bonus/chapter9/word-046.mp3"
+      },
+      {
+        "text": "zusehen",
+        "file": "audio/bonus/chapter9/word-047.mp3"
+      },
+      {
+        "text": "die Broschüre",
+        "file": "audio/bonus/chapter9/word-048.mp3"
+      },
+      {
+        "text": "das Büfett",
+        "file": "audio/bonus/chapter9/word-049.mp3"
+      },
+      {
+        "text": "der Snack",
+        "file": "audio/bonus/chapter9/word-050.mp3"
+      },
+      {
+        "text": "konsumieren",
+        "file": "audio/bonus/chapter9/word-051.mp3"
+      },
+      {
+        "text": "die Rose",
+        "file": "audio/bonus/chapter9/word-052.mp3"
+      },
+      {
+        "text": "der Spiegel",
+        "file": "audio/bonus/chapter9/word-053.mp3"
+      },
+      {
+        "text": "der Topf",
+        "file": "audio/bonus/chapter9/word-054.mp3"
+      },
+      {
+        "text": "die Vase",
+        "file": "audio/bonus/chapter9/word-055.mp3"
+      },
+      {
+        "text": "die Couch",
+        "file": "audio/bonus/chapter9/word-056.mp3"
+      },
+      {
+        "text": "der Backofen",
+        "file": "audio/bonus/chapter9/word-057.mp3"
+      },
+      {
+        "text": "die Briefmarke",
+        "file": "audio/bonus/chapter9/word-058.mp3"
+      },
+      {
+        "text": "der Kuli",
+        "file": "audio/bonus/chapter9/word-059.mp3"
+      },
+      {
+        "text": "clever",
+        "file": "audio/bonus/chapter9/word-060.mp3"
+      },
+      {
+        "text": "chaotisch",
+        "file": "audio/bonus/chapter9/word-061.mp3"
+      },
+      {
+        "text": "durcheinander",
+        "file": "audio/bonus/chapter9/word-062.mp3"
+      },
+      {
+        "text": "begrenzt",
+        "file": "audio/bonus/chapter9/word-063.mp3"
+      },
+      {
+        "text": "rund",
+        "file": "audio/bonus/chapter9/word-064.mp3"
+      },
+      {
+        "text": "steil",
+        "file": "audio/bonus/chapter9/word-065.mp3"
+      },
+      {
+        "text": "weich",
+        "file": "audio/bonus/chapter9/word-066.mp3"
+      },
+      {
+        "text": "talentiert",
+        "file": "audio/bonus/chapter9/word-067.mp3"
+      },
+      {
+        "text": "zeitlos",
+        "file": "audio/bonus/chapter9/word-068.mp3"
+      },
+      {
+        "text": "begeistert",
+        "file": "audio/bonus/chapter9/word-069.mp3"
+      },
+      {
+        "text": "dankbar für (+ Akk.)",
+        "file": "audio/bonus/chapter9/word-070.mp3"
+      },
+      {
+        "text": "behandeln",
+        "file": "audio/bonus/chapter9/word-071.mp3"
+      },
+      {
+        "text": "besprechen",
+        "file": "audio/bonus/chapter9/word-072.mp3"
+      },
+      {
+        "text": "bestehen aus (+ Dat.)",
+        "file": "audio/bonus/chapter9/word-073.mp3"
+      },
+      {
+        "text": "die Biene",
+        "file": "audio/bonus/chapter9/word-074.mp3"
+      },
+      {
+        "text": "einsperren",
+        "file": "audio/bonus/chapter9/word-075.mp3"
+      },
+      {
+        "text": "einzig",
+        "file": "audio/bonus/chapter9/word-076.mp3"
+      },
+      {
+        "text": "ersetzen",
+        "file": "audio/bonus/chapter9/word-077.mp3"
+      },
+      {
+        "text": "der Frieden",
+        "file": "audio/bonus/chapter9/word-078.mp3"
+      },
+      {
+        "text": "lange her sein",
+        "file": "audio/bonus/chapter9/word-079.mp3"
+      },
+      {
+        "text": "hinaufgehen",
+        "file": "audio/bonus/chapter9/word-080.mp3"
+      },
+      {
+        "text": "das Inland",
+        "file": "audio/bonus/chapter9/word-081.mp3"
+      },
+      {
+        "text": "die Mauer",
+        "file": "audio/bonus/chapter9/word-082.mp3"
+      },
+      {
+        "text": "der Meister",
+        "file": "audio/bonus/chapter9/word-083.mp3"
+      },
+      {
+        "text": "die Meisterin",
+        "file": "audio/bonus/chapter9/word-084.mp3"
+      },
+      {
+        "text": "das Missverständnis",
+        "file": "audio/bonus/chapter9/word-085.mp3"
+      },
+      {
+        "text": "die Nachbarschaft",
+        "file": "audio/bonus/chapter9/word-086.mp3"
+      },
+      {
+        "text": "der Neffe",
+        "file": "audio/bonus/chapter9/word-087.mp3"
+      },
+      {
+        "text": "nicht ... sondern ...",
+        "file": "audio/bonus/chapter9/word-088.mp3"
+      },
+      {
+        "text": "heimlich",
+        "file": "audio/bonus/chapter9/word-089.mp3"
+      },
+      {
+        "text": "scheinbar",
+        "file": "audio/bonus/chapter9/word-090.mp3"
+      },
+      {
+        "text": "schließen",
+        "file": "audio/bonus/chapter9/word-091.mp3"
+      },
+      {
+        "text": "das Referat",
+        "file": "audio/bonus/chapter9/word-092.mp3"
+      },
+      {
+        "text": "das Treppenhaus",
+        "file": "audio/bonus/chapter9/word-093.mp3"
+      },
+      {
+        "text": "die Stufe",
+        "file": "audio/bonus/chapter9/word-094.mp3"
+      },
+      {
+        "text": "die Umleitung",
+        "file": "audio/bonus/chapter9/word-095.mp3"
+      },
+      {
+        "text": "vergeblich",
+        "file": "audio/bonus/chapter9/word-096.mp3"
+      },
+      {
+        "text": "das Virus",
+        "file": "audio/bonus/chapter9/word-097.mp3"
+      },
+      {
+        "text": "die Qualifikation",
+        "file": "audio/bonus/chapter9/word-098.mp3"
+      },
+      {
+        "text": "der Schwerpunkt",
+        "file": "audio/bonus/chapter9/word-099.mp3"
+      },
+      {
+        "text": "das Treffen",
+        "file": "audio/bonus/chapter9/word-100.mp3"
+      },
+      {
+        "text": "der Vordergrund",
+        "file": "audio/bonus/chapter9/word-101.mp3"
+      },
+      {
+        "text": "der Hintergrund",
+        "file": "audio/bonus/chapter9/word-102.mp3"
+      },
+      {
+        "text": "in der Mitte",
+        "file": "audio/bonus/chapter9/word-103.mp3"
+      },
+      {
+        "text": "die Ausstellung",
+        "file": "audio/bonus/chapter9/word-104.mp3"
+      },
+      {
+        "text": "das Gemälde",
+        "file": "audio/bonus/chapter9/word-105.mp3"
+      },
+      {
+        "text": "das Gebäude",
+        "file": "audio/bonus/chapter9/word-106.mp3"
+      },
+      {
+        "text": "die Architektur",
+        "file": "audio/bonus/chapter9/word-107.mp3"
+      },
+      {
+        "text": "die Hauswand",
+        "file": "audio/bonus/chapter9/word-108.mp3"
+      },
+      {
+        "text": "das Graffiti",
+        "file": "audio/bonus/chapter9/word-109.mp3"
+      },
+      {
+        "text": "die Stimmung",
+        "file": "audio/bonus/chapter9/word-110.mp3"
+      },
+      {
+        "text": "die Brücke",
+        "file": "audio/bonus/chapter9/word-111.mp3"
+      },
+      {
+        "text": "das Schloss",
+        "file": "audio/bonus/chapter9/word-112.mp3"
+      },
+      {
+        "text": "etwas schön finden",
+        "file": "audio/bonus/chapter9/word-113.mp3"
+      },
+      {
+        "text": "auf den ersten Blick",
+        "file": "audio/bonus/chapter9/word-114.mp3"
+      },
+      {
+        "text": "zum Glück",
+        "file": "audio/bonus/chapter9/word-115.mp3"
+      },
+      {
+        "text": "zwar ... aber ...",
+        "file": "audio/bonus/chapter9/word-116.mp3"
+      },
+      {
+        "text": "außerdem",
+        "file": "audio/bonus/chapter9/word-117.mp3"
+      },
+      {
+        "text": "die meisten",
+        "file": "audio/bonus/chapter9/word-118.mp3"
+      },
+      {
+        "text": "sich für etwas interessieren",
+        "file": "audio/bonus/chapter9/word-119.mp3"
+      },
+      {
+        "text": "sich etwas ansehen",
+        "file": "audio/bonus/chapter9/word-120.mp3"
+      },
+      {
+        "text": "Darf ich noch mal nachfragen?",
+        "file": "audio/bonus/chapter9/word-121.mp3"
+      },
+      {
+        "text": "Habe ich richtig verstanden, dass ...?",
+        "file": "audio/bonus/chapter9/word-122.mp3"
+      },
+      {
+        "text": "Könntest du mir das noch einmal erklären?",
+        "file": "audio/bonus/chapter9/word-123.mp3"
+      },
+      {
+        "text": "Mich würde genauer interessieren, ...",
+        "file": "audio/bonus/chapter9/word-124.mp3"
+      },
+      {
+        "text": "Ich bin mir nicht sicher, ob ...",
+        "file": "audio/bonus/chapter9/word-125.mp3"
+      },
+      {
+        "text": "nicht nur ... sondern auch ...",
+        "file": "audio/bonus/chapter9/word-126.mp3"
+      },
+      {
+        "text": "ziemlich",
+        "file": "audio/bonus/chapter9/word-127.mp3"
+      },
+      {
+        "text": "eher",
+        "file": "audio/bonus/chapter9/word-128.mp3"
+      },
+      {
+        "text": "eigentlich",
+        "file": "audio/bonus/chapter9/word-129.mp3"
+      },
+      {
+        "text": "relativ",
+        "file": "audio/bonus/chapter9/word-130.mp3"
+      },
+      {
+        "text": "ich freue mich darauf, ...",
+        "file": "audio/bonus/chapter9/word-131.mp3"
+      }
+    ],
+    "chapter9_examples": [
+      {
+        "text": "Das Kunstwerk gefällt mir, obwohl es sehr ungewöhnlich ist.",
+        "file": "audio/bonus/chapter9/example-000.mp3"
+      },
+      {
+        "text": "Die Installation in der Galerie ist wirklich interessant.",
+        "file": "audio/bonus/chapter9/example-001.mp3"
+      },
+      {
+        "text": "Vor dem Museum steht eine große Statue.",
+        "file": "audio/bonus/chapter9/example-002.mp3"
+      },
+      {
+        "text": "Wir treffen uns am Brunnen auf dem Platz.",
+        "file": "audio/bonus/chapter9/example-003.mp3"
+      },
+      {
+        "text": "Bei der Auktion wurde das Bild verkauft.",
+        "file": "audio/bonus/chapter9/example-004.mp3"
+      },
+      {
+        "text": "Ist das ein Original oder eine Kopie?",
+        "file": "audio/bonus/chapter9/example-005.mp3"
+      },
+      {
+        "text": "Das ist die originale Version des Bildes.",
+        "file": "audio/bonus/chapter9/example-006.mp3"
+      },
+      {
+        "text": "Am Samstag besuchen wir eine kleine Galerie.",
+        "file": "audio/bonus/chapter9/example-007.mp3"
+      },
+      {
+        "text": "Die Eröffnung der Ausstellung ist am Freitag.",
+        "file": "audio/bonus/chapter9/example-008.mp3"
+      },
+      {
+        "text": "Das Bild regt mich zum Nachdenken an.",
+        "file": "audio/bonus/chapter9/example-009.mp3"
+      },
+      {
+        "text": "Moderne Kunst spricht mich nicht immer an.",
+        "file": "audio/bonus/chapter9/example-010.mp3"
+      },
+      {
+        "text": "Die Künstlerin arbeitet gern mit Ölfarben.",
+        "file": "audio/bonus/chapter9/example-011.mp3"
+      },
+      {
+        "text": "Das ist nicht mein Geschmack, aber ich verstehe die Idee.",
+        "file": "audio/bonus/chapter9/example-012.mp3"
+      },
+      {
+        "text": "Der Käufer möchte das Bild mit nach Hause nehmen.",
+        "file": "audio/bonus/chapter9/example-013.mp3"
+      },
+      {
+        "text": "Die Käuferin fragt nach dem Preis.",
+        "file": "audio/bonus/chapter9/example-014.mp3"
+      },
+      {
+        "text": "Das ist eine sehr künstlerische Darstellung.",
+        "file": "audio/bonus/chapter9/example-015.mp3"
+      },
+      {
+        "text": "Bei dem Objekt handelt es sich um eine Kopie.",
+        "file": "audio/bonus/chapter9/example-016.mp3"
+      },
+      {
+        "text": "Bitte berühre das Kunstwerk nicht, damit du es nicht beschädigst.",
+        "file": "audio/bonus/chapter9/example-017.mp3"
+      },
+      {
+        "text": "Die Putzfirma kommt morgen früh.",
+        "file": "audio/bonus/chapter9/example-018.mp3"
+      },
+      {
+        "text": "Meine Freunde musizieren oft zusammen.",
+        "file": "audio/bonus/chapter9/example-019.mp3"
+      },
+      {
+        "text": "Dieses Lied bewegt mich jedes Mal.",
+        "file": "audio/bonus/chapter9/example-020.mp3"
+      },
+      {
+        "text": "Meine Nichte singt im Schulchor.",
+        "file": "audio/bonus/chapter9/example-021.mp3"
+      },
+      {
+        "text": "Meine Großmutter kennt viele alte Volkslieder.",
+        "file": "audio/bonus/chapter9/example-022.mp3"
+      },
+      {
+        "text": "Der Gedanke gefällt mir, aber ich muss noch darüber nachdenken.",
+        "file": "audio/bonus/chapter9/example-023.mp3"
+      },
+      {
+        "text": "Das ist eine wichtige Tradition in unserer Familie.",
+        "file": "audio/bonus/chapter9/example-024.mp3"
+      },
+      {
+        "text": "Zu diesem Fest gibt es traditionelles Essen.",
+        "file": "audio/bonus/chapter9/example-025.mp3"
+      },
+      {
+        "text": "Wir sehen uns heute Abend ein Theaterstück an.",
+        "file": "audio/bonus/chapter9/example-026.mp3"
+      },
+      {
+        "text": "Beim Impro-Theater kennt niemand den Text vorher.",
+        "file": "audio/bonus/chapter9/example-027.mp3"
+      },
+      {
+        "text": "Wenn etwas nicht klappt, müssen wir improvisieren.",
+        "file": "audio/bonus/chapter9/example-028.mp3"
+      },
+      {
+        "text": "Wir erfinden zusammen eine lustige Geschichte.",
+        "file": "audio/bonus/chapter9/example-029.mp3"
+      },
+      {
+        "text": "Ich möchte diese Technik im Alltag anwenden.",
+        "file": "audio/bonus/chapter9/example-030.mp3"
+      },
+      {
+        "text": "Die Kinder springen im Garten herum.",
+        "file": "audio/bonus/chapter9/example-031.mp3"
+      },
+      {
+        "text": "Ich musste rennen, um den Zug zu erwischen.",
+        "file": "audio/bonus/chapter9/example-032.mp3"
+      },
+      {
+        "text": "Du musst nicht schreien, ich kann dich hören.",
+        "file": "audio/bonus/chapter9/example-033.mp3"
+      },
+      {
+        "text": "Für das Theaterstück braucht sie ein Kostüm.",
+        "file": "audio/bonus/chapter9/example-034.mp3"
+      },
+      {
+        "text": "Der Mitarbeiter trägt eine Uniform.",
+        "file": "audio/bonus/chapter9/example-035.mp3"
+      },
+      {
+        "text": "Die Polizei sucht nach einem Dieb.",
+        "file": "audio/bonus/chapter9/example-036.mp3"
+      },
+      {
+        "text": "Im Theaterstück spielt sie eine Diebin.",
+        "file": "audio/bonus/chapter9/example-037.mp3"
+      },
+      {
+        "text": "Die Gruppe führt ein neues Theaterstück auf.",
+        "file": "audio/bonus/chapter9/example-038.mp3"
+      },
+      {
+        "text": "Meine Freundin tritt morgen auf der Bühne auf.",
+        "file": "audio/bonus/chapter9/example-039.mp3"
+      },
+      {
+        "text": "Wir möchten diese Idee gemeinsam umsetzen.",
+        "file": "audio/bonus/chapter9/example-040.mp3"
+      },
+      {
+        "text": "Die Galerie veranstaltet am Freitag ein Konzert.",
+        "file": "audio/bonus/chapter9/example-041.mp3"
+      },
+      {
+        "text": "Ich schminke mich nur selten.",
+        "file": "audio/bonus/chapter9/example-042.mp3"
+      },
+      {
+        "text": "Deine neue Frisur steht dir gut.",
+        "file": "audio/bonus/chapter9/example-043.mp3"
+      },
+      {
+        "text": "Diese Mode gefällt mir überhaupt nicht.",
+        "file": "audio/bonus/chapter9/example-044.mp3"
+      },
+      {
+        "text": "Die Darstellung im Film wirkt sehr realistisch.",
+        "file": "audio/bonus/chapter9/example-045.mp3"
+      },
+      {
+        "text": "Wann beginnt die Vorstellung?",
+        "file": "audio/bonus/chapter9/example-046.mp3"
+      },
+      {
+        "text": "Ich sehe dir gern beim Malen zu.",
+        "file": "audio/bonus/chapter9/example-047.mp3"
+      },
+      {
+        "text": "In der Broschüre stehen alle Öffnungszeiten.",
+        "file": "audio/bonus/chapter9/example-048.mp3"
+      },
+      {
+        "text": "Nach der Veranstaltung gibt es ein kleines Büfett.",
+        "file": "audio/bonus/chapter9/example-049.mp3"
+      },
+      {
+        "text": "Ich nehme einen Snack für unterwegs mit.",
+        "file": "audio/bonus/chapter9/example-050.mp3"
+      },
+      {
+        "text": "Viele Menschen konsumieren zu viel Zucker.",
+        "file": "audio/bonus/chapter9/example-051.mp3"
+      },
+      {
+        "text": "Ich habe eine Rose für dich mitgebracht.",
+        "file": "audio/bonus/chapter9/example-052.mp3"
+      },
+      {
+        "text": "Im Flur hängt ein großer Spiegel.",
+        "file": "audio/bonus/chapter9/example-053.mp3"
+      },
+      {
+        "text": "Der Topf steht noch auf dem Herd.",
+        "file": "audio/bonus/chapter9/example-054.mp3"
+      },
+      {
+        "text": "Die Blumen stehen in einer Vase.",
+        "file": "audio/bonus/chapter9/example-055.mp3"
+      },
+      {
+        "text": "Nach der Arbeit setze ich mich auf die Couch.",
+        "file": "audio/bonus/chapter9/example-056.mp3"
+      },
+      {
+        "text": "Der Backofen ist schon vorgeheizt.",
+        "file": "audio/bonus/chapter9/example-057.mp3"
+      },
+      {
+        "text": "Wo kann ich eine Briefmarke kaufen?",
+        "file": "audio/bonus/chapter9/example-058.mp3"
+      },
+      {
+        "text": "Hast du kurz einen Kuli für mich?",
+        "file": "audio/bonus/chapter9/example-059.mp3"
+      },
+      {
+        "text": "Das ist eine clevere Lösung für unser Problem.",
+        "file": "audio/bonus/chapter9/example-060.mp3"
+      },
+      {
+        "text": "Heute war es auf der Arbeit ziemlich chaotisch.",
+        "file": "audio/bonus/chapter9/example-061.mp3"
+      },
+      {
+        "text": "Nach dem Umzug ist alles noch durcheinander.",
+        "file": "audio/bonus/chapter9/example-062.mp3"
+      },
+      {
+        "text": "Die Anzahl der Plätze ist begrenzt.",
+        "file": "audio/bonus/chapter9/example-063.mp3"
+      },
+      {
+        "text": "Der Tisch ist rund und steht in der Küche.",
+        "file": "audio/bonus/chapter9/example-064.mp3"
+      },
+      {
+        "text": "Der Weg zum Bahnhof ist ziemlich steil.",
+        "file": "audio/bonus/chapter9/example-065.mp3"
+      },
+      {
+        "text": "Das Kissen fühlt sich sehr weich an.",
+        "file": "audio/bonus/chapter9/example-066.mp3"
+      },
+      {
+        "text": "Sie ist eine sehr talentierte Musikerin.",
+        "file": "audio/bonus/chapter9/example-067.mp3"
+      },
+      {
+        "text": "Diese Jacke hat ein zeitloses Design.",
+        "file": "audio/bonus/chapter9/example-068.mp3"
+      },
+      {
+        "text": "Ich bin von der Ausstellung begeistert.",
+        "file": "audio/bonus/chapter9/example-069.mp3"
+      },
+      {
+        "text": "Ich bin dir für deine Hilfe sehr dankbar.",
+        "file": "audio/bonus/chapter9/example-070.mp3"
+      },
+      {
+        "text": "Wir behandeln dieses Thema morgen im Kurs.",
+        "file": "audio/bonus/chapter9/example-071.mp3"
+      },
+      {
+        "text": "Können wir das Problem morgen besprechen?",
+        "file": "audio/bonus/chapter9/example-072.mp3"
+      },
+      {
+        "text": "Unsere Gruppe besteht aus fünf Personen.",
+        "file": "audio/bonus/chapter9/example-073.mp3"
+      },
+      {
+        "text": "Eine Biene sitzt auf der Blume.",
+        "file": "audio/bonus/chapter9/example-074.mp3"
+      },
+      {
+        "text": "Bitte sperr die Katze nicht im Zimmer ein.",
+        "file": "audio/bonus/chapter9/example-075.mp3"
+      },
+      {
+        "text": "Das ist meine einzige freie Stunde heute.",
+        "file": "audio/bonus/chapter9/example-076.mp3"
+      },
+      {
+        "text": "Wir müssen die kaputte Lampe ersetzen.",
+        "file": "audio/bonus/chapter9/example-077.mp3"
+      },
+      {
+        "text": "Ich wünsche mir mehr Frieden in der Welt.",
+        "file": "audio/bonus/chapter9/example-078.mp3"
+      },
+      {
+        "text": "Das ist schon lange her, aber ich erinnere mich gut daran.",
+        "file": "audio/bonus/chapter9/example-079.mp3"
+      },
+      {
+        "text": "Wir gehen die Treppe hinauf.",
+        "file": "audio/bonus/chapter9/example-080.mp3"
+      },
+      {
+        "text": "Ein Paket ins Inland ist oft günstiger.",
+        "file": "audio/bonus/chapter9/example-081.mp3"
+      },
+      {
+        "text": "An der alten Mauer sieht man ein großes Graffiti.",
+        "file": "audio/bonus/chapter9/example-082.mp3"
+      },
+      {
+        "text": "Der Meister erklärt mir, wie die Reparatur funktioniert.",
+        "file": "audio/bonus/chapter9/example-083.mp3"
+      },
+      {
+        "text": "Die Meisterin hat viel Erfahrung mit Holz.",
+        "file": "audio/bonus/chapter9/example-084.mp3"
+      },
+      {
+        "text": "Entschuldigung, das war ein Missverständnis.",
+        "file": "audio/bonus/chapter9/example-085.mp3"
+      },
+      {
+        "text": "Unsere Nachbarschaft ist sehr ruhig.",
+        "file": "audio/bonus/chapter9/example-086.mp3"
+      },
+      {
+        "text": "Mein Neffe kommt am Wochenende zu Besuch.",
+        "file": "audio/bonus/chapter9/example-087.mp3"
+      },
+      {
+        "text": "Ich fahre nicht mit dem Auto, sondern mit der Bahn.",
+        "file": "audio/bonus/chapter9/example-088.mp3"
+      },
+      {
+        "text": "Die Kinder haben heimlich Süßigkeiten gegessen.",
+        "file": "audio/bonus/chapter9/example-089.mp3"
+      },
+      {
+        "text": "Die Aufgabe ist scheinbar einfach, aber sie ist schwierig.",
+        "file": "audio/bonus/chapter9/example-090.mp3"
+      },
+      {
+        "text": "Bitte schließ das Fenster, es ist kalt.",
+        "file": "audio/bonus/chapter9/example-091.mp3"
+      },
+      {
+        "text": "Ich muss morgen ein Referat halten.",
+        "file": "audio/bonus/chapter9/example-092.mp3"
+      },
+      {
+        "text": "Im Treppenhaus ist das Licht kaputt.",
+        "file": "audio/bonus/chapter9/example-093.mp3"
+      },
+      {
+        "text": "Achtung, hier kommt eine Stufe!",
+        "file": "audio/bonus/chapter9/example-094.mp3"
+      },
+      {
+        "text": "Wegen der Baustelle gibt es eine Umleitung.",
+        "file": "audio/bonus/chapter9/example-095.mp3"
+      },
+      {
+        "text": "Ich habe vergeblich versucht, sie anzurufen.",
+        "file": "audio/bonus/chapter9/example-096.mp3"
+      },
+      {
+        "text": "Ein Virus kann sich schnell verbreiten.",
+        "file": "audio/bonus/chapter9/example-097.mp3"
+      },
+      {
+        "text": "Für diese Stelle brauche ich eine passende Qualifikation.",
+        "file": "audio/bonus/chapter9/example-098.mp3"
+      },
+      {
+        "text": "Mein Schwerpunkt liegt auf Datenanalyse.",
+        "file": "audio/bonus/chapter9/example-099.mp3"
+      },
+      {
+        "text": "Unser Treffen beginnt um zehn Uhr.",
+        "file": "audio/bonus/chapter9/example-100.mp3"
+      },
+      {
+        "text": "Im Vordergrund des Bildes sieht man zwei Menschen.",
+        "file": "audio/bonus/chapter9/example-101.mp3"
+      },
+      {
+        "text": "Im Hintergrund stehen hohe Gebäude.",
+        "file": "audio/bonus/chapter9/example-102.mp3"
+      },
+      {
+        "text": "In der Mitte des Bildes steht ein Baum.",
+        "file": "audio/bonus/chapter9/example-103.mp3"
+      },
+      {
+        "text": "Welche Ausstellung hat dir am besten gefallen?",
+        "file": "audio/bonus/chapter9/example-104.mp3"
+      },
+      {
+        "text": "Dieses Gemälde gefällt mir besonders gut.",
+        "file": "audio/bonus/chapter9/example-105.mp3"
+      },
+      {
+        "text": "Das Gebäude sieht von außen sehr modern aus.",
+        "file": "audio/bonus/chapter9/example-106.mp3"
+      },
+      {
+        "text": "Ich interessiere mich für moderne Architektur.",
+        "file": "audio/bonus/chapter9/example-107.mp3"
+      },
+      {
+        "text": "An der Hauswand wurde ein buntes Bild gemalt.",
+        "file": "audio/bonus/chapter9/example-108.mp3"
+      },
+      {
+        "text": "Dieses Graffiti gefällt mir wirklich gut.",
+        "file": "audio/bonus/chapter9/example-109.mp3"
+      },
+      {
+        "text": "Die Stimmung auf dem Foto ist sehr ruhig.",
+        "file": "audio/bonus/chapter9/example-110.mp3"
+      },
+      {
+        "text": "Wir gehen über die Brücke zum Museum.",
+        "file": "audio/bonus/chapter9/example-111.mp3"
+      },
+      {
+        "text": "Am Wochenende haben wir ein altes Schloss besichtigt.",
+        "file": "audio/bonus/chapter9/example-112.mp3"
+      },
+      {
+        "text": "Ich finde dieses Bild wirklich schön.",
+        "file": "audio/bonus/chapter9/example-113.mp3"
+      },
+      {
+        "text": "Auf den ersten Blick wirkt das Bild chaotisch.",
+        "file": "audio/bonus/chapter9/example-114.mp3"
+      },
+      {
+        "text": "Zum Glück habe ich den Bus noch erwischt.",
+        "file": "audio/bonus/chapter9/example-115.mp3"
+      },
+      {
+        "text": "Ich bin zwar müde, aber ich gehe trotzdem mit.",
+        "file": "audio/bonus/chapter9/example-116.mp3"
+      },
+      {
+        "text": "Das Museum ist interessant und außerdem kostenlos.",
+        "file": "audio/bonus/chapter9/example-117.mp3"
+      },
+      {
+        "text": "Die meisten Bilder gefallen mir gut.",
+        "file": "audio/bonus/chapter9/example-118.mp3"
+      },
+      {
+        "text": "Ich interessiere mich für moderne Kunst.",
+        "file": "audio/bonus/chapter9/example-119.mp3"
+      },
+      {
+        "text": "Wollen wir uns die Ausstellung zusammen ansehen?",
+        "file": "audio/bonus/chapter9/example-120.mp3"
+      },
+      {
+        "text": "Darf ich noch mal nachfragen, wie viel der Eintritt kostet?",
+        "file": "audio/bonus/chapter9/example-121.mp3"
+      },
+      {
+        "text": "Habe ich richtig verstanden, dass die Führung kostenlos ist?",
+        "file": "audio/bonus/chapter9/example-122.mp3"
+      },
+      {
+        "text": "Könntest du mir das noch einmal erklären? Ich habe es nicht verstanden.",
+        "file": "audio/bonus/chapter9/example-123.mp3"
+      },
+      {
+        "text": "Mich würde genauer interessieren, wie das Kunstwerk entstanden ist.",
+        "file": "audio/bonus/chapter9/example-124.mp3"
+      },
+      {
+        "text": "Ich bin mir nicht sicher, ob das Museum heute geöffnet ist.",
+        "file": "audio/bonus/chapter9/example-125.mp3"
+      },
+      {
+        "text": "Das Konzert war nicht nur spannend, sondern auch lustig.",
+        "file": "audio/bonus/chapter9/example-126.mp3"
+      },
+      {
+        "text": "Die Ausstellung ist ziemlich interessant.",
+        "file": "audio/bonus/chapter9/example-127.mp3"
+      },
+      {
+        "text": "Ich mag eher moderne Bilder.",
+        "file": "audio/bonus/chapter9/example-128.mp3"
+      },
+      {
+        "text": "Eigentlich wollte ich heute zu Hause bleiben.",
+        "file": "audio/bonus/chapter9/example-129.mp3"
+      },
+      {
+        "text": "Das Museum ist relativ klein, aber sehr schön.",
+        "file": "audio/bonus/chapter9/example-130.mp3"
+      },
+      {
+        "text": "Ich freue mich darauf, die Ausstellung zu sehen.",
+        "file": "audio/bonus/chapter9/example-131.mp3"
+      }
     ]
   },
   "bonus_voice": {
@@ -11617,7 +12677,8 @@
     "separate_word_and_example_recordings": true,
     "counts": {
       "post": 32,
-      "chapter8": 113
+      "chapter8": 113,
+      "chapter9": 132
     }
   }
 }
