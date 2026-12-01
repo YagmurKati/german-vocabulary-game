@@ -1,0 +1,105 @@
+name: Add today's DHL + Chapter 8 + Chapter 9 30-minute Victoria listening
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-bonus-long-listening
+  cancel-in-progress: false
+
+jobs:
+  generate_bonus_listening:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - name: Check out WortFlip main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Install Python 3.11 for Piper speech synthesis
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Node.js for CI validation
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check ffmpeg and install the free English speech synthesizer
+        run: |
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+          python -m pip install piper-tts==1.8.0
+          python -m piper.download_voices en_US-lessac-medium
+      - name: Build new continuous Victoria recordings at 100%, 80%, 60%, 40% German speeds
+        run: python scripts/generate_bonus_30min.py
+      - name: Check actual MP3 durations and complete card coverage
+        run: python scripts/generate_bonus_30min.py --check
+      - name: Upload new MP3s to a PUBLIC GitHub Release (keeps Pages under 1 GB)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG=wortflip-bonus-listening-20261201
+          mkdir -p release-upload
+          python - <<'PYCODE'
+          from pathlib import Path
+          import json, shutil
+          catalog=json.loads(Path('listening/30min-bonus-sessions.json').read_text(encoding='utf-8'))
+          for session in catalog['sessions']:
+              for speed in ('100','80','60','40'):
+                  source=Path('listening/audio30/speeds')/speed/(session['id']+'.mp3')
+                  target=Path('release-upload')/(session['id']+'-'+speed+'.mp3')
+                  assert source.is_file() and source.stat().st_size>=300000, source
+                  shutil.copyfile(source,target)
+          print('Prepared',len(list(Path('release-upload').glob('*.mp3'))),'MP3 assets for the release')
+          PYCODE
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title 'WortFlip bonus 30-minute Victoria listening' \
+              --notes 'Continuous bilingual MP3s for DHL/Post, Chapter 8 and Chapter 9 (German 100/80/60/40%; English 100%).'
+          gh release upload "$TAG" release-upload/*.mp3 --clobber
+          gh release view "$TAG" --json assets > release-assets.json
+          python - <<'PYCODE'
+          from pathlib import Path
+          import json
+          catalog=json.loads(Path('listening/30min-bonus-sessions.json').read_text(encoding='utf-8'))
+          release=json.loads(Path('release-assets.json').read_text(encoding='utf-8'))
+          names={asset['name']:asset['size'] for asset in release['assets']}
+          required={session['id']+'-'+speed+'.mp3' for session in catalog['sessions'] for speed in ('100','80','60','40')}
+          missing=[name for name in sorted(required) if names.get(name,0)<300000]
+          assert not missing, f'Missing or incomplete release assets: {missing}'
+          print(f'Confirmed {len(required)} uploaded GitHub Release assets (no Git/Pages bloat)')
+          PYCODE
+      - name: Connect new sessions to the existing 30-minute player and CI
+        run: python scripts/install_bonus_30min.py
+      - name: Verify the full existing game and the new catalogs before publishing
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m py_compile scripts/generate_bonus_30min.py scripts/install_bonus_30min.py
+          python tests/validate_repo.py
+      - name: Commit only small session catalogs, player, cache and CI checks
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Large MP3s are GitHub Release assets, NOT tracked by Git or Pages.
+          git add listening/30min-bonus-sessions.json listening/30min-bonus-device-cards.json \
+            listening/30-minute.html tests/validate_repo.py tests/wortflip.spec.cjs \
+            .github/workflows/ci.yml sw.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add four-speed continuous Victoria listening for 277 bonus cards'
+            git push origin main
+          else
+            echo 'Bonus listening sessions are already installed.'
+          fi
+      - name: Start existing gated CI and GitHub Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # GITHUB_TOKEN commits do not automatically trigger push workflows.
+          # The existing CI validates all data/assets and runs Playwright before Pages deployment.
+          gh workflow run ci.yml --ref main
+          echo 'Started gated CI. Wait for its green check before using the published site.'
