@@ -1,0 +1,64 @@
+name: Add practical Post and Packages flashcards
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  add_post_flashcards:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the latest WortFlip source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          ref: main
+
+      - name: Prepare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Add curated Post & Pakete cards to the existing game
+        run: python3 scripts/add_post_cards.py
+
+      - name: Check Python source and embedded bonus card data
+        run: |
+          python3 -m py_compile scripts/add_post_cards.py tests/validate_repo.py
+          python3 - <<'PY'
+          import json,re
+          from pathlib import Path
+          src=Path('index.html').read_text(encoding='utf-8')
+          match=re.search(r'const POST_CARDS=(\[.*\]); // wortflip-post-data-v1',src)
+          assert match, 'Could not find embedded Post flashcards'
+          cards=json.loads(match.group(1))
+          assert cards==json.loads(Path('data/post-cards.json').read_text(encoding='utf-8'))['cards']
+          assert len(cards)==32
+          print(f'Validated {len(cards)} independent Post & Pakete flashcards.')
+          PY
+
+      - name: Commit only the game UI, cache and CI test changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html sw.js tests/validate_repo.py tests/wortflip.spec.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add 32 Post & Pakete everyday German flashcards and tests'
+            git push origin main
+          else
+            echo 'The Post & Pakete flashcards are already installed.'
+          fi
+
+      - name: Run existing gated CI and Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Pushes made with GITHUB_TOKEN do not normally trigger other workflows.
+          # Explicitly dispatch the existing CI workflow, which deploys ONLY if
+          # the vocabulary checks and Playwright browser tests both pass.
+          gh workflow run ci.yml --ref main
+          echo 'Triggered the existing gated WortFlip CI workflow.'
