@@ -1,0 +1,111 @@
+name: Add DHL and Chapter 8 flashcards with Victoria recordings
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wortflip-bonus-victoria-decks
+  cancel-in-progress: false
+
+jobs:
+  record_victoria:
+    name: Generate Victoria clips (${{ matrix.deck }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        deck: [post, chapter8]
+    steps:
+      - name: Check out WortFlip
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run free Victoria German voice model locally
+        run: |
+          docker run -d --name wortflip-victoria \
+            -e KOKOROTTS_DEVICE=cpu \
+            -p 127.0.0.1:7860:7860 \
+            ghcr.io/hangry-labs/kokorotts:v1.0_tiny
+          python - <<'PY'
+          import time,urllib.request
+          for i in range(120):
+              try:
+                  with urllib.request.urlopen('http://127.0.0.1:7860/health/ready',timeout=5) as r:
+                      if r.status == 200:
+                          print('Victoria server ready.'); break
+              except Exception: pass
+              time.sleep(5)
+          else: raise SystemExit('The free Victoria server did not start.')
+          PY
+      - name: Generate natural-speed German words and everyday examples
+        run: |
+          python scripts/generate_bonus_victoria.py \
+            --deck '${{ matrix.deck }}' \
+            --output 'bonus-out/${{ matrix.deck }}'
+      - name: Store completed speech without changing the app yet
+        uses: actions/upload-artifact@v4
+        with:
+          name: victoria-bonus-${{ matrix.deck }}
+          path: bonus-out/${{ matrix.deck }}/*.mp3
+          if-no-files-found: error
+          retention-days: 7
+      - name: Voice server diagnostics on failure
+        if: failure()
+        run: docker logs --tail=80 wortflip-victoria || true
+
+  install_and_publish:
+    name: Validate, add bonus decks and commit
+    needs: record_victoria
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Check out WortFlip
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Set up Node.js for JavaScript syntax validation
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Retrieve all 64 recorded DHL German clips
+        uses: actions/download-artifact@v4
+        with:
+          name: victoria-bonus-post
+          path: audio/bonus/post
+      - name: Retrieve all 226 recorded textbook German clips
+        uses: actions/download-artifact@v4
+        with:
+          name: victoria-bonus-chapter8
+          path: audio/bonus/chapter8
+      - name: Install both new libraries only after all recordings are available
+        run: |
+          python scripts/install_bonus_flashcards.py
+          python -m compileall -q scripts tests
+          python tests/validate_repo.py
+      - name: Commit only when vocabulary, audio and assets validate
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html sw.js audio/tracks.json audio/bonus/ \
+            tests/validate_repo.py tests/wortflip.spec.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add DHL and Chapter 8 flashcards with Victoria word and example audio'
+            git push
+          else
+            echo 'Both recorded bonus libraries already installed.'
+          fi
+      - name: Explain deployment gate
+        run: |
+          echo 'Your existing ci.yml workflow now tests the new commit.'
+          echo 'GitHub Pages is published only if its validation and Playwright jobs pass.'
