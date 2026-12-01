@@ -91,9 +91,12 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           # Large MP3s are GitHub Release assets, NOT tracked by Git or Pages.
+          # GitHub's token cannot push workflow-file edits without special permissions.
+          # Keep the existing CI workflow unchanged; the catalog and app tests are still committed.
+          git restore -- .github/workflows/ci.yml
           git add listening/30min-bonus-sessions.json listening/30min-bonus-device-cards.json \
             listening/30-minute.html tests/validate_repo.py tests/wortflip.spec.cjs \
-            .github/workflows/ci.yml sw.js
+            sw.js
           if ! git diff --cached --quiet; then
             git commit -m 'Add four-speed continuous Victoria listening for 277 bonus cards'
             git push origin main
