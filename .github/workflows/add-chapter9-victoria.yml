@@ -1,0 +1,120 @@
+name: Add Chapter 9 art and everyday flashcards with Victoria
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wortflip-chapter9-victoria
+  cancel-in-progress: false
+
+jobs:
+  record_victoria:
+    name: Generate Chapter 9 Victoria recordings (${{ matrix.batch }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+          - {batch: part-1, start: 0, end: 66}
+          - {batch: part-2, start: 66, end: 132}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check complete Chapter 9 source data
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('data/chapter9-cards.json').read_text(encoding='utf-8'))
+          assert len(d['cards'])==132
+          print('Chapter 9 vocabulary available: 132 cards')
+          PY
+      - name: Start free Victoria speech server
+        run: |
+          docker run -d --name wortflip-victoria \
+            -e KOKOROTTS_DEVICE=cpu \
+            -p 127.0.0.1:7860:7860 \
+            ghcr.io/hangry-labs/kokorotts:v1.0_tiny
+          python - <<'PY'
+          import time,urllib.request
+          for i in range(120):
+              try:
+                  with urllib.request.urlopen('http://127.0.0.1:7860/health/ready',timeout=5) as r:
+                      if r.status==200:
+                          print('Victoria server ready.'); break
+              except Exception: pass
+              time.sleep(5)
+          else: raise SystemExit('Victoria server did not start')
+          PY
+      - name: Record German words and everyday examples at original 100% speed
+        run: |
+          python scripts/add_chapter9_victoria.py generate \
+            --start '${{ matrix.start }}' \
+            --end '${{ matrix.end }}' \
+            --output chapter9-audio
+      - name: Save complete recording batch
+        uses: actions/upload-artifact@v4
+        with:
+          name: chapter9-victoria-${{ matrix.batch }}
+          path: chapter9-audio/*.mp3
+          if-no-files-found: error
+          retention-days: 7
+      - name: Victoria diagnostic logs on failure
+        if: failure()
+        run: docker logs --tail=80 wortflip-victoria || true
+
+  publish:
+    name: Validate and commit Chapter 9; CI controls Pages deployment
+    needs: record_victoria
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Collect 264 Victoria word/example MP3s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chapter9-victoria-*
+          merge-multiple: true
+          path: audio/bonus/chapter9
+      - name: Check complete audio set and install additive cards
+        run: |
+          python scripts/add_chapter9_victoria.py install
+          python - <<'PY'
+          from pathlib import Path
+          p=list(Path('audio/bonus/chapter9').glob('*.mp3'))
+          assert len(p)==264, f'Expected 264 recordings, got {len(p)}'
+          print('264 natural-speed Victoria recordings present')
+          PY
+      - name: Validate the entire WortFlip app, audio and image references
+        run: |
+          python tests/validate_repo.py
+          python -m compileall -q scripts tests
+      - name: Commit only after static validation succeeds
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html audio/tracks.json audio/bonus/chapter9/ sw.js \
+            tests/validate_repo.py tests/wortflip.spec.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add Chapter 9 art and everyday flashcards with Victoria audio'
+            git push origin HEAD:main
+          fi
+      - name: Automatic deployment is gated by CI
+        run: |
+          echo 'The push triggers .github/workflows/ci.yml, which runs Playwright'
+          echo 'and deploys to GitHub Pages ONLY if all tests pass.'
