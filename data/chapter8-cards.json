@@ -1,0 +1,1137 @@
+{
+  "version": 1,
+  "title": "Kapitel 8 – Useful everyday German",
+  "description": "Selected vocabulary from the two photographed Chapter 8 pages; everyday usage examples authored for practice.",
+  "cards": [
+    {
+      "topic": "Health & fitness",
+      "de": "fit und gesund bleiben",
+      "en": "stay fit and healthy",
+      "type": "Ausdruck",
+      "cefr": "A1–A2",
+      "example": "Ich möchte auch im Winter fit und gesund bleiben.",
+      "exampleEn": "I want to stay fit and healthy in winter too.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "die Gymnastik",
+      "en": "exercise / gymnastics",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich mache morgens zehn Minuten Gymnastik.",
+      "exampleEn": "I do ten minutes of exercise in the morning.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "sich anstrengen",
+      "en": "to make an effort",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich muss mich mehr anstrengen, um Deutsch zu sprechen.",
+      "exampleEn": "I need to make more of an effort to speak German.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "das Gehirn",
+      "en": "brain",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Nach der Arbeit braucht mein Gehirn eine Pause.",
+      "exampleEn": "After work, my brain needs a break.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "der Geist",
+      "en": "mind / spirit",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Spazierengehen ist gut für Körper und Geist.",
+      "exampleEn": "Walking is good for body and mind.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "jemandem zu etwas raten",
+      "en": "to advise someone to do something",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich rate dir, regelmäßig Pausen zu machen.",
+      "exampleEn": "I advise you to take regular breaks.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "kühlen",
+      "en": "to cool / apply something cold",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Du solltest die Schwellung vorsichtig kühlen.",
+      "exampleEn": "You should gently cool the swelling.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "sich eincremen",
+      "en": "to apply cream / lotion",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich creme meine Hände nach dem Waschen ein.",
+      "exampleEn": "I apply hand cream after washing my hands.",
+      "note": ""
+    },
+    {
+      "topic": "Health & fitness",
+      "de": "der Schatten",
+      "en": "shade / shadow",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Im Sommer sitze ich lieber im Schatten.",
+      "exampleEn": "In summer, I prefer sitting in the shade.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "die Flüssigkeit",
+      "en": "liquid / fluid",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Du solltest über den Tag genug Flüssigkeit trinken.",
+      "exampleEn": "You should drink enough fluids throughout the day.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "die Hauptmahlzeit",
+      "en": "main meal",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Meine Hauptmahlzeit esse ich meistens am Abend.",
+      "exampleEn": "I usually eat my main meal in the evening.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "der Knödel",
+      "en": "dumpling",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Zum Mittagessen gibt es Knödel mit Soße.",
+      "exampleEn": "We're having dumplings with sauce for lunch.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "der Pfannkuchen",
+      "en": "pancake",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Am Wochenende mache ich gern Pfannkuchen.",
+      "exampleEn": "I like making pancakes on weekends.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "der Schweinebraten",
+      "en": "roast pork",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Auf der Speisekarte steht Schweinebraten.",
+      "exampleEn": "Roast pork is on the menu.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "das Steak",
+      "en": "steak",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich hätte gern ein Steak mit Gemüse.",
+      "exampleEn": "I'd like a steak with vegetables.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "roh",
+      "en": "raw / uncooked",
+      "type": "Adjektiv",
+      "cefr": "A1–A2",
+      "example": "Ich esse lieber gekochtes als rohes Gemüse.",
+      "exampleEn": "I prefer cooked vegetables to raw vegetables.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "blutig",
+      "en": "bloody / rare (meat)",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Ich möchte mein Steak nicht blutig.",
+      "exampleEn": "I don't want my steak rare.",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "essbar",
+      "en": "edible / safe to eat",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Sind diese Pilze wirklich essbar?",
+      "exampleEn": "Are these mushrooms really edible?",
+      "note": ""
+    },
+    {
+      "topic": "Food & drink",
+      "de": "eiskalt",
+      "en": "ice-cold",
+      "type": "Adjektiv",
+      "cefr": "A1–A2",
+      "example": "Das Wasser aus dem Kühlschrank ist eiskalt.",
+      "exampleEn": "The water from the fridge is ice-cold.",
+      "note": ""
+    },
+    {
+      "topic": "Body & symptoms",
+      "de": "atmen",
+      "en": "to breathe",
+      "type": "Verb",
+      "cefr": "A1–A2",
+      "example": "Ich kann durch die Nase schlecht atmen.",
+      "exampleEn": "I have trouble breathing through my nose.",
+      "note": ""
+    },
+    {
+      "topic": "Body & symptoms",
+      "de": "blass",
+      "en": "pale",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Du siehst heute etwas blass aus.",
+      "exampleEn": "You look a little pale today.",
+      "note": ""
+    },
+    {
+      "topic": "Body & symptoms",
+      "de": "schwindelig",
+      "en": "dizzy",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Mir ist schwindelig, ich muss mich hinsetzen.",
+      "exampleEn": "I feel dizzy; I need to sit down.",
+      "note": ""
+    },
+    {
+      "topic": "Body & symptoms",
+      "de": "die Brust",
+      "en": "chest / breast",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich habe ein unangenehmes Gefühl in der Brust.",
+      "exampleEn": "I have an uncomfortable feeling in my chest.",
+      "note": ""
+    },
+    {
+      "topic": "Body & symptoms",
+      "de": "die Schulter",
+      "en": "shoulder",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Meine rechte Schulter tut weh.",
+      "exampleEn": "My right shoulder hurts.",
+      "note": ""
+    },
+    {
+      "topic": "Body & symptoms",
+      "de": "an etwas leiden",
+      "en": "to suffer from something",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Er leidet seit Monaten an Rückenschmerzen.",
+      "exampleEn": "He has been suffering from back pain for months.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "die Heilung",
+      "en": "healing / recovery",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Heilung dauert wahrscheinlich einige Wochen.",
+      "exampleEn": "Healing will probably take a few weeks.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "die Medizin",
+      "en": "medicine (field) / medication (context)",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Sie interessiert sich sehr für Medizin.",
+      "exampleEn": "She's very interested in medicine.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "das Schmerzmittel",
+      "en": "painkiller",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Kann ich ein Schmerzmittel bekommen?",
+      "exampleEn": "Can I have a painkiller?",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "Medikamente einnehmen",
+      "en": "to take medication",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich muss das Medikament zweimal täglich einnehmen.",
+      "exampleEn": "I have to take the medication twice a day.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "auflösen",
+      "en": "to dissolve",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Du kannst die Tablette in Wasser auflösen.",
+      "exampleEn": "You can dissolve the tablet in water.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "verschreiben",
+      "en": "to prescribe",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Der Arzt hat mir ein Medikament verschrieben.",
+      "exampleEn": "The doctor prescribed me some medication.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "jemanden krankschreiben",
+      "en": "to put someone on sick leave",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Meine Ärztin hat mich für drei Tage krankgeschrieben.",
+      "exampleEn": "My doctor signed me off work for three days.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "der Krankenwagen",
+      "en": "ambulance",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Jemand hat einen Krankenwagen gerufen.",
+      "exampleEn": "Someone called an ambulance.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "die Notaufnahme",
+      "en": "emergency department",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wir fahren direkt in die Notaufnahme.",
+      "exampleEn": "We're going straight to the emergency department.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "die Versichertenkarte",
+      "en": "health insurance card",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Bitte zeigen Sie Ihre Versichertenkarte.",
+      "exampleEn": "Please show your health insurance card.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "der Klinikaufenthalt",
+      "en": "hospital stay",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Der Klinikaufenthalt dauert nur zwei Tage.",
+      "exampleEn": "The hospital stay will only last two days.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "die Entlassung",
+      "en": "discharge (from hospital)",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Die Entlassung aus dem Krankenhaus ist für Freitag geplant.",
+      "exampleEn": "The discharge from hospital is planned for Friday.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "die Besuchszeit",
+      "en": "visiting hours",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wann beginnt die Besuchszeit?",
+      "exampleEn": "When do visiting hours begin?",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "der Haupteingang",
+      "en": "main entrance",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Haupteingang ist auf der anderen Seite.",
+      "exampleEn": "The main entrance is on the other side.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "der Notausgang",
+      "en": "emergency exit",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Bitte halten Sie den Notausgang frei.",
+      "exampleEn": "Please keep the emergency exit clear.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "der Notruf",
+      "en": "emergency call / emergency number",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Im Notfall wähle ich die 112.",
+      "exampleEn": "In an emergency, I dial 112.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "der Pfleger",
+      "en": "male nurse / caregiver",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Pfleger kommt gleich zu Ihnen.",
+      "exampleEn": "The nurse will come to you shortly.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "zur Verfügung stehen",
+      "en": "to be available",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Steht morgen noch ein Termin zur Verfügung?",
+      "exampleEn": "Is there still an appointment available tomorrow?",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "aufbewahren",
+      "en": "to keep / store",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Bewahren Sie das Medikament kühl auf.",
+      "exampleEn": "Keep the medication in a cool place.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "untersagt sein",
+      "en": "to be prohibited",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Rauchen ist hier untersagt.",
+      "exampleEn": "Smoking is prohibited here.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "vor etwas warnen",
+      "en": "to warn about something",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die Ärztin hat mich vor Nebenwirkungen gewarnt.",
+      "exampleEn": "The doctor warned me about side effects.",
+      "note": ""
+    },
+    {
+      "topic": "At the hospital",
+      "de": "zuständig sein für",
+      "en": "to be responsible for",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Wer ist für diese Station zuständig?",
+      "exampleEn": "Who is responsible for this ward?",
+      "note": ""
+    },
+    {
+      "topic": "Clothing & hygiene",
+      "de": "der Bademantel",
+      "en": "bathrobe",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich nehme meinen Bademantel mit ins Krankenhaus.",
+      "exampleEn": "I'm taking my bathrobe to the hospital.",
+      "note": ""
+    },
+    {
+      "topic": "Clothing & hygiene",
+      "de": "der Hausschuh",
+      "en": "slipper",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Zu Hause trage ich immer Hausschuhe.",
+      "exampleEn": "I always wear slippers at home.",
+      "note": ""
+    },
+    {
+      "topic": "Clothing & hygiene",
+      "de": "der Schlafanzug",
+      "en": "pajamas",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich ziehe meinen Schlafanzug an.",
+      "exampleEn": "I'm putting on my pajamas.",
+      "note": ""
+    },
+    {
+      "topic": "Clothing & hygiene",
+      "de": "die Zahnbürste",
+      "en": "toothbrush",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich brauche eine neue Zahnbürste.",
+      "exampleEn": "I need a new toothbrush.",
+      "note": ""
+    },
+    {
+      "topic": "Clothing & hygiene",
+      "de": "die Zahnpasta",
+      "en": "toothpaste",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Wir haben keine Zahnpasta mehr.",
+      "exampleEn": "We've run out of toothpaste.",
+      "note": ""
+    },
+    {
+      "topic": "Clothing & hygiene",
+      "de": "sich kämmen",
+      "en": "to comb one's hair",
+      "type": "Verb",
+      "cefr": "A1–A2",
+      "example": "Ich kämme mir vor dem Spiegel die Haare.",
+      "exampleEn": "I comb my hair in front of the mirror.",
+      "note": ""
+    },
+    {
+      "topic": "Clothing & hygiene",
+      "de": "die Drogerie",
+      "en": "drugstore (toiletries and household goods)",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich kaufe Shampoo in der Drogerie.",
+      "exampleEn": "I buy shampoo at the drugstore.",
+      "note": ""
+    },
+    {
+      "topic": "Technology",
+      "de": "der Alarmknopf",
+      "en": "alarm button",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Drücken Sie bei Bedarf den Alarmknopf.",
+      "exampleEn": "Press the alarm button if needed.",
+      "note": ""
+    },
+    {
+      "topic": "Technology",
+      "de": "der Apparat",
+      "en": "device / apparatus",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wie funktioniert dieser Apparat?",
+      "exampleEn": "How does this device work?",
+      "note": ""
+    },
+    {
+      "topic": "Technology",
+      "de": "die Bedienungsanleitung",
+      "en": "instruction manual",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich muss erst die Bedienungsanleitung lesen.",
+      "exampleEn": "I need to read the instruction manual first.",
+      "note": ""
+    },
+    {
+      "topic": "Technology",
+      "de": "die Chipkarte",
+      "en": "chip card",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Du musst die Chipkarte in das Gerät stecken.",
+      "exampleEn": "You need to insert the chip card into the device.",
+      "note": ""
+    },
+    {
+      "topic": "Technology",
+      "de": "die Fernbedienung",
+      "en": "remote control",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Wo liegt die Fernbedienung?",
+      "exampleEn": "Where is the remote control?",
+      "note": ""
+    },
+    {
+      "topic": "Technology",
+      "de": "das Festnetz",
+      "en": "landline telephone network",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Du kannst mich auch über das Festnetz anrufen.",
+      "exampleEn": "You can also call me on the landline.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "der Klang",
+      "en": "sound / tone",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Klang dieser Stimme gefällt mir.",
+      "exampleEn": "I like the sound of this voice.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "der Jazz",
+      "en": "jazz music",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Ich höre beim Kochen manchmal Jazz.",
+      "exampleEn": "I sometimes listen to jazz while cooking.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "die Klassik",
+      "en": "classical music",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Beim Lesen höre ich gern Klassik.",
+      "exampleEn": "I like listening to classical music while reading.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "klassisch",
+      "en": "classical / classic",
+      "type": "Adjektiv",
+      "cefr": "A1–A2",
+      "example": "Sie mag klassische Musik.",
+      "exampleEn": "She likes classical music.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "das Stück",
+      "en": "piece (of music) / item",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Kannst du dieses Stück noch einmal spielen?",
+      "exampleEn": "Can you play this piece again?",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "beruhigend",
+      "en": "calming / soothing",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Ich finde diese Musik sehr beruhigend.",
+      "exampleEn": "I find this music very calming.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "die Wirkung",
+      "en": "effect",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wie lange hält die Wirkung des Medikaments an?",
+      "exampleEn": "How long does the medication's effect last?",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "empfinden",
+      "en": "to feel / perceive",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Ich empfinde die Situation als sehr stressig.",
+      "exampleEn": "I find the situation very stressful.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "spüren",
+      "en": "to feel / sense",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich spüre, dass ich heute müde bin.",
+      "exampleEn": "I can feel that I'm tired today.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "die Forscherin",
+      "en": "female researcher",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Forscherin arbeitet an einem neuen Projekt.",
+      "exampleEn": "The researcher is working on a new project.",
+      "note": ""
+    },
+    {
+      "topic": "Music & emotions",
+      "de": "feierlich",
+      "en": "ceremonial / festive",
+      "type": "Adjektiv",
+      "cefr": "B2",
+      "example": "Die Eröffnung war sehr feierlich.",
+      "exampleEn": "The opening ceremony was very festive.",
+      "note": ""
+    },
+    {
+      "topic": "Places & descriptions",
+      "de": "barrierearm",
+      "en": "with few accessibility barriers",
+      "type": "Adjektiv",
+      "cefr": "B2",
+      "example": "Wir suchen ein möglichst barrierearmes Hotel.",
+      "exampleEn": "We're looking for a hotel with as few accessibility barriers as possible.",
+      "note": ""
+    },
+    {
+      "topic": "Places & descriptions",
+      "de": "familienfreundlich",
+      "en": "family-friendly",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Der Park ist sehr familienfreundlich.",
+      "exampleEn": "The park is very family-friendly.",
+      "note": ""
+    },
+    {
+      "topic": "Places & descriptions",
+      "de": "fantasievoll",
+      "en": "imaginative / creative",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Die Ausstellung ist fantasievoll gestaltet.",
+      "exampleEn": "The exhibition is imaginatively designed.",
+      "note": ""
+    },
+    {
+      "topic": "Places & descriptions",
+      "de": "geeignet für",
+      "en": "suitable for",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ist der Kurs auch für Anfänger geeignet?",
+      "exampleEn": "Is the course also suitable for beginners?",
+      "note": ""
+    },
+    {
+      "topic": "Places & descriptions",
+      "de": "interaktiv",
+      "en": "interactive",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Das Museum hat eine interaktive Ausstellung.",
+      "exampleEn": "The museum has an interactive exhibition.",
+      "note": ""
+    },
+    {
+      "topic": "Places & descriptions",
+      "de": "ungewöhnlich",
+      "en": "unusual",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Das ist eine ungewöhnliche Idee.",
+      "exampleEn": "That's an unusual idea.",
+      "note": ""
+    },
+    {
+      "topic": "Places & descriptions",
+      "de": "sich wundern über",
+      "en": "to be surprised about",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich wundere mich über die lange Wartezeit.",
+      "exampleEn": "I'm surprised about the long waiting time.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "alltäglich",
+      "en": "everyday / ordinary",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Das ist für mich eine ganz alltägliche Situation.",
+      "exampleEn": "That's a completely everyday situation for me.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "ausreichend",
+      "en": "sufficient / enough",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Hast du heute ausreichend geschlafen?",
+      "exampleEn": "Did you get enough sleep today?",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "die Beerdigung",
+      "en": "funeral",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Am Freitag gehe ich zu einer Beerdigung.",
+      "exampleEn": "I'm going to a funeral on Friday.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "betragen",
+      "en": "to amount to",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Die Versandkosten betragen fünf Euro.",
+      "exampleEn": "The shipping costs amount to five euros.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "bisher",
+      "en": "so far / until now",
+      "type": "Adverb",
+      "cefr": "B1",
+      "example": "Bisher hat alles gut funktioniert.",
+      "exampleEn": "So far everything has worked well.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "nicht zu brauchen",
+      "en": "not to need to",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Du brauchst heute nicht zu kommen.",
+      "exampleEn": "You don't need to come today.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "einigermaßen",
+      "en": "reasonably / somewhat",
+      "type": "Adverb",
+      "cefr": "B2",
+      "example": "Ich habe einigermaßen gut geschlafen.",
+      "exampleEn": "I slept reasonably well.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "einschließlich",
+      "en": "including",
+      "type": "Präposition",
+      "cefr": "B2",
+      "example": "Der Preis gilt einschließlich Versand.",
+      "exampleEn": "The price includes shipping.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "vermutlich",
+      "en": "probably / presumably",
+      "type": "Adverb",
+      "cefr": "B1",
+      "example": "Vermutlich komme ich etwas später.",
+      "exampleEn": "I'll probably arrive a little later.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "gelangen",
+      "en": "to get to / reach",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Wie gelange ich zum Haupteingang?",
+      "exampleEn": "How do I get to the main entrance?",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "glatt",
+      "en": "smooth / slippery",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Vorsicht, der Boden ist glatt!",
+      "exampleEn": "Careful, the floor is slippery!",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "grundsätzlich",
+      "en": "generally / in principle",
+      "type": "Adverb",
+      "cefr": "B2",
+      "example": "Grundsätzlich bin ich damit einverstanden.",
+      "exampleEn": "In principle, I agree with that.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "kleben",
+      "en": "to stick / glue",
+      "type": "Verb",
+      "cefr": "A1–A2",
+      "example": "Kannst du das Etikett auf den Karton kleben?",
+      "exampleEn": "Can you stick the label onto the box?",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "das Rätsel",
+      "en": "puzzle / riddle",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich kann dieses Rätsel nicht lösen.",
+      "exampleEn": "I can't solve this puzzle.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "auf eine Lösung kommen",
+      "en": "to think of a solution",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Ich komme gerade nicht auf die Lösung.",
+      "exampleEn": "I can't think of the solution right now.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "durch den Kopf gehen",
+      "en": "to go through one's mind",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Mir gehen so viele Dinge durch den Kopf.",
+      "exampleEn": "So many things are going through my mind.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "mithilfe von",
+      "en": "with the help of",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich habe das Problem mithilfe einer Freundin gelöst.",
+      "exampleEn": "I solved the problem with a friend's help.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "der Moderator",
+      "en": "host / presenter",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Moderator stellt viele Fragen.",
+      "exampleEn": "The presenter asks lots of questions.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "die Motivation",
+      "en": "motivation",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Manchmal fehlt mir die Motivation zum Lernen.",
+      "exampleEn": "Sometimes I lack the motivation to study.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "motiviert",
+      "en": "motivated",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Heute bin ich richtig motiviert.",
+      "exampleEn": "I'm really motivated today.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "die Nachfrage",
+      "en": "demand / follow-up inquiry",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Wegen der großen Nachfrage gibt es einen zweiten Termin.",
+      "exampleEn": "Due to high demand, there's a second appointment.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "obere",
+      "en": "upper / higher",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Die obere Schublade ist leer.",
+      "exampleEn": "The upper drawer is empty.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "die Reklame",
+      "en": "advertising / advert",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Reklame im Schaufenster ist sehr auffällig.",
+      "exampleEn": "The advertisement in the shop window is very eye-catching.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "der Rest",
+      "en": "rest / remainder",
+      "type": "Nomen",
+      "cefr": "A1–A2",
+      "example": "Den Rest können wir morgen erledigen.",
+      "exampleEn": "We can finish the rest tomorrow.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "Rücksicht nehmen auf",
+      "en": "to be considerate of",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Bitte nimm Rücksicht auf die Nachbarn.",
+      "exampleEn": "Please be considerate of the neighbors.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "zur Seite gehen",
+      "en": "to move aside",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Kannst du bitte kurz zur Seite gehen?",
+      "exampleEn": "Could you move aside for a moment?",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "sichtbar",
+      "en": "visible",
+      "type": "Adjektiv",
+      "cefr": "B1",
+      "example": "Die Hausnummer ist von der Straße aus sichtbar.",
+      "exampleEn": "The house number is visible from the street.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "sinken",
+      "en": "to fall / decrease / sink",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Die Temperaturen sind stark gesunken.",
+      "exampleEn": "Temperatures have dropped sharply.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "überprüfen",
+      "en": "to check / verify",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich muss meine Adresse noch einmal überprüfen.",
+      "exampleEn": "I need to double-check my address.",
+      "note": ""
+    },
+    {
+      "topic": "Connectors & contrasts",
+      "de": "einerseits ... andererseits",
+      "en": "on the one hand ... on the other hand",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Einerseits bin ich müde, andererseits möchte ich noch rausgehen.",
+      "exampleEn": "On the one hand I'm tired; on the other, I still want to go out.",
+      "note": ""
+    },
+    {
+      "topic": "Connectors & contrasts",
+      "de": "entweder ... oder",
+      "en": "either ... or",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Wir können entweder heute oder morgen fahren.",
+      "exampleEn": "We can go either today or tomorrow.",
+      "note": ""
+    },
+    {
+      "topic": "Connectors & contrasts",
+      "de": "nicht nur ... sondern auch",
+      "en": "not only ... but also",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Sie spricht nicht nur Deutsch, sondern auch Englisch.",
+      "exampleEn": "She speaks not only German but also English.",
+      "note": ""
+    },
+    {
+      "topic": "Connectors & contrasts",
+      "de": "sowohl ... als auch",
+      "en": "both ... and",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich brauche sowohl Brot als auch Milch.",
+      "exampleEn": "I need both bread and milk.",
+      "note": ""
+    },
+    {
+      "topic": "Connectors & contrasts",
+      "de": "weder ... noch",
+      "en": "neither ... nor",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich habe weder Zeit noch Energie.",
+      "exampleEn": "I have neither time nor energy.",
+      "note": ""
+    },
+    {
+      "topic": "Connectors & contrasts",
+      "de": "zwar ... aber",
+      "en": "although ... / it's true ... but",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Es ist zwar kalt, aber die Sonne scheint.",
+      "exampleEn": "It's cold, but the sun is shining.",
+      "note": ""
+    }
+  ]
+}
