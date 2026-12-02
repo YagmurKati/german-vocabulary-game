@@ -30,6 +30,8 @@ jobs:
         with:
           python-version: '3.11'
       - name: Validate all inline JavaScript, sw.js, card data, JSON, MP3s and images
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tests/validate_repo.py
       - name: Check Python generator syntax
         run: python3 -m compileall -q scripts tests
