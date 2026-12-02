@@ -1,0 +1,56 @@
+name: Install corrected 277 WortFlip pictures (v2, direct subjects)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-direct-pictures-v2
+  cancel-in-progress: false
+
+jobs:
+  update_bonus_pictures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out WortFlip main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Use Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install the 277 pre-rendered pictures (no new generation)
+        run: python3 scripts/install_bonus_pictures_v2.py
+
+      - name: Verify individual word alignment, 277 image checksums, and existing repo
+        run: |
+          python3 scripts/install_bonus_pictures_v2.py --check
+          python3 tests/validate_repo.py
+          python3 -m py_compile scripts/install_bonus_pictures_v2.py
+
+      - name: Commit only image assets and a PWA cache refresh
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'images/bonus-*.webp' index.html sw.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Replace 277 bonus illustrations with audited direct picture set v2'
+            git push origin main
+          else
+            echo 'All 277 corrected pictures are already installed.'
+          fi
+
+      - name: Dispatch existing gated CI and Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run ci.yml --ref main
+          echo 'CI will validate and publish WortFlip after passing Playwright.'
