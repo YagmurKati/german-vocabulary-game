@@ -31,6 +31,8 @@ jobs:
         run: python3 scripts/install_bonus_pictures_v2.py
 
       - name: Verify individual word alignment, 277 image checksums, and existing repo
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/install_bonus_pictures_v2.py --check
           python3 tests/validate_repo.py
