@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "created": "2026-12-03",
+  "cards": [
+    {
+      "topic": "Doctor & appointments",
+      "de": "die Erstuntersuchung",
+      "en": "initial medical examination",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Bei der Erstuntersuchung stellt die Ärztin viele Fragen.",
+      "exampleEn": "At the initial examination, the doctor asks many questions.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "der Neupatient / die Neupatientin",
+      "en": "new patient",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Als Neupatientin muss ich zuerst einen Fragebogen ausfüllen.",
+      "exampleEn": "As a new patient, I first have to fill out a questionnaire.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "der Gesundheits-Check-up ab 35 Jahren",
+      "en": "health check-up from age 35",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich möchte einen Termin für den Gesundheits-Check-up ab 35 Jahren vereinbaren.",
+      "exampleEn": "I would like to make an appointment for the health check-up from age 35.",
+      "note": "The wording is a Doctolib appointment category, not medical eligibility advice."
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "die Impfung",
+      "en": "vaccination",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich möchte einen Termin für eine Impfung vereinbaren.",
+      "exampleEn": "I would like to make an appointment for a vaccination.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "der Impftermin",
+      "en": "vaccination appointment",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Mein Impftermin ist nächsten Dienstag.",
+      "exampleEn": "My vaccination appointment is next Tuesday.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "akute Beschwerden",
+      "en": "acute symptoms / urgent health complaints",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich habe akute Beschwerden und brauche möglichst bald einen Termin.",
+      "exampleEn": "I have acute symptoms and need an appointment as soon as possible.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "Der Termin wurde verschoben.",
+      "en": "The appointment was rescheduled.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Mein Termin wurde auf Freitag verschoben.",
+      "exampleEn": "My appointment was moved to Friday.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "Wir haben Ihnen eine Bestätigungs-E-Mail geschickt.",
+      "en": "We sent you a confirmation email.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Wir haben Ihnen eine Bestätigungs-E-Mail geschickt.",
+      "exampleEn": "We sent you a confirmation email.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "zum Kalender hinzufügen",
+      "en": "add to calendar",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich möchte den Termin zu meinem Kalender hinzufügen.",
+      "exampleEn": "I want to add the appointment to my calendar.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "erneut buchen",
+      "en": "book again",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Falls ich den Termin absage, muss ich ihn erneut buchen.",
+      "exampleEn": "If I cancel the appointment, I have to book it again.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "Dokumente hochladen",
+      "en": "upload documents",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Bitte laden Sie die Dokumente vor dem Termin hoch.",
+      "exampleEn": "Please upload the documents before the appointment.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "ein früherer Termin",
+      "en": "an earlier appointment",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ist vielleicht ein früherer Termin frei?",
+      "exampleEn": "Is an earlier appointment available, perhaps?",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "die Warteliste aktivieren",
+      "en": "activate the waiting list",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich aktiviere die Warteliste, falls ein früherer Termin frei wird.",
+      "exampleEn": "I am activating the waiting list in case an earlier appointment opens up.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "Wir informieren Sie, wenn kurzfristig ein Termin frei wird.",
+      "en": "We will inform you if an appointment becomes available at short notice.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Wir informieren Sie, wenn kurzfristig ein Termin frei wird.",
+      "exampleEn": "We will inform you if an appointment becomes available at short notice.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "weitere Details anzeigen",
+      "en": "show more details",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Klicken Sie hier, um weitere Details anzuzeigen.",
+      "exampleEn": "Click here to show more details.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "die Startseite",
+      "en": "home page",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Über die Startseite komme ich zu meinen Terminen.",
+      "exampleEn": "I can get to my appointments from the home page.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "der Hilfebereich",
+      "en": "help section",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Im Hilfebereich finde ich Antworten auf häufige Fragen.",
+      "exampleEn": "I can find answers to common questions in the help section.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "den Grund für die Terminverschiebung angeben",
+      "en": "state the reason for rescheduling the appointment",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Bitte geben Sie den Grund für die Terminverschiebung an.",
+      "exampleEn": "Please state the reason for rescheduling the appointment.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "sonstiger Grund",
+      "en": "other reason",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich wähle „Sonstiger Grund“, weil keine andere Option passt.",
+      "exampleEn": "I select “Other reason” because no other option fits.",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "Leiden Sie an einer der folgenden Erkrankungen?",
+      "en": "Do you suffer from any of the following medical conditions?",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Leiden Sie an einer der folgenden Erkrankungen?",
+      "exampleEn": "Do you suffer from any of the following medical conditions?",
+      "note": ""
+    },
+    {
+      "topic": "Doctor & appointments",
+      "de": "einen Termin über Doctolib buchen",
+      "en": "book an appointment on Doctolib",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich habe meinen Arzttermin über Doctolib gebucht.",
+      "exampleEn": "I booked my doctor’s appointment through Doctolib.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "die Werbung",
+      "en": "advertisement / advertising",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich bekomme zu viel Werbung per E-Mail.",
+      "exampleEn": "I receive too much advertising by email.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "das Verhältnis",
+      "en": "relationship / ratio",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Das Verhältnis zwischen den beiden Ländern ist angespannt.",
+      "exampleEn": "Relations between the two countries are strained.",
+      "note": "Correct spelling. The supplied „gehältniss“ was probably intended as „Verhältnis“."
+    },
+    {
+      "topic": "News & society",
+      "de": "angezeigt werden",
+      "en": "to be displayed / shown",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Auf der Webseite wird der neue Termin angezeigt.",
+      "exampleEn": "The new appointment is displayed on the website.",
+      "note": "angezeigt may also mean reported to the police, depending on context."
+    },
+    {
+      "topic": "News & society",
+      "de": "nicht abgestimmt",
+      "en": "not coordinated / not agreed upon",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die Änderungen wurden nicht mit dem Team abgestimmt.",
+      "exampleEn": "The changes were not coordinated with the team.",
+      "note": "Likely intended instead of „nicht angestimmt“; „anstimmen“ means to start singing or strike up a song."
+    },
+    {
+      "topic": "News & society",
+      "de": "das Unternehmen",
+      "en": "company / business",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Das Unternehmen stellt neue Mitarbeitende ein.",
+      "exampleEn": "The company is hiring new employees.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "etwas unternehmen",
+      "en": "do something / undertake something",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Wollen wir am Wochenende etwas unternehmen?",
+      "exampleEn": "Do you want to do something this weekend?",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "auf etwas auftreffen",
+      "en": "hit / come into contact with something",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Der Ball trifft mit voller Wucht auf den Boden auf.",
+      "exampleEn": "The ball hits the ground with full force.",
+      "note": "auftreffen auf + Akkusativ; for people meeting, use aufeinandertreffen."
+    },
+    {
+      "topic": "News & society",
+      "de": "der Begriff",
+      "en": "term / concept",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Diesen Begriff habe ich schon einmal gehört.",
+      "exampleEn": "I have heard this term before.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "der Krieg",
+      "en": "war",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Viele Menschen mussten wegen des Krieges fliehen.",
+      "exampleEn": "Many people had to flee because of the war.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "die Grenze",
+      "en": "border / boundary",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "An der Grenze wurden die Pässe kontrolliert.",
+      "exampleEn": "Passports were checked at the border.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "vereiteln",
+      "en": "prevent / thwart",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Die Polizei konnte den Anschlag vereiteln.",
+      "exampleEn": "The police were able to thwart the attack.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "mindestens",
+      "en": "at least",
+      "type": "Adverb",
+      "cefr": "B1",
+      "example": "Ich brauche mindestens zwei Stunden für die Aufgabe.",
+      "exampleEn": "I need at least two hours for the task.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "die Regierung",
+      "en": "government",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Regierung hat neue Maßnahmen angekündigt.",
+      "exampleEn": "The government has announced new measures.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "ankündigen",
+      "en": "announce",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Die Firma hat eine neue Stelle angekündigt.",
+      "exampleEn": "The company announced a new position.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "die Haftstrafe",
+      "en": "prison sentence",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Das Gericht verhängte eine Haftstrafe.",
+      "exampleEn": "The court imposed a prison sentence.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "das Urteil",
+      "en": "verdict / judgment",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Das Gericht hat das Urteil verkündet.",
+      "exampleEn": "The court announced the verdict.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "der Wahlkampf",
+      "en": "election campaign",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Im Wahlkampf diskutieren die Parteien über ihre Pläne.",
+      "exampleEn": "During the election campaign, the parties discuss their plans.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "der Anwalt / die Anwältin",
+      "en": "lawyer",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Anwältin hat die Unterlagen geprüft.",
+      "exampleEn": "The lawyer reviewed the documents.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "bilden",
+      "en": "form / create",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Die Teilnehmenden bilden kleine Gruppen.",
+      "exampleEn": "The participants form small groups.",
+      "note": ""
+    },
+    {
+      "topic": "News & society",
+      "de": "zurücktreten",
+      "en": "resign / step down",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Der Minister ist von seinem Amt zurückgetreten.",
+      "exampleEn": "The minister resigned from his position.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "sich bewegen",
+      "en": "move (physically)",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich versuche, mich jeden Tag mehr zu bewegen.",
+      "exampleEn": "I try to move more every day.",
+      "note": "Different from jemanden bewegen = move somebody emotionally, already in Chapter 9."
+    },
+    {
+      "topic": "Post & online services",
+      "de": "der Versand",
+      "en": "shipping / dispatch",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Versand dauert normalerweise zwei bis drei Tage.",
+      "exampleEn": "Shipping normally takes two to three days.",
+      "note": ""
+    },
+    {
+      "topic": "Post & online services",
+      "de": "die Bestellübersicht",
+      "en": "order overview / order summary",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "In der Bestellübersicht sehe ich alle gekauften Artikel.",
+      "exampleEn": "In the order overview, I can see all the items I purchased.",
+      "note": ""
+    },
+    {
+      "topic": "Post & online services",
+      "de": "Ihre Sendung wurde an Ihrem Ablageort hinterlegt.",
+      "en": "Your parcel has been left at your designated safe place.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ihre Sendung wurde an Ihrem Ablageort hinterlegt.",
+      "exampleEn": "Your parcel has been left at your designated safe place.",
+      "note": ""
+    },
+    {
+      "topic": "Post & online services",
+      "de": "das Profil bearbeiten",
+      "en": "edit the profile",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich möchte meine Adresse ändern und mein Profil bearbeiten.",
+      "exampleEn": "I want to change my address and edit my profile.",
+      "note": ""
+    },
+    {
+      "topic": "Post & online services",
+      "de": "die Versandart",
+      "en": "shipping method",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Welche Versandart haben Sie ausgewählt?",
+      "exampleEn": "Which shipping method did you select?",
+      "note": ""
+    },
+    {
+      "topic": "Post & online services",
+      "de": "die Art der Sendung",
+      "en": "type of shipment",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Bitte wählen Sie die Art der Sendung aus.",
+      "exampleEn": "Please select the type of shipment.",
+      "note": ""
+    },
+    {
+      "topic": "Work & applications",
+      "de": "die Umgebung",
+      "en": "surroundings / environment",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich möchte in einer ruhigen Umgebung arbeiten.",
+      "exampleEn": "I want to work in a quiet environment.",
+      "note": ""
+    },
+    {
+      "topic": "Work & applications",
+      "de": "der Instandhalter / die Instandhalterin",
+      "en": "maintenance technician",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Die Instandhalterin kontrolliert die Maschinen regelmäßig.",
+      "exampleEn": "The maintenance technician regularly checks the machines.",
+      "note": ""
+    },
+    {
+      "topic": "Work & applications",
+      "de": "in verschiedenen Bereichen",
+      "en": "in different areas / fields",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich habe in verschiedenen Bereichen gearbeitet.",
+      "exampleEn": "I have worked in different fields.",
+      "note": ""
+    },
+    {
+      "topic": "Work & applications",
+      "de": "Werde Teil unseres Teams!",
+      "en": "Become part of our team!",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Werde Teil unseres Teams und bewirb dich noch heute!",
+      "exampleEn": "Become part of our team and apply today!",
+      "note": ""
+    },
+    {
+      "topic": "Work & applications",
+      "de": "Bewirb dich!",
+      "en": "Apply!",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Bewirb dich bis Freitag auf die ausgeschriebene Stelle!",
+      "exampleEn": "Apply for the advertised position by Friday!",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "sich an etwas gewöhnen",
+      "en": "get used to something",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich habe mich daran gewöhnt, früh aufzustehen.",
+      "exampleEn": "I have gotten used to getting up early.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday expressions",
+      "de": "früher gewohnt sein, etwas zu tun",
+      "en": "used to be accustomed to doing something",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich war es früher gewohnt, Schlange zu stehen.",
+      "exampleEn": "I used to be accustomed to waiting in line.",
+      "note": "Natural correction of „ich habe mich früher zu anstehen gewöhnt“. „Schlange stehen“ is the usual general expression."
+    }
+  ]
+}

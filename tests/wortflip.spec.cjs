@@ -181,3 +181,21 @@ test('today’s 277 Victoria flashcards have 30-minute recorded sessions at four
   await page.locator('#voice-source').selectOption('device');
   await expect(page.locator('#device-settings')).toBeVisible();
 });
+
+
+test('personal vocabulary flashcards use isolated progress and device speech', async ({page}) => {
+  await page.goto(HOME);
+  await page.locator('#tab-personal').click();
+  await expect(page.locator('#total-count')).toHaveText('55');
+  await expect(page.locator('#audio-mode')).toHaveValue('device');
+  await expect(page.locator('#audio-mode')).toBeDisabled();
+  await expect(page.locator('#word')).toHaveText('initial medical examination');
+  await page.locator('#flashcard').click();
+  await expect(page.locator('#word')).toHaveText('die Erstuntersuchung');
+  await expect(page.locator('#example-de')).toContainText('Erstuntersuchung');
+  await page.locator('#known-btn').click();
+  await expect(page.locator('#known')).toHaveText('1');
+  await page.reload();
+  await page.locator('#tab-personal').click();
+  await expect(page.locator('#known')).toHaveText('1');
+});
