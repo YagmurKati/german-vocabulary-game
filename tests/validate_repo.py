@@ -252,7 +252,7 @@ def validate_images(html: str) -> None:
     expect(expected.issubset(pictures), f"Missing illustration groups: {expected - set(pictures)}")
     for group, mapping in pictures.items():
         # wortflip-bonus-picture-validator-v1: support separately installed bonus decks.
-        if group not in GROUPS and group not in ('post','chapter8','chapter9'):
+        if group not in GROUPS and group not in ('post','chapter8','chapter9','webwords'):
             error(f"Unknown picture group: {group}")
             continue
         if group not in GROUPS:

@@ -1,0 +1,706 @@
+{
+  "version": 1,
+  "created": "2026-12-04",
+  "cards": [
+    {
+      "topic": "Contracts & mobile",
+      "de": "der Vertrag",
+      "en": "contract",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich möchte meinen Vertrag online verwalten.",
+      "exampleEn": "I want to manage my contract online.",
+      "note": "Plural: die Verträge."
+    },
+    {
+      "topic": "Contracts & mobile",
+      "de": "hinzufügen",
+      "en": "add (to an account or list)",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Wie kann ich meine Rufnummer hinzufügen?",
+      "exampleEn": "How can I add my phone number?",
+      "note": "Separable: Ich füge meine Rufnummer hinzu."
+    },
+    {
+      "topic": "Account & contract",
+      "de": "verknüpfen",
+      "en": "link / connect",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich möchte meinen Vertrag mit meinem Konto verknüpfen.",
+      "exampleEn": "I want to link my contract with my account.",
+      "note": "Useful in Vodafone account settings."
+    },
+    {
+      "topic": "Account & contract",
+      "de": "der Teilnehmer / die Teilnehmerin",
+      "en": "participant / line holder",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Du kannst auch einen Teilnehmer zu Deinem Konto hinzufügen.",
+      "exampleEn": "You can also add a participant or line holder to your account.",
+      "note": "Often used for a person or phone line on the contract."
+    },
+    {
+      "topic": "Account & contract",
+      "de": "die Kontaktdaten",
+      "en": "contact details",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Bitte prüf zuerst Deine Kontaktdaten.",
+      "exampleEn": "Please check your contact details first.",
+      "note": "Usually plural."
+    },
+    {
+      "topic": "Account & contract",
+      "de": "der Mobilfunkvertrag",
+      "en": "mobile phone contract",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich möchte meinen Mobilfunk-Vertrag hinzufügen.",
+      "exampleEn": "I want to add my mobile phone contract.",
+      "note": "Hyphenated compound."
+    },
+    {
+      "topic": "Account & contract",
+      "de": "die Glasfaser",
+      "en": "fiber optic internet",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wir haben zu Hause jetzt Glasfaser.",
+      "exampleEn": "We now have fiber optic internet at home.",
+      "note": "Often used without an extra noun."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "den Aktivierungscode anfordern",
+      "en": "request the activation code",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ohne den Brief muss ich den Aktivierungscode neu anfordern.",
+      "exampleEn": "Without the letter I need to request the activation code again.",
+      "note": "anfordern = request something, e.g. a code or document."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "der Aktivierungscode",
+      "en": "activation code",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Aktivierungscode kommt normalerweise per Post.",
+      "exampleEn": "The activation code normally arrives by post.",
+      "note": "Core word in account activation."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "der Werktag",
+      "en": "working day / business day",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Brief kommt normalerweise innerhalb von fünf Werktagen an.",
+      "exampleEn": "The letter normally arrives within five working days.",
+      "note": "Plural: die Werktage."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "das Pflichtfeld",
+      "en": "required field",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Füll bitte alle Pflichtfelder aus.",
+      "exampleEn": "Please fill in all required fields.",
+      "note": "Typical website form language."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "die Vertragsart",
+      "en": "type of contract",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wähl zuerst die Vertragsart aus.",
+      "exampleEn": "First choose the type of contract.",
+      "note": "Common in forms."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "der Laufzeitvertrag",
+      "en": "fixed-term contract",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Hast Du einen Laufzeit-Vertrag oder CallYa?",
+      "exampleEn": "Do you have a fixed-term contract or CallYa?",
+      "note": "Provider-specific but useful."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "der Sicherheitscode",
+      "en": "security code",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Du hast einen falschen Sicherheitscode eingegeben.",
+      "exampleEn": "You entered an incorrect security code.",
+      "note": "Often used for verification codes."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "eingeben",
+      "en": "enter / type in",
+      "type": "Verb",
+      "cefr": "A2",
+      "example": "Bitte gib den Code noch einmal ein.",
+      "exampleEn": "Please enter the code again.",
+      "note": "Separable verb in many contexts."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "sich anmelden",
+      "en": "sign in / log in",
+      "type": "Verb",
+      "cefr": "A2",
+      "example": "Ich kann mich gerade nicht anmelden.",
+      "exampleEn": "I can't sign in right now.",
+      "note": "Reflexive verb."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "sich einloggen",
+      "en": "log in",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Danach kannst Du Dich direkt einloggen.",
+      "exampleEn": "After that you can log in directly.",
+      "note": "Very common digital German."
+    },
+    {
+      "topic": "Activation & login",
+      "de": "das WLAN deaktivieren",
+      "en": "disable the Wi-Fi",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Deaktivier dafür das WLAN auf Deinem Handy.",
+      "exampleEn": "To do that, disable the Wi-Fi on your phone.",
+      "note": "Useful device instruction."
+    },
+    {
+      "topic": "Balance & usage",
+      "de": "das Guthaben",
+      "en": "credit / balance",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich möchte mein aktuelles Guthaben prüfen.",
+      "exampleEn": "I want to check my current balance.",
+      "note": "Prepaid phone balance or account credit."
+    },
+    {
+      "topic": "Balance & usage",
+      "de": "das Bonusguthaben",
+      "en": "bonus balance / bonus credit",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Mit der Taste zwei kannst Du das Bonus-Guthaben abfragen.",
+      "exampleEn": "With key two you can check the bonus balance.",
+      "note": "Common in prepaid menus."
+    },
+    {
+      "topic": "Balance & usage",
+      "de": "Guthaben abfragen",
+      "en": "check the balance",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich rufe an, um mein Guthaben abzufragen.",
+      "exampleEn": "I call to check my balance.",
+      "note": "Very useful phrase."
+    },
+    {
+      "topic": "Balance & usage",
+      "de": "der Verbrauchscheck",
+      "en": "usage check",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Im Verbrauchs-Check sehe ich, wie viel ich schon genutzt habe.",
+      "exampleEn": "In the usage check I can see how much I have already used.",
+      "note": "Service-provider UI language."
+    },
+    {
+      "topic": "Balance & usage",
+      "de": "die Einheit",
+      "en": "unit (of data / allowance)",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Du hast noch 500 Einheiten in deinem Tarif.",
+      "exampleEn": "You have 500 units left in your plan.",
+      "note": "Plural word often used for call/text allowances."
+    },
+    {
+      "topic": "Balance & usage",
+      "de": "der Tarif",
+      "en": "plan / tariff",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Welcher Tarif passt am besten zu mir?",
+      "exampleEn": "Which mobile plan suits me best?",
+      "note": "Menu phrase; plural expression."
+    },
+    {
+      "topic": "Balance & usage",
+      "de": "die Spracheinstellungen",
+      "en": "language settings",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Unter Spracheinstellungen kannst du Deutsch auswählen.",
+      "exampleEn": "You can choose German under language settings.",
+      "note": "Common device and app word."
+    },
+    {
+      "topic": "Phone settings",
+      "de": "das Mobilfunknetz",
+      "en": "mobile phone network",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "In dieser Gegend ist das Mobilfunknetz sehr schwach.",
+      "exampleEn": "The mobile phone network is very weak in this area.",
+      "note": "Phone menu phrase."
+    },
+    {
+      "topic": "Phone settings",
+      "de": "die Handynummer",
+      "en": "mobile phone number",
+      "type": "Nomen",
+      "cefr": "A2",
+      "example": "Wir loggen Dich automatisch über Deine Handynummer ein.",
+      "exampleEn": "We log you in automatically via your mobile phone number.",
+      "note": "Everyday German compound."
+    },
+    {
+      "topic": "Troubleshooting",
+      "de": "Hier stimmt etwas nicht.",
+      "en": "Something is wrong here.",
+      "type": "Expression",
+      "cefr": "B1",
+      "example": "Wenn eine Fehlermeldung erscheint, denke ich sofort: Hier stimmt was nicht.",
+      "exampleEn": "When an error message appears, I immediately think: Something is wrong here.",
+      "note": "Very colloquial and useful."
+    },
+    {
+      "topic": "Troubleshooting",
+      "de": "Das hat leider nicht geklappt.",
+      "en": "Unfortunately, that didn't work.",
+      "type": "Expression",
+      "cefr": "B1",
+      "example": "Das hat leider nicht geklappt. Versuch es bitte später nochmal.",
+      "exampleEn": "Unfortunately, that didn't work. Please try again later.",
+      "note": "Classic customer-service message."
+    },
+    {
+      "topic": "Troubleshooting",
+      "de": "es später noch einmal versuchen",
+      "en": "try again later",
+      "type": "Ausdruck",
+      "cefr": "A2",
+      "example": "Ich werde es später noch einmal versuchen.",
+      "exampleEn": "I will try again later.",
+      "note": "Very frequent in apps and websites."
+    },
+    {
+      "topic": "Everyday actions",
+      "de": "ändern",
+      "en": "change / modify",
+      "type": "Verb",
+      "cefr": "A2",
+      "example": "Ich möchte meine Adresse online ändern.",
+      "exampleEn": "I want to change my address online.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday actions",
+      "de": "erhalten",
+      "en": "receive / get",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich habe die Bestätigung per E-Mail erhalten.",
+      "exampleEn": "I received the confirmation by email.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday actions",
+      "de": "weiterleiten",
+      "en": "forward (an email or message)",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Kannst du mir diese E-Mail weiterleiten?",
+      "exampleEn": "Can you forward me this email?",
+      "note": ""
+    },
+    {
+      "topic": "Everyday actions",
+      "de": "mitteilen",
+      "en": "let someone know / inform",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Bitte teilen Sie uns Ihre neue Adresse mit.",
+      "exampleEn": "Please let us know your new address.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday actions",
+      "de": "hinterlegen",
+      "en": "save on file / leave in a designated place",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Bitte hinterlegen Sie Ihre aktuelle Telefonnummer.",
+      "exampleEn": "Please save your current telephone number on file.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday actions",
+      "de": "freischalten",
+      "en": "activate / enable access",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Mein neues Konto wurde noch nicht freigeschaltet.",
+      "exampleEn": "My new account has not yet been activated.",
+      "note": ""
+    },
+    {
+      "topic": "Everyday actions",
+      "de": "zuweisen",
+      "en": "assign / allocate",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Der Support weist mir eine Kundennummer zu.",
+      "exampleEn": "Support assigns a customer number to me.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "die Bestätigung",
+      "en": "confirmation",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich warte noch auf die Bestätigung meines Termins.",
+      "exampleEn": "I am still waiting for the confirmation of my appointment.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "die Angabe",
+      "en": "detail / piece of information supplied",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Bitte überprüfen Sie Ihre persönlichen Angaben.",
+      "exampleEn": "Please check the personal information you provided.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "der Anspruch",
+      "en": "entitlement / right / claim",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Habe ich Anspruch auf eine Erstattung?",
+      "exampleEn": "Am I entitled to a refund?",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "die Einschränkung",
+      "en": "restriction / limitation",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "In meinem Tarif gibt es eine Einschränkung.",
+      "exampleEn": "There is a restriction in my plan.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "in Anspruch nehmen",
+      "en": "make use of (a service or benefit)",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Ich möchte die kostenlose Beratung in Anspruch nehmen.",
+      "exampleEn": "I would like to make use of the free consultation.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "zur Kenntnis nehmen",
+      "en": "take note of / acknowledge",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Bitte nehmen Sie die neuen Bedingungen zur Kenntnis.",
+      "exampleEn": "Please take note of the new conditions.",
+      "note": ""
+    },
+    {
+      "topic": "Customer service",
+      "de": "sich an jemanden wenden",
+      "en": "contact / turn to someone",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Bei Problemen können Sie sich an den Kundenservice wenden.",
+      "exampleEn": "If you have problems, you can contact customer service.",
+      "note": ""
+    },
+    {
+      "topic": "Customer service",
+      "de": "sich nach etwas erkundigen",
+      "en": "inquire about something",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Ich möchte mich nach dem Stand meines Antrags erkundigen.",
+      "exampleEn": "I would like to inquire about the status of my application.",
+      "note": ""
+    },
+    {
+      "topic": "Customer service",
+      "de": "sich mit jemandem in Verbindung setzen",
+      "en": "get in touch with someone",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich werde mich morgen mit der Praxis in Verbindung setzen.",
+      "exampleEn": "I will get in touch with the clinic tomorrow.",
+      "note": ""
+    },
+    {
+      "topic": "Emails & notices",
+      "de": "in der Regel",
+      "en": "usually / as a rule",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "In der Regel dauert die Bearbeitung drei Werktage.",
+      "exampleEn": "Processing usually takes three working days.",
+      "note": ""
+    },
+    {
+      "topic": "Emails & notices",
+      "de": "gegebenenfalls",
+      "en": "if necessary / where applicable",
+      "type": "Adverb",
+      "cefr": "B2",
+      "example": "Bitte schicken Sie gegebenenfalls weitere Unterlagen.",
+      "exampleEn": "Please send additional documents if necessary.",
+      "note": ""
+    },
+    {
+      "topic": "Emails & notices",
+      "de": "weiterhin",
+      "en": "still / continuing to",
+      "type": "Adverb",
+      "cefr": "B1",
+      "example": "Sie können Ihren Vertrag weiterhin online verwalten.",
+      "exampleEn": "You can continue to manage your contract online.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "die Bearbeitung",
+      "en": "processing / handling",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Bearbeitung Ihres Antrags dauert einige Tage.",
+      "exampleEn": "Processing your application takes a few days.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "der Zugang",
+      "en": "access / entry",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Mein Zugang zum Kundenkonto funktioniert nicht.",
+      "exampleEn": "My access to the customer account is not working.",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "die Unterlagen",
+      "en": "documents / paperwork",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Welche Unterlagen muss ich einreichen?",
+      "exampleEn": "Which documents do I need to submit?",
+      "note": ""
+    },
+    {
+      "topic": "Websites & forms",
+      "de": "das Formular",
+      "en": "form",
+      "type": "Nomen",
+      "cefr": "A2",
+      "example": "Kann ich das Formular online ausfüllen?",
+      "exampleEn": "Can I fill out the form online?",
+      "note": ""
+    },
+    {
+      "topic": "Emails & notices",
+      "de": "die Eingangsbestätigung",
+      "en": "acknowledgment of receipt",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Nach dem Absenden bekam ich eine Eingangsbestätigung.",
+      "exampleEn": "After submitting it, I received an acknowledgment of receipt.",
+      "note": ""
+    },
+    {
+      "topic": "Emails & notices",
+      "de": "die Weiterleitung",
+      "en": "forwarding / redirection",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Die Weiterleitung meiner E-Mail hat funktioniert.",
+      "exampleEn": "The forwarding of my email worked.",
+      "note": ""
+    },
+    {
+      "topic": "Emails & notices",
+      "de": "die Mitteilung",
+      "en": "message / notification / communication",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich habe eine wichtige Mitteilung erhalten.",
+      "exampleEn": "I received an important notification.",
+      "note": ""
+    },
+    {
+      "topic": "Online accounts",
+      "de": "die Fehlermeldung",
+      "en": "error message",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Auf der Webseite erscheint eine Fehlermeldung.",
+      "exampleEn": "An error message appears on the website.",
+      "note": ""
+    },
+    {
+      "topic": "Online accounts",
+      "de": "die Bestellnummer",
+      "en": "order number",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Bitte geben Sie Ihre Bestellnummer ein.",
+      "exampleEn": "Please enter your order number.",
+      "note": ""
+    },
+    {
+      "topic": "Online accounts",
+      "de": "die Kundennummer",
+      "en": "customer number",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Meine Kundennummer steht auf der Rechnung.",
+      "exampleEn": "My customer number is on the invoice.",
+      "note": ""
+    },
+    {
+      "topic": "Online accounts",
+      "de": "der Benutzername",
+      "en": "username",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich habe meinen Benutzernamen vergessen.",
+      "exampleEn": "I forgot my username.",
+      "note": ""
+    },
+    {
+      "topic": "Online accounts",
+      "de": "das Passwort zurücksetzen",
+      "en": "reset the password",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich muss mein Passwort zurücksetzen.",
+      "exampleEn": "I need to reset my password.",
+      "note": ""
+    },
+    {
+      "topic": "Online accounts",
+      "de": "die Anmeldung",
+      "en": "registration / login",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Anmeldung auf der Webseite hat geklappt.",
+      "exampleEn": "Logging in to the website worked.",
+      "note": ""
+    },
+    {
+      "topic": "Online accounts",
+      "de": "die Abmeldung",
+      "en": "logout / deregistration",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Abmeldung war erfolgreich.",
+      "exampleEn": "Logging out was successful.",
+      "note": ""
+    },
+    {
+      "topic": "Payments & contracts",
+      "de": "die Laufzeit",
+      "en": "duration / contract term",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wie lange ist die Laufzeit meines Vertrages?",
+      "exampleEn": "How long is the term of my contract?",
+      "note": ""
+    },
+    {
+      "topic": "Payments & contracts",
+      "de": "der Betrag",
+      "en": "amount of money",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Betrag wird nächsten Monat abgebucht.",
+      "exampleEn": "The amount will be debited next month.",
+      "note": ""
+    },
+    {
+      "topic": "Payments & contracts",
+      "de": "die Zahlungsart",
+      "en": "payment method",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Kann ich die Zahlungsart noch ändern?",
+      "exampleEn": "Can I still change the payment method?",
+      "note": ""
+    },
+    {
+      "topic": "Payments & contracts",
+      "de": "das Lastschriftverfahren",
+      "en": "direct debit payment method",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Ich bezahle die Rechnung per Lastschriftverfahren.",
+      "exampleEn": "I pay the bill by direct debit.",
+      "note": ""
+    },
+    {
+      "topic": "Privacy & permissions",
+      "de": "die Einwilligung",
+      "en": "consent",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Sie können Ihre Einwilligung jederzeit widerrufen.",
+      "exampleEn": "You can withdraw your consent at any time.",
+      "note": ""
+    },
+    {
+      "topic": "Privacy & permissions",
+      "de": "die Datenschutzeinstellungen",
+      "en": "privacy settings",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Ich möchte meine Datenschutzeinstellungen ändern.",
+      "exampleEn": "I want to change my privacy settings.",
+      "note": ""
+    },
+    {
+      "topic": "Payments & contracts",
+      "de": "ablaufen",
+      "en": "expire / run out",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Mein Vertrag läuft nächsten Monat ab.",
+      "exampleEn": "My contract expires next month.",
+      "note": ""
+    }
+  ]
+}

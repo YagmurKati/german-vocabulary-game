@@ -199,3 +199,24 @@ test('personal vocabulary flashcards use isolated progress and device speech', a
   await page.locator('#tab-personal').click();
   await expect(page.locator('#known')).toHaveText('1');
 });
+
+
+test('70 websites and contracts cards show drawings and keep separate progress', async ({page}) => {
+  await page.goto(HOME);
+  await page.locator('#tab-webwords').click();
+  await expect(page.locator('#total-count')).toHaveText('70');
+  await expect(page.locator('#word')).toHaveText('contract');
+  await expect(page.locator('#audio-mode')).toHaveValue('device');
+  await expect(page.locator('#audio-mode')).toBeDisabled();
+  await page.locator('#flashcard').click();
+  await expect(page.locator('#word')).toHaveText('der Vertrag');
+  await expect(page.locator('#picture-toggle')).toBeVisible();
+  await expect(page.locator('#word-picture-frame')).toBeVisible();
+  await expect(page.locator('#word-picture')).toHaveAttribute('src','./images/webwords-000.webp');
+  await expect.poll(async () => page.locator('#word-picture').evaluate(img=>img.complete && img.naturalWidth>0)).toBe(true);
+  await page.locator('#known-btn').click();
+  await expect(page.locator('#known')).toHaveText('1');
+  await page.reload();
+  await page.locator('#tab-webwords').click();
+  await expect(page.locator('#known')).toHaveText('1');
+});
