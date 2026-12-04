@@ -1,0 +1,189 @@
+name: Install Netzwerk neu B1.2 Lessons 7–9 exam flashcards
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-exam-7-9-20261204
+  cancel-in-progress: false
+
+jobs:
+  exam_deck:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out the current WortFlip main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Install Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install 69 missing textbook words and 33 grammar cards
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import base64,zlib,json,re
+          ROOT=Path.cwd()
+          CARDS=json.loads(zlib.decompress(base64.b85decode('c-pO9%Z?m5cKsEiH{FA-mf+cVTm^U_jUFSb)fQUn5k`g=%nW8EJ0pTQWJIN^3<F;H54;^<Hu{G4Ml0u^_)C1wCF7MDRh^OLg;bS~;3Y3F?>+a$`j>zEs&-qu{Oa<n@6D#Ru2O%m{^!5d2j}asT<iMwtBbEPgO6`_7H^oUG!=dpcDcqUrotz-s*T?oA6%siyjkCD`M{GVWWHH$@Xpe#Jl=WwcYNfNF1H20@Up3mIv&=jr{>n0byMZ0Qo&Z4Dy>&Ld{o=~Q9s0U5`XDjrbaVR-V~ZE32VCzN_(Shxy5>PRjb;m(r}E*)ttju|9){Y2R6n2v&V|lvN6=M(B7_Yu0S%l;@b3!|C8~HI~V=|%fa`H8tcn+P;YDq*O-01|6FC24Qg%3nndq##UG3cYu6MR$Q$idvsE>iR@%^18As7oW~&@a&GgNgOU<lNZ&%!nx?OJ8)L5un6gC&`_G|sYmBN+j#Xb+ph8kSARX65^B7q-GZi-6bgWG1U$&JIMzN+!8DsL2tbMIE*n%l{GeN&il?()F&KMfe(u5rY`Qy2J5R~w^N`!8N)Sj%YO!v(!x<IC#CHCTz~Pi)_i<^#6tx!-ADH!^QojQO-R%X-#cy^&4oMuK?aH~fFwsI^<J4_EW%Mh%DrwKF(twR381^Yxia!K?k}`gU~8^mgmb((2k=DHCd2;<poz+N<SSwL{AG81+Y6tZ;<P+8>GAfKuF?wJEkrtHRZ1E=M;3WGnTgAvbZz3v0$Yq;P>uYcSEBt=ISJ&)<&L_JhVV5FYhzxyE5oYrWu(S;`dj-VtRttxPb1I!!>Yphw9s=Ze9C-|A3brXdc-eGIDgowQ~!YGFkEoBiKL+{v&T*&MwZ$8jN;>O$p)YA5KD5?mNxO)?<T$f#dJ-DFfWxq*uD0~WmU-sBC`{bf%<{qKMLmn?rkbJm(Mx7>uSu3(q~UJTZ~Fl6J6S~LM#x3-vGvz=jEpIHO3`rv3z7f?#jx){?pqJKsB)qwiMK`49rBA06C{055G@|c^=xrz$n_1aaK#ilbXOL@JlPgPRf<#PWE%m~dV{<Q-tx5n{)S9@b?RqTHWle@i3Fd&(1u_f&kWTmcwK>NHoUmXYXSPZ%WvVmo;)i>X&XS#m$o52=C#*{7`EcN)@|EfM~N5;T-m1DZ3AO@DqC<@rsV^cb$XNn?jDopE=59qu(+nC-qIADZtwL3Vx92zI<ia05py26h;W7Us3Tj{l@G9v!dmFT(G-ZZzcOR6Oa`He)6?CcKIZ<Ym+M`)*kVQSfJL5l%q3yV5)&8FUIs@RnPnU}7}c3S7qrDXkp1GNS;2oPr+9D!ue_ZHN3QQXWp%|F<(R27kv`q^YA$c&E3A9CTDtG=$|9E_Z1oZ)OdiHAry1kO_5a~_cIC!5VkzIE=6QA6-?u<yS;I@ZyGMeDUvQJ~)&UqXT9M#$9@Ct3()pae^u!E_JS^rKl7=99e^ZMsn3%DDJ{xr7AOcz>3@u3&I;vl#7g&cSU38F%H@JD_lL;)0(VTejMYR;0CmqM>=3)l=V4>?2trd~~WSk!Y$b9EY0cdEp&xms;718?16I6C5z*o!M%y7lpYLv%rCc#udK1NWXDHBf9e-9M16gAb3-1OK+~gG*8q7&jpI?tjRCnckJA{P*@iw{z+Bucmj4!2=$TJ|Is9J5Q<0;dXIWNUjxvoO=Y47p{uaF%g86fkrBB`FK04Bu$gRd%ZYZQuCR=-ZH6%RexsML-aueltOwl>S<&<&I8n$T-RVP~JP~9!l9e57pDs2L_!y4w4nWUrjeyhT$tAV_0<bZq6ljE+ZJ;Syz|hXHdK@@fyf`@JfUedS*q$~4w5M&}fSfQOGsVa+?sbHi#5nrdIzk@j9*xxmrj_SVxhFd=&l=Sa72q)k7c~Sd0h}`ULD3)_uKCZd`5InWM-OJ_N<m;?uf!M#Ue(#T?hH)sVi^0;f;O@OAT>1GEqs~mS1j9D2|j5DgaiG#C~C3uKhZ#YF?Xf&(Zn3N(oeQq`ldBh9N|SUG1Rlv)e`VVq#6%<w>xvG3j-w<Mw^JUb#jd7HE=cjs;o&~CpZy^5ZYmXf3TcC0OK$&AT*-$8Q@nN9@XF9;fFvag{$O&@b@#+({l^ti>dXoJiIhu;mIL`CfH5Xl3t)#H>B9w81{JwpS^6Vqu?DMUgBYV7hX!PI_fm$uw|ul*#kl%@QaPj1|gBmUOT^>t8{%okh*mg#|2&))s%<pdFqI%v4L4~rA6OFq7Pd~q4Qe<Th^{*ZFE+EwI>Iu#2*|CBo;*Me+)Lhi3cq=g$YyMg9pLr{<WmzE1a?Fd`}6e48RyH9v?HH)ss;IapR6Y49uY+tTpO|S;N^^{owbwfr*$}HC|v702~4H+0M|8UiEM_tFgr03kiR)z%B51GVKZNu{pPmz+fEIij-O@j8qPn^@Cfu45volM5>}t81beDpe4=`#y-zLo!o*W9p1U!HPvji14(@Wp(@(NuZS^c2xxp781Hufc@0x=?Ibu1(6cEdu=Ju?t|vmOMhPWVL+=OWR#@t?pu+<$d^&R<i~X1JHUgTT3R`2qdtqRce2jE|fG@iyY{Pca3RD+Bq(OpGLgzT{{dK?qwWts$3lmjR`vwXIHoQ`CO4D0exNaj0H+LHuS|~<K$2-Hk&b^EOrzpTAE-uUqtlUF$h^NkR510B5QsJOX@G-WK{)?sKe#gpiHrGW5%G(j=?5kTGm~?%g$962E-y4P{uriEPo9KUgAfJ>0u=rFx@h}kel%Uqc+1S)bHj_<--E6j!55Ox?X8zpp8it0gSs%Elrrg5B+FNraf%yXe>Jt?bfp?0vC3iff;qcqrrrN*}=}8_Njh&>a3cE3CI1k2i`jp((*{Ys)Pcdvu0dseY{&(HJpPRK?oS~_n`}O{p^#B{#Y6%+`PF7g^zqVe;8*6Y-({KaN>~3%DL+5(+ZV9ohYA5jku<*ipn7kqAks~QVI9twA$L&apA*a_&R7pZeb-79c_bD-l=LGa^{MSqih(chvtj~0DcOS6C*Pbc2YD3gN07UTd!NAaXx&Q*Cfzte`E2gLmCc@c`u+@(UDf&LXSxw3LQj5m{?RDog9vVufn`;g-1jW2OST{^`qj%z|b8A1sx*plpS6`Px0ECuszYGm)v_X0lP3qj|OLa_S*0Ic+8lL<x`Qua$58#Sx<u6o{ry5~s=uP8q3EsE*)*7E{24E#v?in;c@+X;9XG{qP6O_T0GE$vZO&kfMT;U+6U)J%L+(5!-tD`?^U%JZn;w-OkP8ME?ni>YolQn{N^g%pmxSNoi(2<xpuq=_l`3#Lj3=?e#v7#F)_UY`?x-DF(Yu0%5PFQ+xN#-r<RWqk(<efFbX{PYsdWXFz)sTuD)4TNUJL=iq^4bs@)6SuINUg*h69Hbk#!~<6ysdBMsM~f7QL)VEFx>Yi$6bWeM)P}})aOLLgV~@&vyF#KG>gjwGqx`1;sNV>50|mh>#~zioC9p2-Oeg6cs3k~DaO~0k6?M@D5Hft(n4>CbSRNAU5DpHWLH?}1C|Aa^<4_gv<rLnT^DvaIRt{eiuPhKp4#Xtrd?wQ<fQ>V1YCuCb5~st_Y25qFat%?QnARQVDudJWn~O}@BCNY)8E|%?m>EUfbKDu9Bi#lRIN`9EC*46tWc!C2^&`Ow4)!c?D;3-;d)ANZa^=VEj3|zLLtxZ?k`Hq8b7Q@qwlmcrn-WFxKh=&6adPfGgOU$U*dH&A|rbpjf;9q%Xo|j>gaGsgR%gk+o*n0XD$_5f%qGccPg38PiKYHpFv!o_*>C7RSO9?IGoaJ3pbpJhA`=EXKq>Ji!z~%Rx*KD=dhcsF6f?2%lyz!{aa?}?u@Db?(U=d!QfqPMkl-1x@c&N!>Q-=sf9zWBvxE0+L2du*7|`{hSiqpqb*BwR37xUAT%c`!MYS)w1L`gCar?<&Xs3wv(%E<0*J9QCc);_mI^YPQvibf{lV3cPXRtuvYBb>A{K&lG^X|!s)w<_C9AuvRNzUWA&@~olXK5&6CDSeOTkO@nJ3aj3;IK0>#ATG*%{%!UtKzORMs0y@)-CGX-8F0|1kdkVePom1FA8`$?Y7(;6L_@5E8$hEBf6%)iBY;z?L+<23xzZweS#e5`#V24m~>@PPhOw%Q!XwMGX`IXFi|u+McK}P4WUe9T}0NT0+{DbLVO>$YQL@85T%*%RCjlQ)<!~y6bzGnlhT8sHs#p{FF>ruC+gj;<1(*fP0Q3Rc%*od0TGez1eE(rOEc6p;amy3Ig$gUtXHh`5U!09)ectdvh-1sEicOmiy29zgb{i#Yluy-Nle&t?nRv$d?~uRE@!?B|w&xNi+LI&*yMzXKuNqFjrpZQw471EUOQ}Wl;6IH5LVfvH*fre`#3gIfRzKno4{Mzg<pyTQ=Y&O!dM`+AY<<^%FX_+L@HgY$~_IVb~Ec#0r6^1Two?*=1AI-Q3RP$u$dFV2O%xsT9yXEB%a=Uw{vGMy_}mm+XeGrI4mF4L|f1<Q*gCcKUp@fywxjzMx{61ob}CJF0v7Y~(2wL#b>kz=hcyl!^gIG+S|6t`uFJSqY#xo-BBP&R&Y0li=k<0{Mesq8x;|zC^kMZ2<^px=6rQ3Bts9hftQ7LbteCN`j7_mh9C#TU9+z;%rjfA4)9@an7%rz}J%ZN+qw#tzwDbkj^1D{y;$B<CpQjY`hvyf;|f|jfV&TxU*pW%Gd+hGPyWI_djb^0;@3&c8cS6m~CpKDc@m9cPdf}SdN!!pb4zjSph(SVeQzZnx;H=zp0x)wmmO;UEB_$2BFf+P3tB=2k7EtZ2PKgP5+w3*bB39V27x@F#w3iqmUnm^Ed(pF*4mDgH%JRLP?p3vz?0#{^9P9jMq56HK5fO5$u>kG`hZOvw5)G^2zB5@6njpFSD*=?Q>@!rsW0dUWmauxlM?b(4GE2bA`H!rBU#&Cj2+RZFmx}R9A`(4$Zxx-QOPcp9J+3hnE#nb@bzIo4DsmE$T^?k6G6ZONCm}67iH;JqZ4CxXvg2+&c$O4e*jse)Q;(x-0T|2TxMMzN&X%_Shh1*z&?{+r0b?ThP~r)5Xh-8MFZ$5}Yaw80D<mX-K#*GrFr2nCKB0Fr=eUCz26J9+0nRF-uyebY@*s62Np3E6?{-XgmPKjCgU3SPchMyT&uc^A;Ymu4<`snS@IGg7M)yAT??Ek%H=LYj%dMcu)|-DLqsnxW&(AGbo^}72i3%UEtYxAUeM_^#Ii*o6bu0#z46hQ%9tyMt~Nin%u3FD;V~ue?6jl$J&f1m>N|PH}qhZ&U?@r7SNqoW0pp|kUU$~Dg@~CyuPc@ERx)<Q&D`Y4FG?3VY=XqHF+i_IugN0bGMYOj(LP-osutYSnDl7udUc$v}8BVebLv6GV1rReSryOad{b87!p!j2&|osc6cK^(<;sa%=A*J-wt@@7GD#2*=n@OmC2=r4XeAEf$U%OXA_1yre8VsWbCH(O=MAR*e1F$@o;jlWg-%+IQwWm`Aeg{DY{yp9aiR-jtyd4jk(R}p9FMyQLxu;|GCQJ=0$wcQ<=!s2?Uv-3hAu!E)ciIw|4sG>~pH6l4G=s(g)?3@JqH~Mt?&;;J_vc6pL=!{+BS}r?bVuo0c5csKq%8u4rWX6SipXe*UzTc9}jp!8!!W2yA;w{z9S{Cnn47y~uRpe0IarGWPm6+8}BDRnOQ5DZKa|j~)fp`w^g~*dS7g8m{TrS9H}?fiIuS0TzTXTEMqgov~r!3|a$jIo@WF1S`ksTAtkc%+<67GeZKBb$`=xQgl{`y{Y@p{<xvx$*5c=O{&euw;RHUorQhEOtWen*_z9Ww{UR6hW@_ueM)-k86#T8w{K3}{)EHddY3gDR&A~KzxcYZYh>9BA<+TRNld=wAWNEXwy_0?&`3#>R8$RTch}-ydR;P6yy4>C7EOSHDH-O95F_ggL6|CFBP>s9Zely>!Z3vaO9JV`9Am#hj2*3Y205m8d83R@*vW}KHK{!0(ah9SoI@-QXo7B5xl|TGacF6wkF${&GSjFFDD`ThHia|GTxF6gR~k`ZX?BBbsysj7n~;CZT=cg}vaq*yt6sgjl4odFU{FN{caHY8R#HcM;0&L_Z)RdhCg%k5p3maDRvTS*Y<?#i9pK#13y&*!1>NYOr)II2uKdR)7qW4a^&&UYahOUoS-&O3?+BN%2xheDGN;{Is*s0MO5A+ot|g=UcuD&t`c$&KDcsWVj9@nNxfk8MQn)3pQDR`g9aCkdjzV;yaw<-Kg*{y&Pp0E)Yz>Nnva%Im5Q_&OBo}yd$FK>dW)6GXImIHlczWVYz+J!p+>~`Hk(+4RiPPD|oi+*88o@G^bU_ar)5koa)vqG$@0NuWEy<2Z>sc)GwjDH}%szU6a!84#m!{l*E&$D>3eu~}k;|4&XE1FEN`De7iDU#L*>9?}7Pdrjel))lhEpNnZ(@hHp$)jBioZQSt<0vHew=;hh9##zg~%S&R(TYr?VW{GwT4GJDz|Gd<%)Cp7`r{|It6VvhA~M_+gJChwuFbcirmTLFai>??>pG;Q*QGWaGMy9yfyvo#8B?Ptfcv@TG?aZ7Poxs85dw;qn}o7q(XeGaisuc9CZvhFK{&5v~u?uEMeuE>K?woH$)6jWpee!l(rb3%z=&wv0!c>yRC}o)Ps@6vQ9xTQ>vwM?i@7{4Qd`kmQrDgRl~fd52h7FXk|I7+KU52n^>B(!DVN#v~+!6$x7-Z!*pk>Y&I|7K^$6MvRRjRdtmmwgy14Z-sPibrXj@YjhJOwC`IGih?-V~y%yHDV_b|sZBsBW4O4NmG{j(r@5DQna+V8eB-AUDZiQel=SWqgS;9yGkYdAQ2~XPeP#CjK4GIHp1H;yjLnL~cSp7KIx{1|WBJcf9K$AcL0#6rmWs|wqRXuwXKI}i!XlE*AJ8(QBzznf2$!>bJv6i+cBbR(Yc}I~cQgtNTWY~>1hrb<h@^RyYwKZ0<Vwt5+9T0COP+6SHD`+PNE6cLsCM?JhR)q&PzlntcFd6#jyF~61iz}M~-hgooVhNwaY}P%EYOEn9XM<@e-EJ@?-%A-x8yJ_qwy3!nHj=Uzux@8->f2Sc1=3S6SHIFmMSBT8!Jn7>R2ad(1-sAhXhxGO4dT5Dgtw*WR#tko$h%oE=P_<hld&)Pne&;gh`=H+SnKVUa=^g5pU=y}*ach>HvBAzF(e4@nRXDZ)}Q`bvq&7%Yhd>akpWIwFK4MvX?o+ytRlUvt>*feZWEa7c(Zk)TK834Y`!GdhCH%?5$sGFGcM92{UsKOQxDRY($&beCgP->S*`;^<t)Fy=o=GDW@<jRd8wgRiXb{uKRa5;q%CO;Iw6>=CRMu7g85O_L##Iuc(9Cy;?8TK)^S=)`?1pcE|uA<?pkkRw5Gsx8%FUW91#_|WmTZem$%PI$a7SJob;&FtY9C+^<_~Z@0lnJb+YJYiK#?r3m-aytb4Ym&0`CIh<<yAYkBEj!aI71TXo62pHRwJGc(iIYGh!>sbib>7e91Vj_v!O8Jvdel4uFIIOvJ$v+;f9RfPI=Tg+ZLpls%2>d}{CH2;ANl6nL6wkZnMtsF6H+eBu?9_Fw!I+@8i$o@7aE8D~JPf!q3V2F?&^u%Tm`u@!C)sw7>c{}wD=KmYktX0Q+QQr&~_M0==wA0KgM?P7JX~7j8un3>a%|kfES(w9@=bmf59kAsiOky>40m#BPfpsjB$~Dkj1D3oOj|ct_-5bh^B(M*8AvZ2eqHaDiRmFM|gI+M68t(;2H)e=1{p8`VE`Hwu?$+7@AW)QW2B7Zcrj8iKDQu>1em~P<tU!Bkzm9Z^8E+^1(-?8SpZYMuC>xT7KfGe+V!*+>3MEfs9gjtz(MSRi3vOO9`DkLsGSE>Qg^O&db4exi_RGcxT3|2-u?&iRVom>j^+m5nMNKT5xU;4x8)z_HMJM+7a7qM}e*Jy=>!akDZNZ51YX`4-Q#*ga!)?4<BRIKJCpjn*_R@?ZJg@S?j$9UkX4)%QMBZ=^JrP0h@w@B!(2wp>n!pDFcF6;z33LlOW@)TTl3DOFt00re<@+N~B#ta432D^J7^!sdN2H9aHf1=UkI&lJ1Y`HHZoF!ID_ays>JPbmAg&3ZVpET}`hL{O!jf`V6*oiiR1023R|MCVXvU2540So4-FE+_+DHlb!Q|kMtU?TMOz6_#?6ys{gg;mGQ{xqxt7e!A?+KFsLqeBr53txPon?}flp51mP<iflP`hpRzc7d-wHJnfI9_bg*1+){YQA)%Obw;9GNYi9wAxrXeC<7uP;(0Kql5(+-6t~x{A^;9zMB<9Al?oXr<9Q8Bnlc#Xy+NOVD^FMaKP+tT=JSDUP?aASE4!|AmLp<Y#d%33vt$7nj#xTHLsbzjMEhVi&^{<F4@go%u{>ImhwpOwZ{G=|M0yrQ@|(V_d`c~>CzKY#yWJII|gyIOJYOwsrI_PLFsHIfI08~x@b~=#cfI_?C1q*c86E{FZFF#Zr}A+wCzyCs^SYdQB5%EES-GFLr;67IgU`qsjH4J%Z~RcFI|yEa-pfJp+%BWL}@N4NN`M+P-cwc;8!p#Jb+nDhWa4k>Gnneaq?0TrEk`fd!e%EzQ<dHY-=w1v-;1Kc>KhVj6il5dKUWAMH@VcM)VcOsN->-#npbYQcyw=*~qpI=NAM(vb$tLaSkUL`zd%=auskYuf~(ar$Mvq{=g46{Ul;-T~9h0Gxl2Z9?NUq10}J{V6anC=ppfN$$Z3A$bB(-md9KVP1~P%@tEe#q=0>m+?NTpWxHD*dizDOh}dLdq)^=E)l3Hwr|216Bpa!*d)J7IJz3zgV&tr+rpIZvw|@VbRm$v}Wi~NL<<Ipc>(mIdN2$zN9C<1c=~#ust4C<ku7xdjxv57?DdNQ~1g8XR>PEhvE@Pj=m8VAFF7?ZpFl*TMpX-V1FiBsoZHNUxj4XIIRgC5^U>0i!>ZVK!zD#t^WD_^iZRB=A6EAM%t>HP&rQ96Bd5y&<b4&Sl7z9n4ZQ=0!*&_5K%xKlB;)S`@yh3O|^MFaVx^}D>VEjwyZnYgrQc5Wv3KB+tEK3{l2(Kb3^$np?ZsM!ooX$H;;{|Y#G~|@=_Oy_*XSk3W(j(RpG)3jMkVC=yCtNct2HO=5OBWS{d81k0J|K2S#V~Qng7Cc<r?@j+q-$0WSd&JaaopbGBe|qf<dHW)QKt9*>2F!_6E#xPUVqrluYE{U+3Hem0A1V+!ku%A1l|KDM74D7%G6_{Hh_UPzoVWIhT>DQvQo_1&mgtf3^>MRwe{5P1we||L)Ek7M)pwdWl2fXCvq)nR2==b9v{DUKN&fdGr%1krYX&*wO!b@*J;jae8KymMGN`Z`MZ|uN%z03R+YK$T<&nT+%B}4(`)OR0KY?~=U_j_>i!`A9}lUyB-zK2^z<>km%r`Td0`D68dgTdm^;t;8>!_QR0ghNgq>DtYuvUlGexZ(S`tQtk-F)xc>d}5j}^Qh5TrLATNP58ep$HXW^{vpyQoV#Tugpa<{*4ml0TBrj3nt|bf1GVss1gTw4WowU`9YfCg*W(VAhklA97CYxY+iYayA^cisQC_H0F*!81sHa?%?mkOtS3NWgm2ZoJ5R`!t4e7|6x#j+egaFih!|&Yt#%Td}892n<M?(GkJA5dV9M%p!XeY8d2kEBD4O|*inS}nQmptq^!DBjR2;7_m3TSbfLaG@7OViDist|xR~-Euodv@eb*5npIR1JEc=h<oV<SYZg92Y<z_bJad*~aX7T_Yk(Nvageo6jlJv%Y!k01wu2l4=F4bMjI{$nn-D=eP{TDwxTv2Vp0?z89Pk%Wj{z(osL1H4_8UL2anB?@4Vi8ds4ZP?EzB)Qh>Y5x1(i9w}>hUrb9R2J60W9Nz0s')).decode('utf-8'))
+          assert len(CARDS)==102
+          assert len({c['de'].casefold().strip() for c in CARDS})==102
+          assert sum(c['topic'].startswith('Lektion 7') for c in CARDS)==41
+          assert sum(c['topic'].startswith('Lektion 8') for c in CARDS)==15
+          assert sum(c['topic'].startswith('Lektion 9') for c in CARDS)==13
+          assert sum(c['topic'].startswith('Grammatik') for c in CARDS)==33
+          
+          def patch(text, old, new):
+              if old==new:return text
+              count=text.count(old)
+              if count!=1:
+                  raise ValueError(f'Expected one unique patch anchor, found {count}: {old[:90]!r}. No changes committed.')
+              return text.replace(old,new,1)
+          
+          htmlpath=ROOT/'index.html'; swpath=ROOT/'sw.js'
+          testpath=ROOT/'tests/wortflip.spec.cjs'; datapath=ROOT/'data/b1-7-9-exam-cards.json'
+          html=htmlpath.read_text(encoding='utf-8')
+          marker='wortflip-b1-exam-v1'
+          if marker in html:
+              found=re.search(r'^const EXAM_CARDS=(.*); // wortflip-b1-exam-v1$',html,re.MULTILINE)
+              if not found or json.loads(found.group(1))!=CARDS:
+                  raise ValueError('Different exam deck already installed. Refusing to overwrite study data and progress.')
+              print('Exam vocabulary already installed: no duplicate cards or IDs.')
+          else:
+              # Keep every existing flashcard index, its audio and pictures unchanged.
+              compact=json.dumps(CARDS,ensure_ascii=False,separators=(',',':'))
+              html=patch(html,
+                  'const COMBINED_EVERYDAY_CARDS=EVERYDAY_CARDS.concat(NOUN_CARDS,SPEAKING_CARDS,VERB_CARDS);',
+                  'const EXAM_CARDS='+compact+'; // '+marker+'\n'
+                  +'const COMBINED_EVERYDAY_CARDS=EVERYDAY_CARDS.concat(NOUN_CARDS,SPEAKING_CARDS,VERB_CARDS);')
+              tab=('  <button class="library-tile" role="tab" type="button" id="tab-exam" '
+                   'aria-selected="false" aria-controls="bonus-options" data-lib="exam">'
+                   '<span class="library-icon" aria-hidden="true">🎓</span><span>'
+                   '<b>B1.2 Exam · L7–9</b><small>69 missing words + 33 grammar cards</small>'
+                   '</span></button>\n')
+              html=patch(html,'</nav>\n<!-- Mobile-only controls',tab+'</nav>\n<!-- Mobile-only controls')
+              html=patch(html,
+                  "library==='chapter9'?CHAPTER9_CARDS:library==='personal'?PERSONAL_CARDS:WEB_CARDS;}",
+                  "library==='chapter9'?CHAPTER9_CARDS:library==='personal'?PERSONAL_CARDS:library==='webwords'?WEB_CARDS:EXAM_CARDS;}")
+              html=patch(html,
+                  " if(library==='personal')return 'm'+i;",
+                  " if(library==='personal')return 'm'+i;\n if(library==='exam')return 'r'+i;")
+              html=patch(html,
+                  "'chapter8'||library==='chapter9'||library==='personal'||library==='webwords'))return (bonusTopic===",
+                  "'chapter8'||library==='chapter9'||library==='personal'||library==='webwords'||library==='exam'))return (bonusTopic===")
+              html=patch(html,
+                  "Number(id.slice(1))<WEB_CARDS.length)&&(value===",
+                  "Number(id.slice(1))<WEB_CARDS.length||/^r\\d{1,3}$/.test(id)&&Number(id.slice(1))<EXAM_CARDS.length)&&(value===")
+              html=patch(html,
+                  "'chapter8','chapter9','personal','webwords'].includes(next))return;",
+                  "'chapter8','chapter9','personal','webwords','exam'].includes(next))return;")
+              html=patch(html,
+                  "next!=='chapter8'&&next!=='chapter9'&&next!=='personal'&&next!=='webwords';",
+                  "next!=='chapter8'&&next!=='chapter9'&&next!=='personal'&&next!=='webwords'&&next!=='exam';")
+              html=patch(html,
+                  "next==='chapter9'||next==='personal'||next==='webwords'))refreshBonusTopics();",
+                  "next==='chapter9'||next==='personal'||next==='webwords'||next==='exam'))refreshBonusTopics();")
+              html=patch(html,
+                  "el('section-info').textContent=next==='webwords'?",
+                  "el('section-info').textContent=next==='exam'?'B1.2 Exam · Lektionen 7–9: 69 new vocabulary cards + 33 grammar transformation cards':next==='webwords'?")
+              html=patch(html,
+                  "next==='chapter9'||next==='personal');",
+                  "next==='chapter9'||next==='personal'||next==='exam');")
+              html=patch(html,
+                  "if(next==='personal'||next==='webwords')setAudioMode('device');",
+                  "if(next==='personal'||next==='webwords'||next==='exam')setAudioMode('device');")
+              html=patch(html,
+                  "if(library==='personal')return null;",
+                  "if(library==='personal'||library==='exam')return null;")
+              html=patch(html,
+                  "function canPlayRecording(){return library!=='personal'&&library!=='webwords'&&queue.length>0&&cursor<queue.length;}",
+                  "function canPlayRecording(){return library!=='personal'&&library!=='webwords'&&library!=='exam'&&queue.length>0&&cursor<queue.length;}")
+              html=patch(html,'Your learning progress for all seven libraries (1,702 cards)',
+                  'Your learning progress for all eight libraries (1,804 cards)')
+              htmlpath.write_text(html,encoding='utf-8')
+              sw=swpath.read_text(encoding='utf-8')
+              sw,n=re.subn(r"const CACHE_NAME = 'wortspiel-pwa-[^']+';",
+                  "const CACHE_NAME = 'wortspiel-pwa-v101-b1-exam-20261204';",sw,count=1)
+              if n!=1: raise ValueError('PWA cache name was not found')
+              swpath.write_text(sw,encoding='utf-8')
+              tests=testpath.read_text(encoding='utf-8')
+              if "test('exam L7-9 deck flips" not in tests:
+                  tests+="""\n\ntest('exam L7-9 deck flips, filters, and saves without changing legacy progress', async ({page}) => {
+            await page.goto(HOME);
+            await page.locator('#tab-exam').click();
+            await expect(page.locator('#total-count')).toHaveText('102');
+            await expect(page.locator('#word')).toHaveText('interpersonal');
+            await expect(page.locator('#audio-mode')).toHaveValue('device');
+            await expect(page.locator('#audio-mode')).toBeDisabled();
+            await page.locator('#flashcard').click();
+            await expect(page.locator('#word')).toHaveText('zwischenmenschlich');
+            await expect(page.locator('#example-de')).toContainText('zwischenmenschliche');
+            await page.locator('#known-btn').click();
+            await page.reload();
+            await page.locator('#tab-exam').click();
+            await expect(page.locator('#known')).toHaveText('1');
+            await page.locator('#bonus-topic').selectOption('Grammatik · Passiv');
+            await expect(page.locator('#total-count')).toHaveText('6');
+            await page.locator('#tab-personal').click();
+            await expect(page.locator('#total-count')).toHaveText('55');
+          });
+          """
+                  testpath.write_text(tests,encoding='utf-8')
+              print('Installed independent B1.2 exam tab with 102 cards; legacy data unchanged.')
+          
+          # Audit existing arrays and duplicate removal, not just syntax.
+          html=htmlpath.read_text(encoding='utf-8')
+          match=re.search(r'^const EXAM_CARDS=(.*); // wortflip-b1-exam-v1$',html,re.MULTILINE)
+          assert match and json.loads(match.group(1))==CARDS
+          orig=[]
+          for const in ('LOOKALIKE_CARDS','EVERYDAY_CARDS','NOUN_CARDS','SPEAKING_CARDS','VERB_CARDS','POST_CARDS','CHAPTER8_CARDS','CHAPTER9_CARDS','PERSONAL_CARDS','WEB_CARDS'):
+              m=re.search(r'\bconst\s+'+const+r'\s*=\s*',html)
+              assert m, f'Missing original deck: {const}'
+              entries,_=json.JSONDecoder().raw_decode(html[m.end():])
+              orig.extend(x['de'].strip().casefold() for x in entries)
+          assert len(orig)==1702, f'Original 1702 changed: {len(orig)}'
+          assert not (set(c['de'].casefold() for c in CARDS[:69]) & set(orig)), 'New vocabulary duplicates original deck.'
+          assert html.count('id="tab-exam"')==1
+          assert "return 'r'+i" in html
+          assert 'wortspiel-pwa-v101-b1-exam-20261204' in swpath.read_text(encoding='utf-8')
+          datapath.parent.mkdir(exist_ok=True,parents=True)
+          doc={'version':1,'created':'2026-12-04','book':'Netzwerk neu B1.2','lessons':[7,8,9],
+               'description':'69 curated missing lesson terms and 33 original grammar transformation cards; not a full textbook copy',
+               'cards':CARDS}
+          datapath.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          assert json.loads(datapath.read_text(encoding='utf-8'))==doc
+          print('PASS: 102 cards, zero duplicate word answers, independent progress, old 1702 retained.')
+          PY
+      - name: Validate WortFlip, JSON, original audio, pictures, and exam data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tests/validate_repo.py
+          python3 -m compileall -q scripts tests
+      - name: Save independent exam deck and PWA cache changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html sw.js tests/wortflip.spec.cjs data/b1-7-9-exam-cards.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add 102 B1.2 exam prep cards for Netzwerk neu lessons 7-9'
+            git push origin main
+          else
+            echo 'B1.2 exam deck already installed, skipping duplicate commit.'
+          fi
+      - name: Run existing gated CI and GitHub Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run ci.yml --ref main
+          echo 'Triggered CI; publish only after validation and browser tests pass.'
