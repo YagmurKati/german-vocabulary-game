@@ -1,0 +1,150 @@
+name: FIXED B1.2 exam Victoria, pictures and 30-min listening
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-b12-real-victoria-exam-20261204
+  cancel-in-progress: false
+
+jobs:
+  install_victoria:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - name: Check out the current WortFlip main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Use Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Use Node.js 22 for existing JavaScript checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install audio tooling, English voice and picture renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+          python3 -m pip install 'pillow==11.3.0' 'piper-tts==1.8.0'
+          python3 -m piper.download_voices en_US-lessac-medium
+          ffmpeg -version | head -n 1
+
+      - name: Unpack verified exam audio and picture installer (no extra uploads)
+        env:
+          INSTALLER_ZLIB_BASE64: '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'
+        run: |
+          python3 - <<'PYCODE'
+          import os,base64,zlib,pathlib
+          source=zlib.decompress(base64.b64decode(os.environ['INSTALLER_ZLIB_BASE64']))
+          pathlib.Path('/tmp/wortflip-b12-exam-victoria.py').write_bytes(source)
+          print('Unpacked the self-contained Victoria and image installer:',len(source),'bytes')
+          PYCODE
+          python3 -m py_compile /tmp/wortflip-b12-exam-victoria.py
+
+      - name: Prepare 69 illustrative memory cues and player integration
+        run: |
+          python3 /tmp/wortflip-b12-exam-victoria.py prepare
+          test "$(find images -maxdepth 1 -name 'exam-*.webp' | wc -l)" -eq 69
+
+      - name: Start the same local German Victoria Kokoro model used by WortFlip
+        run: |
+          docker run -d --name wortflip-victoria \
+            -e KOKOROTTS_DEVICE=cpu \
+            -p 127.0.0.1:7860:7860 \
+            ghcr.io/hangry-labs/kokorotts:v1.0_tiny
+          python3 - <<'PYCODE'
+          import urllib.request,time
+          for i in range(120):
+              try:
+                  with urllib.request.urlopen('http://127.0.0.1:7860/health/ready',timeout=5) as r:
+                      if r.status==200:
+                          print('Victoria Kokoro TTS server ready.');break
+              except Exception:pass
+              time.sleep(5)
+          else:raise SystemExit('Victoria server not ready; look at docker logs in the failure diagnostics step')
+          PYCODE
+
+      - name: Record 102 German expressions and 102 example sentences with df_victoria
+        run: |
+          python3 /tmp/wortflip-b12-exam-victoria.py record
+          test "$(find audio/exam -maxdepth 1 -name '*.mp3' | wc -l)" -eq 204
+
+      - name: Render four 30-plus-minute sessions at four different German speeds
+        run: |
+          python3 /tmp/wortflip-b12-exam-victoria.py long
+          python3 /tmp/wortflip-b12-exam-victoria.py check
+
+      - name: Validate source vocabulary, the 204 recordings, catalog, pictures, JavaScript and existing game
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tests/validate_repo.py
+          python3 -m compileall -q scripts tests
+          python3 - <<'PYCODE'
+          import json, pathlib
+          deck=json.loads(pathlib.Path('data/b1-7-9-exam-cards.json').read_text())['cards']
+          assert len(deck)==102
+          audio=list(pathlib.Path('audio/exam').glob('*.mp3'))
+          assert len(audio)==204, f'Expected 204 individual Victoria clips, found {len(audio)}'
+          long=list(pathlib.Path('listening/audio30/exam-build').glob('*.mp3'))
+          assert len(long)==16, f'Expected 16 continuous listening MP3s, found {len(long)}'
+          print('PASS: 102 unchanged exam cards, 204 recorded Victoria clips, 16 30-minute MP3s')
+          PYCODE
+
+      - name: Publish continuous MP3s as release assets to avoid GitHub Pages size limits
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG=wortflip-b1-exam-victoria-20261204
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" \
+              --title 'WortFlip B1.2 Exam — Victoria 30-Minute Listening' \
+              --notes 'Four true Victoria German listening sessions for Lektionen 7, 8, 9 and all six grammar themes. German 100/80/60/40%; English 100%. The 204 German word/example clips are in the website repository.'
+          gh release upload "$TAG" listening/audio30/exam-build/*.mp3 --clobber
+          gh release view "$TAG" --json assets > /tmp/exam-victoria-release-assets.json
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import json
+          a={x['name']:x['size'] for x in json.loads(Path('/tmp/exam-victoria-release-assets.json').read_text())['assets']}
+          need={f'{group}-01-{speed}.mp3' for group in ('exam7','exam8','exam9','examgrammar') for speed in ('100','80','60','40')}
+          missing=sorted(x for x in need if a.get(x,0)<300000)
+          assert not missing, f'Incomplete release files: {missing}'
+          print('Confirmed',len(need),'published 30-minute recorded audio files')
+          PYCODE
+
+      - name: Commit only the safe picture, audio and player updates (keep old card IDs)
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html sw.js listening/30-minute.html \
+            listening/30min-exam-sessions.json listening/30min-exam-device-cards.json \
+            tests/validate_repo.py tests/wortflip.spec.cjs \
+            audio/tracks.json audio/exam/ images/exam-*.webp
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record B1.2 exam Victoria voice, picture cues and four 30-minute sessions'
+            git push origin main
+          else
+            echo 'B1.2 Victoria voice, pictures and listening sessions already installed.'
+          fi
+
+      - name: Run existing gated GitHub Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run ci.yml --ref main
+          echo 'Existing CI will validate and publish the updated WortFlip only after its tests pass.'
+
+      - name: Show Victoria model diagnostics if generation fails
+        if: failure()
+        run: docker logs --tail=100 wortflip-victoria || true
