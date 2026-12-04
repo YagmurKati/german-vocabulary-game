@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "cards": {
+    "exam7": [
+      {
+        "en": "interpersonal",
+        "de": "zwischenmenschlich",
+        "exampleEn": "Good interpersonal relationships are important to me.",
+        "example": "Gute zwischenmenschliche Beziehungen sind mir wichtig."
+      },
+      {
+        "en": "to clarify; resolve",
+        "de": "klären",
+        "exampleEn": "We should clear up the misunderstanding today.",
+        "example": "Wir sollten das Missverständnis heute klären."
+      },
+      {
+        "en": "duty; obligation",
+        "de": "die Pflicht",
+        "exampleEn": "It is my duty to follow the rules.",
+        "example": "Es ist meine Pflicht, die Regeln einzuhalten."
+      },
+      {
+        "en": "understanding",
+        "de": "das Verständnis",
+        "exampleEn": "Thank you for your understanding.",
+        "example": "Danke für dein Verständnis."
+      },
+      {
+        "en": "expectation",
+        "de": "die Erwartung",
+        "exampleEn": "My expectations were too high.",
+        "example": "Meine Erwartungen waren zu hoch."
+      },
+      {
+        "en": "to appreciate; estimate",
+        "de": "schätzen",
+        "exampleEn": "I appreciate your help a lot.",
+        "example": "Ich schätze deine Hilfe sehr."
+      },
+      {
+        "en": "to lose touch with",
+        "de": "aus den Augen verlieren",
+        "exampleEn": "We lost touch after school.",
+        "example": "Nach der Schule haben wir uns aus den Augen verloren."
+      },
+      {
+        "en": "to decide",
+        "de": "beschließen",
+        "exampleEn": "We decided to study together.",
+        "example": "Wir beschlossen, gemeinsam zu lernen."
+      },
+      {
+        "en": "to be very busy; tied up",
+        "de": "eingespannt sein",
+        "exampleEn": "I am very busy with work this week.",
+        "example": "Diese Woche bin ich beruflich sehr eingespannt."
+      },
+      {
+        "en": "conflict",
+        "de": "der Konflikt",
+        "exampleEn": "We want to resolve the conflict without arguing.",
+        "example": "Wir möchten den Konflikt ohne Streit lösen."
+      },
+      {
+        "en": "to get along with",
+        "de": "sich verstehen mit (+ Dat.)",
+        "exampleEn": "I get along well with my colleagues.",
+        "example": "Ich verstehe mich gut mit meinen Kollegen."
+      },
+      {
+        "en": "to collide; clash",
+        "de": "zusammenstoßen",
+        "exampleEn": "Two cyclists collided at the intersection.",
+        "example": "Zwei Radfahrer sind an der Kreuzung zusammengestoßen."
+      },
+      {
+        "en": "to take something too literally",
+        "de": "etwas auf die Goldwaage legen",
+        "exampleEn": "Don't take every word too literally.",
+        "example": "Nimm nicht jedes Wort auf die Goldwaage."
+      },
+      {
+        "en": "to agree on",
+        "de": "sich einigen auf (+ Akk.)",
+        "exampleEn": "We agreed on a date.",
+        "example": "Wir haben uns auf einen Termin geeinigt."
+      },
+      {
+        "en": "to give in; compromise",
+        "de": "nachgeben",
+        "exampleEn": "In the argument my brother finally gave in.",
+        "example": "Beim Streit hat schließlich mein Bruder nachgegeben."
+      },
+      {
+        "en": "to remain silent",
+        "de": "schweigen",
+        "exampleEn": "He remained silent although he knew the answer.",
+        "example": "Er schwieg, obwohl er die Antwort wusste."
+      },
+      {
+        "en": "argument; dispute",
+        "de": "der Streit",
+        "exampleEn": "After the argument we talked to each other.",
+        "example": "Nach dem Streit haben wir miteinander gesprochen."
+      },
+      {
+        "en": "to get upset about",
+        "de": "sich aufregen über (+ Akk.)",
+        "exampleEn": "I get upset about the delay.",
+        "example": "Ich rege mich über die Verspätung auf."
+      },
+      {
+        "en": "to exaggerate",
+        "de": "übertreiben",
+        "exampleEn": "You're exaggerating; it wasn't that bad.",
+        "example": "Du übertreibst, so schlimm war es nicht."
+      },
+      {
+        "en": "allegedly; supposedly",
+        "de": "angeblich",
+        "exampleEn": "Apparently classes are cancelled tomorrow.",
+        "example": "Angeblich fällt der Unterricht morgen aus."
+      },
+      {
+        "en": "to prove",
+        "de": "beweisen",
+        "exampleEn": "Can you prove your statement?",
+        "example": "Kannst du deine Aussage beweisen?"
+      },
+      {
+        "en": "influence",
+        "de": "der Einfluss",
+        "exampleEn": "Music has a big influence on my mood.",
+        "example": "Musik hat großen Einfluss auf meine Stimmung."
+      },
+      {
+        "en": "divorce",
+        "de": "die Scheidung",
+        "exampleEn": "Both moved after the divorce.",
+        "example": "Nach der Scheidung zogen beide um."
+      },
+      {
+        "en": "headline",
+        "de": "die Schlagzeile",
+        "exampleEn": "I read this headline this morning.",
+        "example": "Diese Schlagzeile habe ich heute Morgen gelesen."
+      },
+      {
+        "en": "to prevent",
+        "de": "verhindern",
+        "exampleEn": "We want to prevent further mistakes.",
+        "example": "Wir wollen weitere Fehler verhindern."
+      },
+      {
+        "en": "to force",
+        "de": "zwingen",
+        "exampleEn": "Nobody may force you to make a decision.",
+        "example": "Niemand darf dich zu einer Entscheidung zwingen."
+      },
+      {
+        "en": "fable",
+        "de": "die Fabel",
+        "exampleEn": "The fable tells of a clever fox.",
+        "example": "Die Fabel erzählt von einem klugen Fuchs."
+      },
+      {
+        "en": "to lie",
+        "de": "lügen",
+        "exampleEn": "It's better to tell the truth than to lie.",
+        "example": "Es ist besser, die Wahrheit zu sagen, als zu lügen."
+      },
+      {
+        "en": "to steal",
+        "de": "stehlen",
+        "exampleEn": "Someone stole my bicycle.",
+        "example": "Jemand hat mein Fahrrad gestohlen."
+      },
+      {
+        "en": "to praise",
+        "de": "loben",
+        "exampleEn": "The teacher praised the group for their work.",
+        "example": "Die Lehrerin lobte die Gruppe für ihre Arbeit."
+      },
+      {
+        "en": "to emphasize; highlight",
+        "de": "hervorheben",
+        "exampleEn": "I would like to emphasize an important point.",
+        "example": "Ich möchte einen wichtigen Punkt hervorheben."
+      },
+      {
+        "en": "increase",
+        "de": "die Erhöhung",
+        "exampleEn": "We talked about the rent increase.",
+        "example": "Über die Mieterhöhung haben wir gesprochen."
+      },
+      {
+        "en": "demand; claim",
+        "de": "die Forderung",
+        "exampleEn": "The customer's demand was understandable.",
+        "example": "Die Forderung des Kunden war verständlich."
+      },
+      {
+        "en": "health insurance provider",
+        "de": "die Krankenkasse",
+        "exampleEn": "I called my health insurance provider.",
+        "example": "Ich habe bei meiner Krankenkasse angerufen."
+      },
+      {
+        "en": "to be late",
+        "de": "sich verspäten",
+        "exampleEn": "I'm late because of the train.",
+        "example": "Ich verspäte mich wegen des Zuges."
+      },
+      {
+        "en": "to do good; be good for",
+        "de": "guttun",
+        "exampleEn": "A short walk does me good.",
+        "example": "Ein kurzer Spaziergang tut mir gut."
+      },
+      {
+        "en": "harmony",
+        "de": "die Harmonie",
+        "exampleEn": "There is usually harmony in our group.",
+        "example": "In unserer Gruppe herrscht meistens Harmonie."
+      },
+      {
+        "en": "diplomatic; tactful",
+        "de": "diplomatisch",
+        "exampleEn": "She raised the issue tactfully.",
+        "example": "Sie hat das Problem diplomatisch angesprochen."
+      },
+      {
+        "en": "majority",
+        "de": "die Mehrheit",
+        "exampleEn": "The majority agreed with the proposal.",
+        "example": "Die Mehrheit war mit dem Vorschlag einverstanden."
+      },
+      {
+        "en": "participation",
+        "de": "die Teilnahme",
+        "exampleEn": "Participation in the course is free.",
+        "example": "Die Teilnahme am Kurs ist kostenlos."
+      },
+      {
+        "en": "I-statement",
+        "de": "die Ich-Aussage",
+        "exampleEn": "With an I-statement I can explain my feelings.",
+        "example": "Mit einer Ich-Aussage kann ich meine Gefühle erklären."
+      }
+    ],
+    "exam8": [
+      {
+        "en": "to strengthen",
+        "de": "stärken",
+        "exampleEn": "Exercise can strengthen the muscles.",
+        "example": "Bewegung kann die Muskeln stärken."
+      },
+      {
+        "en": "in between; from time to time",
+        "de": "zwischendurch",
+        "exampleEn": "I take a short break in between.",
+        "example": "Ich mache zwischendurch eine kurze Pause."
+      },
+      {
+        "en": "to warn about",
+        "de": "warnen vor (+ Dat.)",
+        "exampleEn": "The doctor warned me about too much stress.",
+        "example": "Der Arzt warnte mich vor zu viel Stress."
+      },
+      {
+        "en": "valuables",
+        "de": "die Wertsachen",
+        "exampleEn": "Please do not leave your valuables in the room.",
+        "example": "Bitte lassen Sie Ihre Wertsachen nicht im Zimmer."
+      },
+      {
+        "en": "signposted",
+        "de": "beschildert",
+        "exampleEn": "The emergency exit is clearly signposted.",
+        "example": "Der Notausgang ist deutlich beschildert."
+      },
+      {
+        "en": "to be responsible for",
+        "de": "zuständig sein für (+ Akk.)",
+        "exampleEn": "Who is responsible for this room?",
+        "example": "Wer ist für dieses Zimmer zuständig?"
+      },
+      {
+        "en": "hospital visit",
+        "de": "der Krankenbesuch",
+        "exampleEn": "A hospital visit is possible in the afternoon.",
+        "example": "Der Krankenbesuch ist am Nachmittag möglich."
+      },
+      {
+        "en": "to trigger; cause",
+        "de": "auslösen",
+        "exampleEn": "The noise can trigger stress.",
+        "example": "Der Lärm kann Stress auslösen."
+      },
+      {
+        "en": "memory performance",
+        "de": "die Gedächtnisleistung",
+        "exampleEn": "Regular practice improves memory performance.",
+        "example": "Regelmäßiges Üben verbessert die Gedächtnisleistung."
+      },
+      {
+        "en": "to be at a loss; overwhelmed by a question",
+        "de": "überfragt sein",
+        "exampleEn": "I don't know how to answer this difficult question.",
+        "example": "Bei dieser schwierigen Frage bin ich überfragt."
+      },
+      {
+        "en": "to convey; teach; mediate",
+        "de": "vermitteln",
+        "exampleEn": "The teacher teaches us new learning strategies.",
+        "example": "Die Lehrerin vermittelt uns neue Lernstrategien."
+      },
+      {
+        "en": "to come up with; invent",
+        "de": "sich etwas ausdenken",
+        "exampleEn": "We're coming up with a short story.",
+        "example": "Wir denken uns eine kurze Geschichte aus."
+      },
+      {
+        "en": "with all the senses",
+        "de": "mit allen Sinnen",
+        "exampleEn": "Children often learn with all their senses.",
+        "example": "Kinder lernen oft mit allen Sinnen."
+      },
+      {
+        "en": "to spread",
+        "de": "sich ausbreiten",
+        "exampleEn": "The scent spreads through the room.",
+        "example": "Der Duft breitet sich im Zimmer aus."
+      },
+      {
+        "en": "snack between meals",
+        "de": "die Zwischenmahlzeit",
+        "exampleEn": "At the hospital I get a small snack in the afternoon.",
+        "example": "Im Krankenhaus bekomme ich am Nachmittag eine kleine Zwischenmahlzeit."
+      }
+    ],
+    "exam9": [
+      {
+        "en": "feat; clever trick",
+        "de": "das Kunststück",
+        "exampleEn": "This trick looks very difficult.",
+        "example": "Dieses Kunststück sieht sehr schwierig aus."
+      },
+      {
+        "en": "to encourage; stimulate",
+        "de": "anregen zu (+ Dat.)",
+        "exampleEn": "The picture encourages me to reflect.",
+        "example": "Das Bild regt mich zum Nachdenken an."
+      },
+      {
+        "en": "to develop further",
+        "de": "weiterentwickeln",
+        "exampleEn": "We would like to develop the idea further together.",
+        "example": "Wir möchten die Idee gemeinsam weiterentwickeln."
+      },
+      {
+        "en": "radio survey",
+        "de": "die Radioumfrage",
+        "exampleEn": "Passers-by were interviewed in a radio survey.",
+        "example": "In einer Radioumfrage wurden Passanten befragt."
+      },
+      {
+        "en": "art object",
+        "de": "das Kunstobjekt",
+        "exampleEn": "The art object consists of old metal.",
+        "example": "Das Kunstobjekt besteht aus altem Metall."
+      },
+      {
+        "en": "to guess correctly",
+        "de": "erraten",
+        "exampleEn": "Can you guess what the picture shows?",
+        "example": "Kannst du erraten, was das Bild zeigt?"
+      },
+      {
+        "en": "mishap; minor accident",
+        "de": "das Missgeschick",
+        "exampleEn": "There was a mishap during transport.",
+        "example": "Beim Transport ist ein Missgeschick passiert."
+      },
+      {
+        "en": "to negate; deny",
+        "de": "verneinen",
+        "exampleEn": "The question was clearly answered in the negative.",
+        "example": "Die Frage wurde klar verneint."
+      },
+      {
+        "en": "watercolor painting",
+        "de": "das Aquarell",
+        "exampleEn": "A small watercolor painting hangs in the hallway.",
+        "example": "Im Flur hängt ein kleines Aquarell."
+      },
+      {
+        "en": "to work out; develop",
+        "de": "erarbeiten",
+        "exampleEn": "We are developing a new solution together.",
+        "example": "Wir erarbeiten gemeinsam eine neue Lösung."
+      },
+      {
+        "en": "creative reuse of waste materials",
+        "de": "das Upcycling",
+        "exampleEn": "Upcycling turns an old tin into a lamp.",
+        "example": "Beim Upcycling entsteht aus einer alten Dose eine Lampe."
+      },
+      {
+        "en": "property; characteristic",
+        "de": "die Eigenschaft",
+        "exampleEn": "An important property of the material is its hardness.",
+        "example": "Eine wichtige Eigenschaft des Materials ist seine Härte."
+      },
+      {
+        "en": "price category",
+        "de": "die Preiskategorie",
+        "exampleEn": "This product belongs to a higher price category.",
+        "example": "Dieses Produkt gehört zu einer höheren Preiskategorie."
+      }
+    ],
+    "examgrammar": [
+      {
+        "en": "I had already eaten before she called.",
+        "de": "Ich hatte schon gegessen, bevor sie anrief.",
+        "exampleEn": "I had done the homework before the course began.",
+        "example": "Ich hatte die Hausaufgaben gemacht, bevor der Kurs begann."
+      },
+      {
+        "en": "She had left before I arrived.",
+        "de": "Sie war gegangen, bevor ich ankam.",
+        "exampleEn": "The train had already left when we arrived.",
+        "example": "Der Zug war schon abgefahren, als wir ankamen."
+      },
+      {
+        "en": "After I had finished work, I went home.",
+        "de": "Nachdem ich die Arbeit beendet hatte, ging ich nach Hause.",
+        "exampleEn": "After we had eaten, we cleaned up.",
+        "example": "Nachdem wir gegessen hatten, räumten wir auf."
+      },
+      {
+        "en": "I had never seen this painting before.",
+        "de": "Ich hatte dieses Gemälde vorher noch nie gesehen.",
+        "exampleEn": "She had already read the book.",
+        "example": "Sie hatte das Buch bereits gelesen."
+      },
+      {
+        "en": "We had gotten to know each other before the course began.",
+        "de": "Wir hatten uns kennengelernt, bevor der Kurs begann.",
+        "exampleEn": "I had prepared before the test began.",
+        "example": "Ich hatte mich vorbereitet, bevor die Prüfung anfing."
+      },
+      {
+        "en": "After I finished eating, I went for a walk.",
+        "de": "Nachdem ich gegessen hatte, ging ich spazieren.",
+        "exampleEn": "After she had arrived, she called.",
+        "example": "Nachdem sie angekommen war, rief sie an."
+      },
+      {
+        "en": "Since I have been living in Berlin, I have been learning German.",
+        "de": "Seitdem ich in Berlin wohne, lerne ich Deutsch.",
+        "exampleEn": "Since I started exercising, I sleep better.",
+        "example": "Seitdem ich Sport mache, schlafe ich besser."
+      },
+      {
+        "en": "While he studies, she listens to music.",
+        "de": "Während er lernt, hört sie Musik.",
+        "exampleEn": "While I cook, my husband talks on the phone.",
+        "example": "Während ich koche, telefoniert mein Mann."
+      },
+      {
+        "en": "Before you leave, switch off the light.",
+        "de": "Bevor du gehst, mach das Licht aus.",
+        "exampleEn": "I read everything one more time before submitting.",
+        "example": "Ich lese noch einmal alles, bevor ich abgebe."
+      },
+      {
+        "en": "Stay here until I come back.",
+        "de": "Bleib hier, bis ich zurückkomme.",
+        "exampleEn": "We wait until the doctor has time.",
+        "example": "Wir warten, bis der Arzt Zeit hat."
+      },
+      {
+        "en": "Since I changed jobs, I have had more time.",
+        "de": "Seitdem ich die Stelle gewechselt habe, habe ich mehr Zeit.",
+        "exampleEn": "Since I have been taking a language course, I speak more confidently.",
+        "example": "Seit ich einen Sprachkurs besuche, spreche ich sicherer."
+      },
+      {
+        "en": "I am getting dressed.",
+        "de": "Ich ziehe mich an.",
+        "exampleEn": "You get dressed for work.",
+        "example": "Du ziehst dich für die Arbeit an."
+      },
+      {
+        "en": "I am putting on my sweater.",
+        "de": "Ich ziehe mir den Pullover an.",
+        "exampleEn": "She puts on her jacket.",
+        "example": "Sie zieht sich die Jacke an."
+      },
+      {
+        "en": "I wash my hands.",
+        "de": "Ich wasche mir die Hände.",
+        "exampleEn": "He brushes his teeth.",
+        "example": "Er putzt sich die Zähne."
+      },
+      {
+        "en": "Are you looking forward to the holiday?",
+        "de": "Freust du dich auf den Urlaub?",
+        "exampleEn": "We are looking forward to the holidays.",
+        "example": "Wir freuen uns auf die Ferien."
+      },
+      {
+        "en": "She imagines something interesting.",
+        "de": "Sie stellt sich etwas Interessantes vor.",
+        "exampleEn": "I come up with a story.",
+        "example": "Ich denke mir eine Geschichte aus."
+      },
+      {
+        "en": "She speaks both German and English.",
+        "de": "Sie spricht sowohl Deutsch als auch Englisch.",
+        "exampleEn": "I learn both words and grammar.",
+        "example": "Ich lerne sowohl Wörter als auch Grammatik."
+      },
+      {
+        "en": "The course is not only interesting but also practical.",
+        "de": "Der Kurs ist nicht nur interessant, sondern auch praktisch.",
+        "exampleEn": "He is not only punctual but also helpful.",
+        "example": "Er ist nicht nur pünktlich, sondern auch hilfsbereit."
+      },
+      {
+        "en": "We can either study today or meet tomorrow.",
+        "de": "Wir können entweder heute lernen oder uns morgen treffen.",
+        "exampleEn": "You can either write or speak.",
+        "example": "Du kannst entweder schreiben oder sprechen."
+      },
+      {
+        "en": "I have neither time nor money.",
+        "de": "Ich habe weder Zeit noch Geld.",
+        "exampleEn": "She drinks neither coffee nor tea.",
+        "example": "Sie trinkt weder Kaffee noch Tee."
+      },
+      {
+        "en": "The exercise is difficult, but useful.",
+        "de": "Die Übung ist zwar schwer, aber nützlich.",
+        "exampleEn": "It is cold, but sunny.",
+        "example": "Es ist zwar kalt, aber sonnig."
+      },
+      {
+        "en": "On one hand I want to relax, on the other I must study.",
+        "de": "Einerseits möchte ich mich ausruhen, andererseits muss ich lernen.",
+        "exampleEn": "On one hand it is expensive; on the other it saves time.",
+        "example": "Einerseits ist es teuer, andererseits spart es Zeit."
+      },
+      {
+        "en": "The contract is being signed.",
+        "de": "Der Vertrag wird unterschrieben.",
+        "exampleEn": "The file is being saved.",
+        "example": "Die Datei wird gespeichert."
+      },
+      {
+        "en": "The letter was sent yesterday.",
+        "de": "Der Brief wurde gestern verschickt.",
+        "exampleEn": "The order was confirmed yesterday.",
+        "example": "Die Bestellung wurde gestern bestätigt."
+      },
+      {
+        "en": "The documents have been uploaded.",
+        "de": "Die Dokumente sind hochgeladen worden.",
+        "exampleEn": "The invoice has been paid.",
+        "example": "Die Rechnung ist bezahlt worden."
+      },
+      {
+        "en": "The form must be filled out.",
+        "de": "Das Formular muss ausgefüllt werden.",
+        "exampleEn": "The picture can be sold.",
+        "example": "Das Bild kann verkauft werden."
+      },
+      {
+        "en": "The patient was examined by the doctor.",
+        "de": "Der Patient wurde von der Ärztin untersucht.",
+        "exampleEn": "The text is corrected by the teacher.",
+        "example": "Der Text wird vom Lehrer korrigiert."
+      },
+      {
+        "en": "The picture had been sold before the exhibition.",
+        "de": "Das Bild war vor der Ausstellung verkauft worden.",
+        "exampleEn": "The windows had previously been opened.",
+        "example": "Die Fenster waren vorher geöffnet worden."
+      },
+      {
+        "en": "the waiting people",
+        "de": "die wartenden Menschen",
+        "exampleEn": "The waiting man looks at the clock.",
+        "example": "Der wartende Mann schaut auf die Uhr."
+      },
+      {
+        "en": "the saved file",
+        "de": "die gespeicherte Datei",
+        "exampleEn": "The saved files are important.",
+        "example": "Die gespeicherten Dateien sind wichtig."
+      },
+      {
+        "en": "with the sleeping child",
+        "de": "mit dem schlafenden Kind",
+        "exampleEn": "The sleeping children are quiet.",
+        "example": "Die schlafenden Kinder sind ruhig."
+      },
+      {
+        "en": "a repaired computer",
+        "de": "ein reparierter Computer",
+        "exampleEn": "The repaired computer works again.",
+        "example": "Der reparierte Computer funktioniert wieder."
+      },
+      {
+        "en": "the opened door",
+        "de": "die geöffnete Tür",
+        "exampleEn": "I close the opened door.",
+        "example": "Ich schließe die geöffnete Tür."
+      }
+    ]
+  }
+}

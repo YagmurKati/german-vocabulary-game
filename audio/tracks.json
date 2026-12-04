@@ -12680,5 +12680,835 @@
       "chapter8": 113,
       "chapter9": 132
     }
+  },
+  "exam_collections": {
+    "words": [
+      {
+        "text": "zwischenmenschlich",
+        "file": "audio/exam/word-000.mp3"
+      },
+      {
+        "text": "klären",
+        "file": "audio/exam/word-001.mp3"
+      },
+      {
+        "text": "die Pflicht",
+        "file": "audio/exam/word-002.mp3"
+      },
+      {
+        "text": "das Verständnis",
+        "file": "audio/exam/word-003.mp3"
+      },
+      {
+        "text": "die Erwartung",
+        "file": "audio/exam/word-004.mp3"
+      },
+      {
+        "text": "schätzen",
+        "file": "audio/exam/word-005.mp3"
+      },
+      {
+        "text": "aus den Augen verlieren",
+        "file": "audio/exam/word-006.mp3"
+      },
+      {
+        "text": "beschließen",
+        "file": "audio/exam/word-007.mp3"
+      },
+      {
+        "text": "eingespannt sein",
+        "file": "audio/exam/word-008.mp3"
+      },
+      {
+        "text": "der Konflikt",
+        "file": "audio/exam/word-009.mp3"
+      },
+      {
+        "text": "sich verstehen mit (+ Dat.)",
+        "file": "audio/exam/word-010.mp3"
+      },
+      {
+        "text": "zusammenstoßen",
+        "file": "audio/exam/word-011.mp3"
+      },
+      {
+        "text": "etwas auf die Goldwaage legen",
+        "file": "audio/exam/word-012.mp3"
+      },
+      {
+        "text": "sich einigen auf (+ Akk.)",
+        "file": "audio/exam/word-013.mp3"
+      },
+      {
+        "text": "nachgeben",
+        "file": "audio/exam/word-014.mp3"
+      },
+      {
+        "text": "schweigen",
+        "file": "audio/exam/word-015.mp3"
+      },
+      {
+        "text": "der Streit",
+        "file": "audio/exam/word-016.mp3"
+      },
+      {
+        "text": "sich aufregen über (+ Akk.)",
+        "file": "audio/exam/word-017.mp3"
+      },
+      {
+        "text": "übertreiben",
+        "file": "audio/exam/word-018.mp3"
+      },
+      {
+        "text": "angeblich",
+        "file": "audio/exam/word-019.mp3"
+      },
+      {
+        "text": "beweisen",
+        "file": "audio/exam/word-020.mp3"
+      },
+      {
+        "text": "der Einfluss",
+        "file": "audio/exam/word-021.mp3"
+      },
+      {
+        "text": "die Scheidung",
+        "file": "audio/exam/word-022.mp3"
+      },
+      {
+        "text": "die Schlagzeile",
+        "file": "audio/exam/word-023.mp3"
+      },
+      {
+        "text": "verhindern",
+        "file": "audio/exam/word-024.mp3"
+      },
+      {
+        "text": "zwingen",
+        "file": "audio/exam/word-025.mp3"
+      },
+      {
+        "text": "die Fabel",
+        "file": "audio/exam/word-026.mp3"
+      },
+      {
+        "text": "lügen",
+        "file": "audio/exam/word-027.mp3"
+      },
+      {
+        "text": "stehlen",
+        "file": "audio/exam/word-028.mp3"
+      },
+      {
+        "text": "loben",
+        "file": "audio/exam/word-029.mp3"
+      },
+      {
+        "text": "hervorheben",
+        "file": "audio/exam/word-030.mp3"
+      },
+      {
+        "text": "die Erhöhung",
+        "file": "audio/exam/word-031.mp3"
+      },
+      {
+        "text": "die Forderung",
+        "file": "audio/exam/word-032.mp3"
+      },
+      {
+        "text": "die Krankenkasse",
+        "file": "audio/exam/word-033.mp3"
+      },
+      {
+        "text": "sich verspäten",
+        "file": "audio/exam/word-034.mp3"
+      },
+      {
+        "text": "guttun",
+        "file": "audio/exam/word-035.mp3"
+      },
+      {
+        "text": "die Harmonie",
+        "file": "audio/exam/word-036.mp3"
+      },
+      {
+        "text": "diplomatisch",
+        "file": "audio/exam/word-037.mp3"
+      },
+      {
+        "text": "die Mehrheit",
+        "file": "audio/exam/word-038.mp3"
+      },
+      {
+        "text": "die Teilnahme",
+        "file": "audio/exam/word-039.mp3"
+      },
+      {
+        "text": "die Ich-Aussage",
+        "file": "audio/exam/word-040.mp3"
+      },
+      {
+        "text": "stärken",
+        "file": "audio/exam/word-041.mp3"
+      },
+      {
+        "text": "zwischendurch",
+        "file": "audio/exam/word-042.mp3"
+      },
+      {
+        "text": "warnen vor (+ Dat.)",
+        "file": "audio/exam/word-043.mp3"
+      },
+      {
+        "text": "die Wertsachen",
+        "file": "audio/exam/word-044.mp3"
+      },
+      {
+        "text": "beschildert",
+        "file": "audio/exam/word-045.mp3"
+      },
+      {
+        "text": "zuständig sein für (+ Akk.)",
+        "file": "audio/exam/word-046.mp3"
+      },
+      {
+        "text": "der Krankenbesuch",
+        "file": "audio/exam/word-047.mp3"
+      },
+      {
+        "text": "auslösen",
+        "file": "audio/exam/word-048.mp3"
+      },
+      {
+        "text": "die Gedächtnisleistung",
+        "file": "audio/exam/word-049.mp3"
+      },
+      {
+        "text": "überfragt sein",
+        "file": "audio/exam/word-050.mp3"
+      },
+      {
+        "text": "vermitteln",
+        "file": "audio/exam/word-051.mp3"
+      },
+      {
+        "text": "sich etwas ausdenken",
+        "file": "audio/exam/word-052.mp3"
+      },
+      {
+        "text": "mit allen Sinnen",
+        "file": "audio/exam/word-053.mp3"
+      },
+      {
+        "text": "sich ausbreiten",
+        "file": "audio/exam/word-054.mp3"
+      },
+      {
+        "text": "die Zwischenmahlzeit",
+        "file": "audio/exam/word-055.mp3"
+      },
+      {
+        "text": "das Kunststück",
+        "file": "audio/exam/word-056.mp3"
+      },
+      {
+        "text": "anregen zu (+ Dat.)",
+        "file": "audio/exam/word-057.mp3"
+      },
+      {
+        "text": "weiterentwickeln",
+        "file": "audio/exam/word-058.mp3"
+      },
+      {
+        "text": "die Radioumfrage",
+        "file": "audio/exam/word-059.mp3"
+      },
+      {
+        "text": "das Kunstobjekt",
+        "file": "audio/exam/word-060.mp3"
+      },
+      {
+        "text": "erraten",
+        "file": "audio/exam/word-061.mp3"
+      },
+      {
+        "text": "das Missgeschick",
+        "file": "audio/exam/word-062.mp3"
+      },
+      {
+        "text": "verneinen",
+        "file": "audio/exam/word-063.mp3"
+      },
+      {
+        "text": "das Aquarell",
+        "file": "audio/exam/word-064.mp3"
+      },
+      {
+        "text": "erarbeiten",
+        "file": "audio/exam/word-065.mp3"
+      },
+      {
+        "text": "das Upcycling",
+        "file": "audio/exam/word-066.mp3"
+      },
+      {
+        "text": "die Eigenschaft",
+        "file": "audio/exam/word-067.mp3"
+      },
+      {
+        "text": "die Preiskategorie",
+        "file": "audio/exam/word-068.mp3"
+      },
+      {
+        "text": "Ich hatte schon gegessen, bevor sie anrief.",
+        "file": "audio/exam/word-069.mp3"
+      },
+      {
+        "text": "Sie war gegangen, bevor ich ankam.",
+        "file": "audio/exam/word-070.mp3"
+      },
+      {
+        "text": "Nachdem ich die Arbeit beendet hatte, ging ich nach Hause.",
+        "file": "audio/exam/word-071.mp3"
+      },
+      {
+        "text": "Ich hatte dieses Gemälde vorher noch nie gesehen.",
+        "file": "audio/exam/word-072.mp3"
+      },
+      {
+        "text": "Wir hatten uns kennengelernt, bevor der Kurs begann.",
+        "file": "audio/exam/word-073.mp3"
+      },
+      {
+        "text": "Nachdem ich gegessen hatte, ging ich spazieren.",
+        "file": "audio/exam/word-074.mp3"
+      },
+      {
+        "text": "Seitdem ich in Berlin wohne, lerne ich Deutsch.",
+        "file": "audio/exam/word-075.mp3"
+      },
+      {
+        "text": "Während er lernt, hört sie Musik.",
+        "file": "audio/exam/word-076.mp3"
+      },
+      {
+        "text": "Bevor du gehst, mach das Licht aus.",
+        "file": "audio/exam/word-077.mp3"
+      },
+      {
+        "text": "Bleib hier, bis ich zurückkomme.",
+        "file": "audio/exam/word-078.mp3"
+      },
+      {
+        "text": "Seitdem ich die Stelle gewechselt habe, habe ich mehr Zeit.",
+        "file": "audio/exam/word-079.mp3"
+      },
+      {
+        "text": "Ich ziehe mich an.",
+        "file": "audio/exam/word-080.mp3"
+      },
+      {
+        "text": "Ich ziehe mir den Pullover an.",
+        "file": "audio/exam/word-081.mp3"
+      },
+      {
+        "text": "Ich wasche mir die Hände.",
+        "file": "audio/exam/word-082.mp3"
+      },
+      {
+        "text": "Freust du dich auf den Urlaub?",
+        "file": "audio/exam/word-083.mp3"
+      },
+      {
+        "text": "Sie stellt sich etwas Interessantes vor.",
+        "file": "audio/exam/word-084.mp3"
+      },
+      {
+        "text": "Sie spricht sowohl Deutsch als auch Englisch.",
+        "file": "audio/exam/word-085.mp3"
+      },
+      {
+        "text": "Der Kurs ist nicht nur interessant, sondern auch praktisch.",
+        "file": "audio/exam/word-086.mp3"
+      },
+      {
+        "text": "Wir können entweder heute lernen oder uns morgen treffen.",
+        "file": "audio/exam/word-087.mp3"
+      },
+      {
+        "text": "Ich habe weder Zeit noch Geld.",
+        "file": "audio/exam/word-088.mp3"
+      },
+      {
+        "text": "Die Übung ist zwar schwer, aber nützlich.",
+        "file": "audio/exam/word-089.mp3"
+      },
+      {
+        "text": "Einerseits möchte ich mich ausruhen, andererseits muss ich lernen.",
+        "file": "audio/exam/word-090.mp3"
+      },
+      {
+        "text": "Der Vertrag wird unterschrieben.",
+        "file": "audio/exam/word-091.mp3"
+      },
+      {
+        "text": "Der Brief wurde gestern verschickt.",
+        "file": "audio/exam/word-092.mp3"
+      },
+      {
+        "text": "Die Dokumente sind hochgeladen worden.",
+        "file": "audio/exam/word-093.mp3"
+      },
+      {
+        "text": "Das Formular muss ausgefüllt werden.",
+        "file": "audio/exam/word-094.mp3"
+      },
+      {
+        "text": "Der Patient wurde von der Ärztin untersucht.",
+        "file": "audio/exam/word-095.mp3"
+      },
+      {
+        "text": "Das Bild war vor der Ausstellung verkauft worden.",
+        "file": "audio/exam/word-096.mp3"
+      },
+      {
+        "text": "die wartenden Menschen",
+        "file": "audio/exam/word-097.mp3"
+      },
+      {
+        "text": "die gespeicherte Datei",
+        "file": "audio/exam/word-098.mp3"
+      },
+      {
+        "text": "mit dem schlafenden Kind",
+        "file": "audio/exam/word-099.mp3"
+      },
+      {
+        "text": "ein reparierter Computer",
+        "file": "audio/exam/word-100.mp3"
+      },
+      {
+        "text": "die geöffnete Tür",
+        "file": "audio/exam/word-101.mp3"
+      }
+    ],
+    "examples": [
+      {
+        "text": "Gute zwischenmenschliche Beziehungen sind mir wichtig.",
+        "file": "audio/exam/example-000.mp3"
+      },
+      {
+        "text": "Wir sollten das Missverständnis heute klären.",
+        "file": "audio/exam/example-001.mp3"
+      },
+      {
+        "text": "Es ist meine Pflicht, die Regeln einzuhalten.",
+        "file": "audio/exam/example-002.mp3"
+      },
+      {
+        "text": "Danke für dein Verständnis.",
+        "file": "audio/exam/example-003.mp3"
+      },
+      {
+        "text": "Meine Erwartungen waren zu hoch.",
+        "file": "audio/exam/example-004.mp3"
+      },
+      {
+        "text": "Ich schätze deine Hilfe sehr.",
+        "file": "audio/exam/example-005.mp3"
+      },
+      {
+        "text": "Nach der Schule haben wir uns aus den Augen verloren.",
+        "file": "audio/exam/example-006.mp3"
+      },
+      {
+        "text": "Wir beschlossen, gemeinsam zu lernen.",
+        "file": "audio/exam/example-007.mp3"
+      },
+      {
+        "text": "Diese Woche bin ich beruflich sehr eingespannt.",
+        "file": "audio/exam/example-008.mp3"
+      },
+      {
+        "text": "Wir möchten den Konflikt ohne Streit lösen.",
+        "file": "audio/exam/example-009.mp3"
+      },
+      {
+        "text": "Ich verstehe mich gut mit meinen Kollegen.",
+        "file": "audio/exam/example-010.mp3"
+      },
+      {
+        "text": "Zwei Radfahrer sind an der Kreuzung zusammengestoßen.",
+        "file": "audio/exam/example-011.mp3"
+      },
+      {
+        "text": "Nimm nicht jedes Wort auf die Goldwaage.",
+        "file": "audio/exam/example-012.mp3"
+      },
+      {
+        "text": "Wir haben uns auf einen Termin geeinigt.",
+        "file": "audio/exam/example-013.mp3"
+      },
+      {
+        "text": "Beim Streit hat schließlich mein Bruder nachgegeben.",
+        "file": "audio/exam/example-014.mp3"
+      },
+      {
+        "text": "Er schwieg, obwohl er die Antwort wusste.",
+        "file": "audio/exam/example-015.mp3"
+      },
+      {
+        "text": "Nach dem Streit haben wir miteinander gesprochen.",
+        "file": "audio/exam/example-016.mp3"
+      },
+      {
+        "text": "Ich rege mich über die Verspätung auf.",
+        "file": "audio/exam/example-017.mp3"
+      },
+      {
+        "text": "Du übertreibst, so schlimm war es nicht.",
+        "file": "audio/exam/example-018.mp3"
+      },
+      {
+        "text": "Angeblich fällt der Unterricht morgen aus.",
+        "file": "audio/exam/example-019.mp3"
+      },
+      {
+        "text": "Kannst du deine Aussage beweisen?",
+        "file": "audio/exam/example-020.mp3"
+      },
+      {
+        "text": "Musik hat großen Einfluss auf meine Stimmung.",
+        "file": "audio/exam/example-021.mp3"
+      },
+      {
+        "text": "Nach der Scheidung zogen beide um.",
+        "file": "audio/exam/example-022.mp3"
+      },
+      {
+        "text": "Diese Schlagzeile habe ich heute Morgen gelesen.",
+        "file": "audio/exam/example-023.mp3"
+      },
+      {
+        "text": "Wir wollen weitere Fehler verhindern.",
+        "file": "audio/exam/example-024.mp3"
+      },
+      {
+        "text": "Niemand darf dich zu einer Entscheidung zwingen.",
+        "file": "audio/exam/example-025.mp3"
+      },
+      {
+        "text": "Die Fabel erzählt von einem klugen Fuchs.",
+        "file": "audio/exam/example-026.mp3"
+      },
+      {
+        "text": "Es ist besser, die Wahrheit zu sagen, als zu lügen.",
+        "file": "audio/exam/example-027.mp3"
+      },
+      {
+        "text": "Jemand hat mein Fahrrad gestohlen.",
+        "file": "audio/exam/example-028.mp3"
+      },
+      {
+        "text": "Die Lehrerin lobte die Gruppe für ihre Arbeit.",
+        "file": "audio/exam/example-029.mp3"
+      },
+      {
+        "text": "Ich möchte einen wichtigen Punkt hervorheben.",
+        "file": "audio/exam/example-030.mp3"
+      },
+      {
+        "text": "Über die Mieterhöhung haben wir gesprochen.",
+        "file": "audio/exam/example-031.mp3"
+      },
+      {
+        "text": "Die Forderung des Kunden war verständlich.",
+        "file": "audio/exam/example-032.mp3"
+      },
+      {
+        "text": "Ich habe bei meiner Krankenkasse angerufen.",
+        "file": "audio/exam/example-033.mp3"
+      },
+      {
+        "text": "Ich verspäte mich wegen des Zuges.",
+        "file": "audio/exam/example-034.mp3"
+      },
+      {
+        "text": "Ein kurzer Spaziergang tut mir gut.",
+        "file": "audio/exam/example-035.mp3"
+      },
+      {
+        "text": "In unserer Gruppe herrscht meistens Harmonie.",
+        "file": "audio/exam/example-036.mp3"
+      },
+      {
+        "text": "Sie hat das Problem diplomatisch angesprochen.",
+        "file": "audio/exam/example-037.mp3"
+      },
+      {
+        "text": "Die Mehrheit war mit dem Vorschlag einverstanden.",
+        "file": "audio/exam/example-038.mp3"
+      },
+      {
+        "text": "Die Teilnahme am Kurs ist kostenlos.",
+        "file": "audio/exam/example-039.mp3"
+      },
+      {
+        "text": "Mit einer Ich-Aussage kann ich meine Gefühle erklären.",
+        "file": "audio/exam/example-040.mp3"
+      },
+      {
+        "text": "Bewegung kann die Muskeln stärken.",
+        "file": "audio/exam/example-041.mp3"
+      },
+      {
+        "text": "Ich mache zwischendurch eine kurze Pause.",
+        "file": "audio/exam/example-042.mp3"
+      },
+      {
+        "text": "Der Arzt warnte mich vor zu viel Stress.",
+        "file": "audio/exam/example-043.mp3"
+      },
+      {
+        "text": "Bitte lassen Sie Ihre Wertsachen nicht im Zimmer.",
+        "file": "audio/exam/example-044.mp3"
+      },
+      {
+        "text": "Der Notausgang ist deutlich beschildert.",
+        "file": "audio/exam/example-045.mp3"
+      },
+      {
+        "text": "Wer ist für dieses Zimmer zuständig?",
+        "file": "audio/exam/example-046.mp3"
+      },
+      {
+        "text": "Der Krankenbesuch ist am Nachmittag möglich.",
+        "file": "audio/exam/example-047.mp3"
+      },
+      {
+        "text": "Der Lärm kann Stress auslösen.",
+        "file": "audio/exam/example-048.mp3"
+      },
+      {
+        "text": "Regelmäßiges Üben verbessert die Gedächtnisleistung.",
+        "file": "audio/exam/example-049.mp3"
+      },
+      {
+        "text": "Bei dieser schwierigen Frage bin ich überfragt.",
+        "file": "audio/exam/example-050.mp3"
+      },
+      {
+        "text": "Die Lehrerin vermittelt uns neue Lernstrategien.",
+        "file": "audio/exam/example-051.mp3"
+      },
+      {
+        "text": "Wir denken uns eine kurze Geschichte aus.",
+        "file": "audio/exam/example-052.mp3"
+      },
+      {
+        "text": "Kinder lernen oft mit allen Sinnen.",
+        "file": "audio/exam/example-053.mp3"
+      },
+      {
+        "text": "Der Duft breitet sich im Zimmer aus.",
+        "file": "audio/exam/example-054.mp3"
+      },
+      {
+        "text": "Im Krankenhaus bekomme ich am Nachmittag eine kleine Zwischenmahlzeit.",
+        "file": "audio/exam/example-055.mp3"
+      },
+      {
+        "text": "Dieses Kunststück sieht sehr schwierig aus.",
+        "file": "audio/exam/example-056.mp3"
+      },
+      {
+        "text": "Das Bild regt mich zum Nachdenken an.",
+        "file": "audio/exam/example-057.mp3"
+      },
+      {
+        "text": "Wir möchten die Idee gemeinsam weiterentwickeln.",
+        "file": "audio/exam/example-058.mp3"
+      },
+      {
+        "text": "In einer Radioumfrage wurden Passanten befragt.",
+        "file": "audio/exam/example-059.mp3"
+      },
+      {
+        "text": "Das Kunstobjekt besteht aus altem Metall.",
+        "file": "audio/exam/example-060.mp3"
+      },
+      {
+        "text": "Kannst du erraten, was das Bild zeigt?",
+        "file": "audio/exam/example-061.mp3"
+      },
+      {
+        "text": "Beim Transport ist ein Missgeschick passiert.",
+        "file": "audio/exam/example-062.mp3"
+      },
+      {
+        "text": "Die Frage wurde klar verneint.",
+        "file": "audio/exam/example-063.mp3"
+      },
+      {
+        "text": "Im Flur hängt ein kleines Aquarell.",
+        "file": "audio/exam/example-064.mp3"
+      },
+      {
+        "text": "Wir erarbeiten gemeinsam eine neue Lösung.",
+        "file": "audio/exam/example-065.mp3"
+      },
+      {
+        "text": "Beim Upcycling entsteht aus einer alten Dose eine Lampe.",
+        "file": "audio/exam/example-066.mp3"
+      },
+      {
+        "text": "Eine wichtige Eigenschaft des Materials ist seine Härte.",
+        "file": "audio/exam/example-067.mp3"
+      },
+      {
+        "text": "Dieses Produkt gehört zu einer höheren Preiskategorie.",
+        "file": "audio/exam/example-068.mp3"
+      },
+      {
+        "text": "Ich hatte die Hausaufgaben gemacht, bevor der Kurs begann.",
+        "file": "audio/exam/example-069.mp3"
+      },
+      {
+        "text": "Der Zug war schon abgefahren, als wir ankamen.",
+        "file": "audio/exam/example-070.mp3"
+      },
+      {
+        "text": "Nachdem wir gegessen hatten, räumten wir auf.",
+        "file": "audio/exam/example-071.mp3"
+      },
+      {
+        "text": "Sie hatte das Buch bereits gelesen.",
+        "file": "audio/exam/example-072.mp3"
+      },
+      {
+        "text": "Ich hatte mich vorbereitet, bevor die Prüfung anfing.",
+        "file": "audio/exam/example-073.mp3"
+      },
+      {
+        "text": "Nachdem sie angekommen war, rief sie an.",
+        "file": "audio/exam/example-074.mp3"
+      },
+      {
+        "text": "Seitdem ich Sport mache, schlafe ich besser.",
+        "file": "audio/exam/example-075.mp3"
+      },
+      {
+        "text": "Während ich koche, telefoniert mein Mann.",
+        "file": "audio/exam/example-076.mp3"
+      },
+      {
+        "text": "Ich lese noch einmal alles, bevor ich abgebe.",
+        "file": "audio/exam/example-077.mp3"
+      },
+      {
+        "text": "Wir warten, bis der Arzt Zeit hat.",
+        "file": "audio/exam/example-078.mp3"
+      },
+      {
+        "text": "Seit ich einen Sprachkurs besuche, spreche ich sicherer.",
+        "file": "audio/exam/example-079.mp3"
+      },
+      {
+        "text": "Du ziehst dich für die Arbeit an.",
+        "file": "audio/exam/example-080.mp3"
+      },
+      {
+        "text": "Sie zieht sich die Jacke an.",
+        "file": "audio/exam/example-081.mp3"
+      },
+      {
+        "text": "Er putzt sich die Zähne.",
+        "file": "audio/exam/example-082.mp3"
+      },
+      {
+        "text": "Wir freuen uns auf die Ferien.",
+        "file": "audio/exam/example-083.mp3"
+      },
+      {
+        "text": "Ich denke mir eine Geschichte aus.",
+        "file": "audio/exam/example-084.mp3"
+      },
+      {
+        "text": "Ich lerne sowohl Wörter als auch Grammatik.",
+        "file": "audio/exam/example-085.mp3"
+      },
+      {
+        "text": "Er ist nicht nur pünktlich, sondern auch hilfsbereit.",
+        "file": "audio/exam/example-086.mp3"
+      },
+      {
+        "text": "Du kannst entweder schreiben oder sprechen.",
+        "file": "audio/exam/example-087.mp3"
+      },
+      {
+        "text": "Sie trinkt weder Kaffee noch Tee.",
+        "file": "audio/exam/example-088.mp3"
+      },
+      {
+        "text": "Es ist zwar kalt, aber sonnig.",
+        "file": "audio/exam/example-089.mp3"
+      },
+      {
+        "text": "Einerseits ist es teuer, andererseits spart es Zeit.",
+        "file": "audio/exam/example-090.mp3"
+      },
+      {
+        "text": "Die Datei wird gespeichert.",
+        "file": "audio/exam/example-091.mp3"
+      },
+      {
+        "text": "Die Bestellung wurde gestern bestätigt.",
+        "file": "audio/exam/example-092.mp3"
+      },
+      {
+        "text": "Die Rechnung ist bezahlt worden.",
+        "file": "audio/exam/example-093.mp3"
+      },
+      {
+        "text": "Das Bild kann verkauft werden.",
+        "file": "audio/exam/example-094.mp3"
+      },
+      {
+        "text": "Der Text wird vom Lehrer korrigiert.",
+        "file": "audio/exam/example-095.mp3"
+      },
+      {
+        "text": "Die Fenster waren vorher geöffnet worden.",
+        "file": "audio/exam/example-096.mp3"
+      },
+      {
+        "text": "Der wartende Mann schaut auf die Uhr.",
+        "file": "audio/exam/example-097.mp3"
+      },
+      {
+        "text": "Die gespeicherten Dateien sind wichtig.",
+        "file": "audio/exam/example-098.mp3"
+      },
+      {
+        "text": "Die schlafenden Kinder sind ruhig.",
+        "file": "audio/exam/example-099.mp3"
+      },
+      {
+        "text": "Der reparierte Computer funktioniert wieder.",
+        "file": "audio/exam/example-100.mp3"
+      },
+      {
+        "text": "Ich schließe die geöffnete Tür.",
+        "file": "audio/exam/example-101.mp3"
+      }
+    ]
+  },
+  "exam_victoria": {
+    "voice": "df_victoria",
+    "source": "KokoroTTS",
+    "natural_speed": 1.0,
+    "clips": 204,
+    "deck": "B1.2 exam lessons 7-9",
+    "recorded_from": "exact original cards"
   }
 }

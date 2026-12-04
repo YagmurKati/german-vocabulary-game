@@ -227,8 +227,8 @@ test('exam L7-9 deck flips, filters, and saves without changing legacy progress'
   await page.locator('#tab-exam').click();
   await expect(page.locator('#total-count')).toHaveText('102');
   await expect(page.locator('#word')).toHaveText('interpersonal');
-  await expect(page.locator('#audio-mode')).toHaveValue('device');
-  await expect(page.locator('#audio-mode')).toBeDisabled();
+  await expect(page.locator('#audio-mode')).toHaveValue('recorded');
+  await expect(page.locator('#audio-mode')).toBeEnabled();
   await page.locator('#flashcard').click();
   await expect(page.locator('#word')).toHaveText('zwischenmenschlich');
   await expect(page.locator('#example-de')).toContainText('zwischenmenschliche');
@@ -240,4 +240,28 @@ test('exam L7-9 deck flips, filters, and saves without changing legacy progress'
   await expect(page.locator('#total-count')).toHaveText('6');
   await page.locator('#tab-personal').click();
   await expect(page.locator('#total-count')).toHaveText('55');
+});
+
+
+test('B1.2 exam recorded Victoria clips, pictures and 30-minute sessions', async ({page}) => {
+  await page.goto(HOME);
+  await page.locator('#tab-exam').click();
+  await expect(page.locator('#total-count')).toHaveText('102');
+  await expect(page.locator('#audio-mode')).toHaveValue('recorded');
+  await expect(page.locator('#audio-mode')).toBeEnabled();
+  await page.locator('#sound').click();
+  await expect.poll(async () => page.evaluate(() => typeof recordingPlayer!=='undefined'&&recordingPlayer ? new URL(recordingPlayer.src).pathname : '')).toContain('/audio/exam/word-000.mp3');
+  await page.locator('#flashcard').click();
+  await expect(page.locator('#word-picture')).toHaveAttribute('src','./images/exam-000.webp');
+  await expect.poll(async () => page.locator('#word-picture').evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
+  await page.locator('#example-audio-btn').click();
+  await expect.poll(async () => page.evaluate(() => typeof recordingPlayer!=='undefined'&&recordingPlayer ? new URL(recordingPlayer.src).pathname : '')).toContain('/audio/exam/example-000.mp3');
+  await page.goto(HOME+'listening/30-minute.html?collection=exam7');
+  await expect(page.locator('#collection')).toHaveValue('exam7');
+  await expect(page.locator('#session')).toBeEnabled();
+  await expect(page.locator('#session option')).toHaveCount(1);
+  for(const speed of ['100','80','60','40']){
+    await page.locator('#german-speed').selectOption(speed);
+    await expect(page.locator('#audio')).toHaveAttribute('src',new RegExp(`exam7-01-${speed}\.mp3`));
+  }
 });

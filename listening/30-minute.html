@@ -73,7 +73,7 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
  const sourceKey = 'wortspiel-audio-mode-v1';
  const voiceKeyStorage = 'wortspiel-german-voice-v1';
  const rateKey = 'wortflip-german-speed-v1';
- const labels = {lookalikes:'English lookalikes',everyday:'Everyday expressions',nouns:'Practical nouns',speaking:'Conversational nouns',verbs:'Everyday verbs',post:'Post & Pakete',chapter8:'Chapter 8',chapter9:'Chapter 9'};
+ const labels = {lookalikes:'English lookalikes',everyday:'Everyday expressions',nouns:'Practical nouns',speaking:'Conversational nouns',verbs:'Everyday verbs',post:'Post & Pakete',chapter8:'Chapter 8',chapter9:'Chapter 9',exam7:'Exam L7',exam8:'Exam L8',exam9:'Exam L9',examgrammar:'Exam grammar'};
  const speedOptions = ['100','80','60','40'];
  let sessions=[],deviceCards=null,deviceCardsPromise=null,availableGermanVoices=[];
  let deviceRun=0,devicePlaying=false,devicePaused=false,currentAudioSession=null;
@@ -189,10 +189,14 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
        read('30min-bonus-device-cards.json').catch(err=>{
          console.warn('Bonus device-listening text unavailable:',err);
          return {cards:{}};
+       }),
+       read('30min-exam-device-cards.json').catch(err=>{
+         console.warn('Exam device-listening text unavailable:',err);
+         return {cards:{}};
        })
-     ]).then(([existing,bonus])=>{
+     ]).then(([existing,bonus,exam])=>{
        if(!existing?.cards)throw Error('Main listening card text unavailable');
-       deviceCards={...existing.cards,...(bonus.cards||{})};
+       deviceCards={...existing.cards,...(bonus.cards||{}),...(exam.cards||{})};
        return deviceCards;
      }).finally(()=>{deviceCardsPromise=null;});
    }
@@ -331,13 +335,19 @@ body.wortflip-embedded .panel{border:0!important;box-shadow:none!important;paddi
    readSessionCatalog('30min-bonus-sessions.json').catch(err=>{
      console.warn('Optional bonus sessions unavailable:',err);
      return {sessions:[]};
+   }),
+   readSessionCatalog('30min-exam-sessions.json').catch(err=>{
+     console.warn('Optional exam sessions unavailable:',err);
+     return {sessions:[]};
    })
- ]).then(([existing,bonus])=>{
-   sessions=[...(existing.sessions||[]),...(bonus.sessions||[])];
+ ]).then(([existing,bonus,exam])=>{
+   sessions=[...(existing.sessions||[]),...(bonus.sessions||[]),...(exam.sessions||[])];
    if(!sessions.length)throw Error('No listening sessions');
    if(new Set(sessions.map(s=>s.id)).size!==sessions.length)throw Error('Duplicate listening session ID');
    $('collection').replaceChildren(new Option('All available collections','all'),
      ...Object.entries(labels).filter(([g])=>sessions.some(s=>s.group===g)).map(([g,n])=>new Option(n,g)));
+   const requested=new URLSearchParams(location.search).get('collection');
+   if(requested && [...$('collection').options].some(o=>o.value===requested))$('collection').value=requested;
    populate();
    currentAudioSession=currentAudioDetails();
  }).catch(err=>status('Session list unavailable: '+err.message));

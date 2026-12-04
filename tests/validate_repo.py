@@ -252,20 +252,24 @@ def validate_images(html: str) -> None:
     expect(expected.issubset(pictures), f"Missing illustration groups: {expected - set(pictures)}")
     for group, mapping in pictures.items():
         # wortflip-bonus-picture-validator-v1: support separately installed bonus decks.
-        if group not in GROUPS and group not in ('post','chapter8','chapter9','webwords'):
+        if group not in GROUPS and group not in ('post','chapter8','chapter9','webwords','exam'):
             error(f"Unknown picture group: {group}")
             continue
         if group not in GROUPS:
             if not isinstance(mapping,dict):
                 error(f'Malformed picture mapping for {group}')
                 continue
-            data = read_json(ROOT / f'data/{group}-cards.json')
+            data = read_json(ROOT / (f'data/{group}-cards.json' if group!='exam' else 'data/b1-7-9-exam-cards.json'))
             if not isinstance(data, dict) or not isinstance(data.get('cards'), list):
                 error(f"Missing data for picture group {group}")
                 continue
             upper = len(data['cards'])
-            expect(len(mapping) == upper, f'{group}: every card must have an illustration')
-            expect(set(mapping) == {str(j) for j in range(upper)}, f'{group}: picture index mapping is incomplete')
+            if group=='exam':
+                picture_indices={str(i) for i,c in enumerate(data['cards']) if c['topic'].startswith('Lektion')}
+                expect(set(mapping)==picture_indices, 'Exam: 69 vocabulary picture mappings required')
+            else:
+                expect(len(mapping) == upper, f'{group}: every card must have an illustration')
+                expect(set(mapping) == {str(j) for j in range(upper)}, f'{group}: picture index mapping is incomplete')
         else:
             upper = GROUPS[group][1]
         if not isinstance(mapping, dict):
@@ -564,6 +568,49 @@ def validate_bonus_30min() -> None:
             error(f'Cannot verify the bonus MP3 GitHub Release assets: {exc}')
     print(f'Bonus listening checked: {len(catalog["sessions"])} continuous sessions, four speeds, all 277 cards.')
 
+
+
+def validate_exam_victoria() -> None:
+    """Verify Victoria MP3 text alignment and 30-minute session metadata."""
+    src=read_json(ROOT/'data/b1-7-9-exam-cards.json')
+    tracks=read_json(ROOT/'audio/tracks.json')
+    sessions=read_json(ROOT/'listening/30min-exam-sessions.json')
+    device=read_json(ROOT/'listening/30min-exam-device-cards.json')
+    if any(not isinstance(x,dict) for x in (src,tracks,sessions,device)):
+        error('B1.2 exam Victoria files missing or malformed');return
+    rows=src.get('cards',[])
+    expect(len(rows)==102, 'Exam: expected 102 cards')
+    manifest=tracks.get('exam_collections',{})
+    for kind,field in [('words','de'),('examples','example')]:
+        entries=manifest.get(kind,[])
+        expect(len(entries)==len(rows),f'Exam: {kind} recording count mismatches')
+        for i,row in enumerate(rows):
+            if i>=len(entries):break
+            dest=f'audio/exam/{"word" if kind=="words" else "example"}-{i:03d}.mp3'
+            expect(entries[i]=={'text':row[field],'file':dest}, f'Exam: {kind} #{i} audio text mismatch')
+            check_mp3(ROOT/dest)
+    expected={'exam7':41,'exam8':15,'exam9':13,'examgrammar':33}
+    spoken=device.get('cards',{})
+    for group,n in expected.items():
+        expect(len(spoken.get(group,[]))==n,f'Exam: {group} device card count mismatch')
+    found=set()
+    for session in sessions.get('sessions',[]):
+        group=session.get('group')
+        sid=session.get('id')
+        if group not in expected or sid in found:
+            error('Exam: invalid/duplicate session');continue
+        found.add(sid)
+        expect(session['first_card']==1 and session['last_new_card']==expected[group],f'Exam: {group} coverage incorrect')
+        expect(session['cards']==expected[group]+session['repeated_cards'],f'Exam: {group} repeats incorrect')
+        expect(set(session.get('speeds',{}))=={'100','80','60','40'},f'Exam: {group} four-speed variants missing')
+        for speed,entry in session.get('speeds',{}).items():
+            expect(entry.get('seconds',0)>=1799.5,f'Exam: {group}/{speed} under 30 minutes')
+            expect(entry.get('file')==f'https://github.com/YagmurKati/german-vocabulary-game/releases/download/wortflip-b1-exam-victoria-20261204/{sid}-{speed}.mp3',f'Exam: {sid}/{speed} URL mismatch')
+            expect(len(entry.get('card_offsets',[]))==session['cards'],f'Exam: {sid}/{speed} timing mismatch')
+    expect(len(found)==4,'Exam: expected four 30-minute sessions')
+    print('Exam Victoria: 204 recordings, 4 thirty-minute sessions × 4 speeds validated.')
+
+
 def main() -> int:
     if not (ROOT / "index.html").is_file():
         error("Run the validator in the WortFlip repository checkout")
@@ -579,6 +626,7 @@ def main() -> int:
     validate_sessions(cards)
     validate_device_data(cards)
     validate_bonus_30min()
+    validate_exam_victoria()
     validate_pwa()
     if errors:
         print(f"FAILED: {len(errors)} checks failed.", file=sys.stderr)
