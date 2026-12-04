@@ -220,3 +220,24 @@ test('70 websites and contracts cards show drawings and keep separate progress',
   await page.locator('#tab-webwords').click();
   await expect(page.locator('#known')).toHaveText('1');
 });
+
+
+test('exam L7-9 deck flips, filters, and saves without changing legacy progress', async ({page}) => {
+  await page.goto(HOME);
+  await page.locator('#tab-exam').click();
+  await expect(page.locator('#total-count')).toHaveText('102');
+  await expect(page.locator('#word')).toHaveText('interpersonal');
+  await expect(page.locator('#audio-mode')).toHaveValue('device');
+  await expect(page.locator('#audio-mode')).toBeDisabled();
+  await page.locator('#flashcard').click();
+  await expect(page.locator('#word')).toHaveText('zwischenmenschlich');
+  await expect(page.locator('#example-de')).toContainText('zwischenmenschliche');
+  await page.locator('#known-btn').click();
+  await page.reload();
+  await page.locator('#tab-exam').click();
+  await expect(page.locator('#known')).toHaveText('1');
+  await page.locator('#bonus-topic').selectOption('Grammatik · Passiv');
+  await expect(page.locator('#total-count')).toHaveText('6');
+  await page.locator('#tab-personal').click();
+  await expect(page.locator('#total-count')).toHaveText('55');
+});

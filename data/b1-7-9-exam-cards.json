@@ -1,0 +1,1033 @@
+{
+  "version": 1,
+  "created": "2026-12-04",
+  "book": "Netzwerk neu B1.2",
+  "lessons": [
+    7,
+    8,
+    9
+  ],
+  "description": "69 curated missing lesson terms and 33 original grammar transformation cards; not a full textbook copy",
+  "cards": [
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "zwischenmenschlich",
+      "en": "interpersonal",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Gute zwischenmenschliche Beziehungen sind mir wichtig.",
+      "exampleEn": "Good interpersonal relationships are important to me.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "klären",
+      "en": "to clarify; resolve",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Wir sollten das Missverständnis heute klären.",
+      "exampleEn": "We should clear up the misunderstanding today.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Pflicht",
+      "en": "duty; obligation",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Es ist meine Pflicht, die Regeln einzuhalten.",
+      "exampleEn": "It is my duty to follow the rules.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "das Verständnis",
+      "en": "understanding",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Danke für dein Verständnis.",
+      "exampleEn": "Thank you for your understanding.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Erwartung",
+      "en": "expectation",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Meine Erwartungen waren zu hoch.",
+      "exampleEn": "My expectations were too high.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "schätzen",
+      "en": "to appreciate; estimate",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich schätze deine Hilfe sehr.",
+      "exampleEn": "I appreciate your help a lot.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "aus den Augen verlieren",
+      "en": "to lose touch with",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Nach der Schule haben wir uns aus den Augen verloren.",
+      "exampleEn": "We lost touch after school.",
+      "note": "Past: verlor aus den Augen / hat aus den Augen verloren."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "beschließen",
+      "en": "to decide",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Wir beschlossen, gemeinsam zu lernen.",
+      "exampleEn": "We decided to study together.",
+      "note": "Irregular: beschloss – hat beschlossen."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "eingespannt sein",
+      "en": "to be very busy; tied up",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Diese Woche bin ich beruflich sehr eingespannt.",
+      "exampleEn": "I am very busy with work this week.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "der Konflikt",
+      "en": "conflict",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Wir möchten den Konflikt ohne Streit lösen.",
+      "exampleEn": "We want to resolve the conflict without arguing.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "sich verstehen mit (+ Dat.)",
+      "en": "to get along with",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich verstehe mich gut mit meinen Kollegen.",
+      "exampleEn": "I get along well with my colleagues.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "zusammenstoßen",
+      "en": "to collide; clash",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Zwei Radfahrer sind an der Kreuzung zusammengestoßen.",
+      "exampleEn": "Two cyclists collided at the intersection.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "etwas auf die Goldwaage legen",
+      "en": "to take something too literally",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Nimm nicht jedes Wort auf die Goldwaage.",
+      "exampleEn": "Don't take every word too literally.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "sich einigen auf (+ Akk.)",
+      "en": "to agree on",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Wir haben uns auf einen Termin geeinigt.",
+      "exampleEn": "We agreed on a date.",
+      "note": "Reflexive verb + auf + accusative."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "nachgeben",
+      "en": "to give in; compromise",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Beim Streit hat schließlich mein Bruder nachgegeben.",
+      "exampleEn": "In the argument my brother finally gave in.",
+      "note": "Separable: ich gebe nach; gab nach; hat nachgegeben."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "schweigen",
+      "en": "to remain silent",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Er schwieg, obwohl er die Antwort wusste.",
+      "exampleEn": "He remained silent although he knew the answer.",
+      "note": "Irregular: schwieg; hat geschwiegen."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "der Streit",
+      "en": "argument; dispute",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Nach dem Streit haben wir miteinander gesprochen.",
+      "exampleEn": "After the argument we talked to each other.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "sich aufregen über (+ Akk.)",
+      "en": "to get upset about",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich rege mich über die Verspätung auf.",
+      "exampleEn": "I get upset about the delay.",
+      "note": "Reflexive with über + accusative."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "übertreiben",
+      "en": "to exaggerate",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Du übertreibst, so schlimm war es nicht.",
+      "exampleEn": "You're exaggerating; it wasn't that bad.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "angeblich",
+      "en": "allegedly; supposedly",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Angeblich fällt der Unterricht morgen aus.",
+      "exampleEn": "Apparently classes are cancelled tomorrow.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "beweisen",
+      "en": "to prove",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Kannst du deine Aussage beweisen?",
+      "exampleEn": "Can you prove your statement?",
+      "note": "Irregular: bewies; hat bewiesen."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "der Einfluss",
+      "en": "influence",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Musik hat großen Einfluss auf meine Stimmung.",
+      "exampleEn": "Music has a big influence on my mood.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Scheidung",
+      "en": "divorce",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Nach der Scheidung zogen beide um.",
+      "exampleEn": "Both moved after the divorce.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Schlagzeile",
+      "en": "headline",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Diese Schlagzeile habe ich heute Morgen gelesen.",
+      "exampleEn": "I read this headline this morning.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "verhindern",
+      "en": "to prevent",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Wir wollen weitere Fehler verhindern.",
+      "exampleEn": "We want to prevent further mistakes.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "zwingen",
+      "en": "to force",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Niemand darf dich zu einer Entscheidung zwingen.",
+      "exampleEn": "Nobody may force you to make a decision.",
+      "note": "Irregular: zwang; hat gezwungen."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Fabel",
+      "en": "fable",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Fabel erzählt von einem klugen Fuchs.",
+      "exampleEn": "The fable tells of a clever fox.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "lügen",
+      "en": "to lie",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Es ist besser, die Wahrheit zu sagen, als zu lügen.",
+      "exampleEn": "It's better to tell the truth than to lie.",
+      "note": "Irregular: log; hat gelogen."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "stehlen",
+      "en": "to steal",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Jemand hat mein Fahrrad gestohlen.",
+      "exampleEn": "Someone stole my bicycle.",
+      "note": "Irregular: stahl; hat gestohlen."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "loben",
+      "en": "to praise",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Die Lehrerin lobte die Gruppe für ihre Arbeit.",
+      "exampleEn": "The teacher praised the group for their work.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "hervorheben",
+      "en": "to emphasize; highlight",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Ich möchte einen wichtigen Punkt hervorheben.",
+      "exampleEn": "I would like to emphasize an important point.",
+      "note": "Separable: hebt hervor; hob hervor; hat hervorgehoben."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Erhöhung",
+      "en": "increase",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Über die Mieterhöhung haben wir gesprochen.",
+      "exampleEn": "We talked about the rent increase.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Forderung",
+      "en": "demand; claim",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Forderung des Kunden war verständlich.",
+      "exampleEn": "The customer's demand was understandable.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Krankenkasse",
+      "en": "health insurance provider",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Ich habe bei meiner Krankenkasse angerufen.",
+      "exampleEn": "I called my health insurance provider.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "sich verspäten",
+      "en": "to be late",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ich verspäte mich wegen des Zuges.",
+      "exampleEn": "I'm late because of the train.",
+      "note": "Reflexive: Ich verspäte mich."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "guttun",
+      "en": "to do good; be good for",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Ein kurzer Spaziergang tut mir gut.",
+      "exampleEn": "A short walk does me good.",
+      "note": "Separable: tut gut; tat gut; hat gutgetan."
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Harmonie",
+      "en": "harmony",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "In unserer Gruppe herrscht meistens Harmonie.",
+      "exampleEn": "There is usually harmony in our group.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "diplomatisch",
+      "en": "diplomatic; tactful",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Sie hat das Problem diplomatisch angesprochen.",
+      "exampleEn": "She raised the issue tactfully.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Mehrheit",
+      "en": "majority",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Mehrheit war mit dem Vorschlag einverstanden.",
+      "exampleEn": "The majority agreed with the proposal.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Teilnahme",
+      "en": "participation",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Die Teilnahme am Kurs ist kostenlos.",
+      "exampleEn": "Participation in the course is free.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 7 · Wortschatz",
+      "de": "die Ich-Aussage",
+      "en": "I-statement",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Mit einer Ich-Aussage kann ich meine Gefühle erklären.",
+      "exampleEn": "With an I-statement I can explain my feelings.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "stärken",
+      "en": "to strengthen",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Bewegung kann die Muskeln stärken.",
+      "exampleEn": "Exercise can strengthen the muscles.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "zwischendurch",
+      "en": "in between; from time to time",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich mache zwischendurch eine kurze Pause.",
+      "exampleEn": "I take a short break in between.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "warnen vor (+ Dat.)",
+      "en": "to warn about",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Der Arzt warnte mich vor zu viel Stress.",
+      "exampleEn": "The doctor warned me about too much stress.",
+      "note": "Warnen vor + dative."
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "die Wertsachen",
+      "en": "valuables",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Bitte lassen Sie Ihre Wertsachen nicht im Zimmer.",
+      "exampleEn": "Please do not leave your valuables in the room.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "beschildert",
+      "en": "signposted",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Der Notausgang ist deutlich beschildert.",
+      "exampleEn": "The emergency exit is clearly signposted.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "zuständig sein für (+ Akk.)",
+      "en": "to be responsible for",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Wer ist für dieses Zimmer zuständig?",
+      "exampleEn": "Who is responsible for this room?",
+      "note": "Zuständig für + accusative."
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "der Krankenbesuch",
+      "en": "hospital visit",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Der Krankenbesuch ist am Nachmittag möglich.",
+      "exampleEn": "A hospital visit is possible in the afternoon.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "auslösen",
+      "en": "to trigger; cause",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Der Lärm kann Stress auslösen.",
+      "exampleEn": "The noise can trigger stress.",
+      "note": "Separable: löst aus; hat ausgelöst."
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "die Gedächtnisleistung",
+      "en": "memory performance",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Regelmäßiges Üben verbessert die Gedächtnisleistung.",
+      "exampleEn": "Regular practice improves memory performance.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "überfragt sein",
+      "en": "to be at a loss; overwhelmed by a question",
+      "type": "Ausdruck",
+      "cefr": "B2",
+      "example": "Bei dieser schwierigen Frage bin ich überfragt.",
+      "exampleEn": "I don't know how to answer this difficult question.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "vermitteln",
+      "en": "to convey; teach; mediate",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Die Lehrerin vermittelt uns neue Lernstrategien.",
+      "exampleEn": "The teacher teaches us new learning strategies.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "sich etwas ausdenken",
+      "en": "to come up with; invent",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Wir denken uns eine kurze Geschichte aus.",
+      "exampleEn": "We're coming up with a short story.",
+      "note": "Reflexive in dative: Ich denke mir etwas aus."
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "mit allen Sinnen",
+      "en": "with all the senses",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Kinder lernen oft mit allen Sinnen.",
+      "exampleEn": "Children often learn with all their senses.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "sich ausbreiten",
+      "en": "to spread",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Der Duft breitet sich im Zimmer aus.",
+      "exampleEn": "The scent spreads through the room.",
+      "note": "Separable reflexive verb: Der Duft breitet sich aus."
+    },
+    {
+      "topic": "Lektion 8 · Wortschatz",
+      "de": "die Zwischenmahlzeit",
+      "en": "snack between meals",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Im Krankenhaus bekomme ich am Nachmittag eine kleine Zwischenmahlzeit.",
+      "exampleEn": "At the hospital I get a small snack in the afternoon.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "das Kunststück",
+      "en": "feat; clever trick",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Dieses Kunststück sieht sehr schwierig aus.",
+      "exampleEn": "This trick looks very difficult.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "anregen zu (+ Dat.)",
+      "en": "to encourage; stimulate",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Das Bild regt mich zum Nachdenken an.",
+      "exampleEn": "The picture encourages me to reflect.",
+      "note": "Anregen zu + dative. Separable: regt ... an."
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "weiterentwickeln",
+      "en": "to develop further",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Wir möchten die Idee gemeinsam weiterentwickeln.",
+      "exampleEn": "We would like to develop the idea further together.",
+      "note": "Separable: entwickelt weiter; hat weiterentwickelt."
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "die Radioumfrage",
+      "en": "radio survey",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "In einer Radioumfrage wurden Passanten befragt.",
+      "exampleEn": "Passers-by were interviewed in a radio survey.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "das Kunstobjekt",
+      "en": "art object",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Das Kunstobjekt besteht aus altem Metall.",
+      "exampleEn": "The art object consists of old metal.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "erraten",
+      "en": "to guess correctly",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Kannst du erraten, was das Bild zeigt?",
+      "exampleEn": "Can you guess what the picture shows?",
+      "note": "Irregular: erriet; hat erraten."
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "das Missgeschick",
+      "en": "mishap; minor accident",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Beim Transport ist ein Missgeschick passiert.",
+      "exampleEn": "There was a mishap during transport.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "verneinen",
+      "en": "to negate; deny",
+      "type": "Verb",
+      "cefr": "B1",
+      "example": "Die Frage wurde klar verneint.",
+      "exampleEn": "The question was clearly answered in the negative.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "das Aquarell",
+      "en": "watercolor painting",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Im Flur hängt ein kleines Aquarell.",
+      "exampleEn": "A small watercolor painting hangs in the hallway.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "erarbeiten",
+      "en": "to work out; develop",
+      "type": "Verb",
+      "cefr": "B2",
+      "example": "Wir erarbeiten gemeinsam eine neue Lösung.",
+      "exampleEn": "We are developing a new solution together.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "das Upcycling",
+      "en": "creative reuse of waste materials",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Beim Upcycling entsteht aus einer alten Dose eine Lampe.",
+      "exampleEn": "Upcycling turns an old tin into a lamp.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "die Eigenschaft",
+      "en": "property; characteristic",
+      "type": "Nomen",
+      "cefr": "B1",
+      "example": "Eine wichtige Eigenschaft des Materials ist seine Härte.",
+      "exampleEn": "An important property of the material is its hardness.",
+      "note": ""
+    },
+    {
+      "topic": "Lektion 9 · Wortschatz",
+      "de": "die Preiskategorie",
+      "en": "price category",
+      "type": "Nomen",
+      "cefr": "B2",
+      "example": "Dieses Produkt gehört zu einer höheren Preiskategorie.",
+      "exampleEn": "This product belongs to a higher price category.",
+      "note": ""
+    },
+    {
+      "topic": "Grammatik · Plusquamperfekt",
+      "de": "Ich hatte schon gegessen, bevor sie anrief.",
+      "en": "I had already eaten before she called.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich hatte die Hausaufgaben gemacht, bevor der Kurs begann.",
+      "exampleEn": "I had done the homework before the course began.",
+      "note": "hatte/war + Partizip II; the earlier of two past events."
+    },
+    {
+      "topic": "Grammatik · Plusquamperfekt",
+      "de": "Sie war gegangen, bevor ich ankam.",
+      "en": "She had left before I arrived.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Der Zug war schon abgefahren, als wir ankamen.",
+      "exampleEn": "The train had already left when we arrived.",
+      "note": "Movement/change of state often uses war."
+    },
+    {
+      "topic": "Grammatik · Plusquamperfekt",
+      "de": "Nachdem ich die Arbeit beendet hatte, ging ich nach Hause.",
+      "en": "After I had finished work, I went home.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Nachdem wir gegessen hatten, räumten wir auf.",
+      "exampleEn": "After we had eaten, we cleaned up.",
+      "note": "Plusquamperfekt in nachdem-clause when main event is in the past."
+    },
+    {
+      "topic": "Grammatik · Plusquamperfekt",
+      "de": "Ich hatte dieses Gemälde vorher noch nie gesehen.",
+      "en": "I had never seen this painting before.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Sie hatte das Buch bereits gelesen.",
+      "exampleEn": "She had already read the book.",
+      "note": "Use past participle at the end of the verb phrase."
+    },
+    {
+      "topic": "Grammatik · Plusquamperfekt",
+      "de": "Wir hatten uns kennengelernt, bevor der Kurs begann.",
+      "en": "We had gotten to know each other before the course began.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich hatte mich vorbereitet, bevor die Prüfung anfing.",
+      "exampleEn": "I had prepared before the test began.",
+      "note": "With reflexive verbs, retain the reflexive pronoun."
+    },
+    {
+      "topic": "Grammatik · Temporalsätze",
+      "de": "Nachdem ich gegessen hatte, ging ich spazieren.",
+      "en": "After I finished eating, I went for a walk.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Nachdem sie angekommen war, rief sie an.",
+      "exampleEn": "After she had arrived, she called.",
+      "note": "nachdem: earlier action; finite verb at end."
+    },
+    {
+      "topic": "Grammatik · Temporalsätze",
+      "de": "Seitdem ich in Berlin wohne, lerne ich Deutsch.",
+      "en": "Since I have been living in Berlin, I have been learning German.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Seitdem ich Sport mache, schlafe ich besser.",
+      "exampleEn": "Since I started exercising, I sleep better.",
+      "note": "seit/seitdem: action/situation began earlier and is still relevant."
+    },
+    {
+      "topic": "Grammatik · Temporalsätze",
+      "de": "Während er lernt, hört sie Musik.",
+      "en": "While he studies, she listens to music.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Während ich koche, telefoniert mein Mann.",
+      "exampleEn": "While I cook, my husband talks on the phone.",
+      "note": "während: simultaneous actions."
+    },
+    {
+      "topic": "Grammatik · Temporalsätze",
+      "de": "Bevor du gehst, mach das Licht aus.",
+      "en": "Before you leave, switch off the light.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich lese noch einmal alles, bevor ich abgebe.",
+      "exampleEn": "I read everything one more time before submitting.",
+      "note": "bevor: subordinate event happens later."
+    },
+    {
+      "topic": "Grammatik · Temporalsätze",
+      "de": "Bleib hier, bis ich zurückkomme.",
+      "en": "Stay here until I come back.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Wir warten, bis der Arzt Zeit hat.",
+      "exampleEn": "We wait until the doctor has time.",
+      "note": "bis: endpoint, until something happens."
+    },
+    {
+      "topic": "Grammatik · Temporalsätze",
+      "de": "Seitdem ich die Stelle gewechselt habe, habe ich mehr Zeit.",
+      "en": "Since I changed jobs, I have had more time.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Seit ich einen Sprachkurs besuche, spreche ich sicherer.",
+      "exampleEn": "Since I have been taking a language course, I speak more confidently.",
+      "note": "seitdem can introduce a completed starting event in Perfekt."
+    },
+    {
+      "topic": "Grammatik · Reflexivpronomen",
+      "de": "Ich ziehe mich an.",
+      "en": "I am getting dressed.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Du ziehst dich für die Arbeit an.",
+      "exampleEn": "You get dressed for work.",
+      "note": "Reflexive accusative when there is no separate accusative object."
+    },
+    {
+      "topic": "Grammatik · Reflexivpronomen",
+      "de": "Ich ziehe mir den Pullover an.",
+      "en": "I am putting on my sweater.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Sie zieht sich die Jacke an.",
+      "exampleEn": "She puts on her jacket.",
+      "note": "Reflexive dative (mir) + an accusative object (den Pullover)."
+    },
+    {
+      "topic": "Grammatik · Reflexivpronomen",
+      "de": "Ich wasche mir die Hände.",
+      "en": "I wash my hands.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Er putzt sich die Zähne.",
+      "exampleEn": "He brushes his teeth.",
+      "note": "The body part is the accusative object, so the reflexive pronoun is dative."
+    },
+    {
+      "topic": "Grammatik · Reflexivpronomen",
+      "de": "Freust du dich auf den Urlaub?",
+      "en": "Are you looking forward to the holiday?",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Wir freuen uns auf die Ferien.",
+      "exampleEn": "We are looking forward to the holidays.",
+      "note": "sich freuen auf + accusative, reflexive accusative."
+    },
+    {
+      "topic": "Grammatik · Reflexivpronomen",
+      "de": "Sie stellt sich etwas Interessantes vor.",
+      "en": "She imagines something interesting.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich denke mir eine Geschichte aus.",
+      "exampleEn": "I come up with a story.",
+      "note": "Reflexive dative when another accusative object is present."
+    },
+    {
+      "topic": "Grammatik · Zweiteilige Konnektoren",
+      "de": "Sie spricht sowohl Deutsch als auch Englisch.",
+      "en": "She speaks both German and English.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich lerne sowohl Wörter als auch Grammatik.",
+      "exampleEn": "I learn both words and grammar.",
+      "note": "sowohl ... als auch: two positive items."
+    },
+    {
+      "topic": "Grammatik · Zweiteilige Konnektoren",
+      "de": "Der Kurs ist nicht nur interessant, sondern auch praktisch.",
+      "en": "The course is not only interesting but also practical.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Er ist nicht nur pünktlich, sondern auch hilfsbereit.",
+      "exampleEn": "He is not only punctual but also helpful.",
+      "note": "nicht nur ... sondern auch: emphasis on added information."
+    },
+    {
+      "topic": "Grammatik · Zweiteilige Konnektoren",
+      "de": "Wir können entweder heute lernen oder uns morgen treffen.",
+      "en": "We can either study today or meet tomorrow.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Du kannst entweder schreiben oder sprechen.",
+      "exampleEn": "You can either write or speak.",
+      "note": "entweder ... oder: alternatives."
+    },
+    {
+      "topic": "Grammatik · Zweiteilige Konnektoren",
+      "de": "Ich habe weder Zeit noch Geld.",
+      "en": "I have neither time nor money.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Sie trinkt weder Kaffee noch Tee.",
+      "exampleEn": "She drinks neither coffee nor tea.",
+      "note": "weder ... noch: no extra nicht."
+    },
+    {
+      "topic": "Grammatik · Zweiteilige Konnektoren",
+      "de": "Die Übung ist zwar schwer, aber nützlich.",
+      "en": "The exercise is difficult, but useful.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Es ist zwar kalt, aber sonnig.",
+      "exampleEn": "It is cold, but sunny.",
+      "note": "zwar ... aber: concession/contrast."
+    },
+    {
+      "topic": "Grammatik · Zweiteilige Konnektoren",
+      "de": "Einerseits möchte ich mich ausruhen, andererseits muss ich lernen.",
+      "en": "On one hand I want to relax, on the other I must study.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Einerseits ist es teuer, andererseits spart es Zeit.",
+      "exampleEn": "On one hand it is expensive; on the other it saves time.",
+      "note": "einerseits ... andererseits: two perspectives; verb second in each main clause."
+    },
+    {
+      "topic": "Grammatik · Passiv",
+      "de": "Der Vertrag wird unterschrieben.",
+      "en": "The contract is being signed.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die Datei wird gespeichert.",
+      "exampleEn": "The file is being saved.",
+      "note": "Präsens Vorgangspassiv: werden + Partizip II."
+    },
+    {
+      "topic": "Grammatik · Passiv",
+      "de": "Der Brief wurde gestern verschickt.",
+      "en": "The letter was sent yesterday.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die Bestellung wurde gestern bestätigt.",
+      "exampleEn": "The order was confirmed yesterday.",
+      "note": "Präteritum Passiv: wurde + Partizip II."
+    },
+    {
+      "topic": "Grammatik · Passiv",
+      "de": "Die Dokumente sind hochgeladen worden.",
+      "en": "The documents have been uploaded.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die Rechnung ist bezahlt worden.",
+      "exampleEn": "The invoice has been paid.",
+      "note": "Perfekt Vorgangspassiv: ist/sind + Partizip II + worden (not geworden)."
+    },
+    {
+      "topic": "Grammatik · Passiv",
+      "de": "Das Formular muss ausgefüllt werden.",
+      "en": "The form must be filled out.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Das Bild kann verkauft werden.",
+      "exampleEn": "The picture can be sold.",
+      "note": "Modalverb + Partizip II + werden."
+    },
+    {
+      "topic": "Grammatik · Passiv",
+      "de": "Der Patient wurde von der Ärztin untersucht.",
+      "en": "The patient was examined by the doctor.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Der Text wird vom Lehrer korrigiert.",
+      "exampleEn": "The text is corrected by the teacher.",
+      "note": "von + dative for the agent."
+    },
+    {
+      "topic": "Grammatik · Passiv",
+      "de": "Das Bild war vor der Ausstellung verkauft worden.",
+      "en": "The picture had been sold before the exhibition.",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die Fenster waren vorher geöffnet worden.",
+      "exampleEn": "The windows had previously been opened.",
+      "note": "Plusquamperfekt passive: war/waren + Partizip II + worden."
+    },
+    {
+      "topic": "Grammatik · Partizip I und II",
+      "de": "die wartenden Menschen",
+      "en": "the waiting people",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Der wartende Mann schaut auf die Uhr.",
+      "exampleEn": "The waiting man looks at the clock.",
+      "note": "Partizip I: infinitive + d; active action happening now + adjective ending."
+    },
+    {
+      "topic": "Grammatik · Partizip I und II",
+      "de": "die gespeicherte Datei",
+      "en": "the saved file",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die gespeicherten Dateien sind wichtig.",
+      "exampleEn": "The saved files are important.",
+      "note": "Partizip II: completed/passive result + adjective ending."
+    },
+    {
+      "topic": "Grammatik · Partizip I und II",
+      "de": "mit dem schlafenden Kind",
+      "en": "with the sleeping child",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Die schlafenden Kinder sind ruhig.",
+      "exampleEn": "The sleeping children are quiet.",
+      "note": "Dative + definite article -> adjectival -en."
+    },
+    {
+      "topic": "Grammatik · Partizip I und II",
+      "de": "ein reparierter Computer",
+      "en": "a repaired computer",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Der reparierte Computer funktioniert wieder.",
+      "exampleEn": "The repaired computer works again.",
+      "note": "Mixed declension: ein reparierter Computer."
+    },
+    {
+      "topic": "Grammatik · Partizip I und II",
+      "de": "die geöffnete Tür",
+      "en": "the opened door",
+      "type": "Ausdruck",
+      "cefr": "B1",
+      "example": "Ich schließe die geöffnete Tür.",
+      "exampleEn": "I close the opened door.",
+      "note": "Partizip II of öffnen: geöffnet; adjective ending varies by article/case."
+    }
+  ]
+}
