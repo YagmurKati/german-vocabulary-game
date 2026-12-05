@@ -1,0 +1,1569 @@
+{
+  "version": 1,
+  "context": "Original exam practice based on visible Lektionen 7, 8, 9 pages and teacher grammar scope; not copied textbook exercises",
+  "grammar": [
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Ergänzen: Als ich ankam, ___ die Vorstellung schon ___ (beginnen).",
+      "answer": "Als ich ankam, hatte die Vorstellung schon begonnen.",
+      "explain": "The show had started before I arrived: hatte + Partizip II.",
+      "en": "When I arrived, the show had already begun.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 0
+    },
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Verbinden (Vergangenheit): Ich traf meine Freundin. Vorher beendete ich die Arbeit.",
+      "answer": "Ich hatte die Arbeit beendet, bevor ich meine Freundin traf.",
+      "explain": "Earlier past action → Plusquamperfekt; later action → Präteritum.",
+      "en": "I had finished work before I met my friend.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 1
+    },
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Ergänzen: Bevor sie umzog, ___ sie eine Wohnung ___ (finden).",
+      "answer": "Bevor sie umzog, hatte sie eine Wohnung gefunden.",
+      "explain": "haben in Präteritum + Partizip II = hatte gefunden.",
+      "en": "Before she moved, she had found an apartment.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 2
+    },
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Ergänzen: Als die Putzfrau kam, ___ die Besucher schon ___ (gehen).",
+      "answer": "Als die Putzfrau kam, waren die Besucher schon gegangen.",
+      "explain": "gehen forms its perfect tense with sein: waren gegangen.",
+      "en": "When the cleaner arrived, the visitors had already left.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 3
+    },
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Im Plusquamperfekt: Wir reisen früher oft zusammen.",
+      "answer": "Wir waren früher oft zusammen gereist.",
+      "explain": "sein + gereist; action occurred in the more distant past.",
+      "en": "We had often travelled together before.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 4
+    },
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Ergänzen: Ich war müde, weil ich schlecht ___ ___ (schlafen).",
+      "answer": "Ich war müde, weil ich schlecht geschlafen hatte.",
+      "explain": "In subordinate clauses the finite auxiliary steht am Ende.",
+      "en": "I was tired because I had slept badly.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 5
+    },
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Ergänzen: Sie war stolz, weil sie das Bild selbst ___ ___ (malen).",
+      "answer": "Sie war stolz, weil sie das Bild selbst gemalt hatte.",
+      "explain": "Past event before past reaction, auxiliary at end of subordinate clause.",
+      "en": "She was proud because she had painted the picture herself.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 6
+    },
+    {
+      "topic": "Plusquamperfekt",
+      "prompt": "Ergänzen: Er erkannte den Mann nicht; er ___ ihn lange nicht ___ (sehen).",
+      "answer": "Er erkannte den Mann nicht; er hatte ihn lange nicht gesehen.",
+      "explain": "Past-in-the-past: hatte gesehen.",
+      "en": "He did not recognize the man; he had not seen him for a long time.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 7
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Verbinden mit nachdem: Wir machten die Probe. Danach begann die Aufführung.",
+      "answer": "Nachdem wir die Probe gemacht hatten, begann die Aufführung.",
+      "explain": "nachdem + Plusquamperfekt for earlier completed past; main clause past.",
+      "en": "After we had rehearsed, the performance began.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 8
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Verbinden mit während: Ich lernte Vokabeln. Meine Schwester hörte Musik.",
+      "answer": "Während ich Vokabeln lernte, hörte meine Schwester Musik.",
+      "explain": "während expresses simultaneous actions; verb goes to end of subordinate clause.",
+      "en": "While I studied vocabulary, my sister listened to music.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 9
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Verbinden mit bevor: Ich ging ins Krankenhaus. Ich rief dort an.",
+      "answer": "Bevor ich ins Krankenhaus ging, rief ich dort an.",
+      "explain": "The phone call happened first; bevor introduces the later action.",
+      "en": "Before I went to hospital, I called there.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 10
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Ergänzen: Wir warten hier, ___ die Ärztin Zeit hat.",
+      "answer": "Wir warten hier, bis die Ärztin Zeit hat.",
+      "explain": "bis marks the endpoint: until.",
+      "en": "We will wait here until the doctor has time.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 11
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Ergänzen: ___ du bei uns wohnst, teilen wir die Hausarbeit.",
+      "answer": "Seitdem du bei uns wohnst, teilen wir die Hausarbeit.",
+      "explain": "seitdem indicates a situation continuing from the past. Seit is also possible.",
+      "en": "Since you have been living with us, we share the housework.",
+      "emoji": "⌛",
+      "alt": "Seit du bei uns wohnst, teilen wir die Hausarbeit.",
+      "audioIndex": 12
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Verbinden mit seitdem: Ich singe im Chor. Seitdem geht es mir besser.",
+      "answer": "Seitdem ich im Chor singe, geht es mir besser.",
+      "explain": "Ongoing action started earlier; present tense is natural in both clauses.",
+      "en": "Since I started singing in the choir, I feel better.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 13
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Wortstellung: nachdem / hatte / ich / gelernt / fühlte / ich / mich / sicherer.",
+      "answer": "Nachdem ich gelernt hatte, fühlte ich mich sicherer.",
+      "explain": "Subordinate clause ends with hatte; main clause begins with finite verb fühlte.",
+      "en": "After I had studied, I felt more confident.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 14
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Wortstellung: während / du / kochst / decke / ich / den Tisch.",
+      "answer": "Während du kochst, decke ich den Tisch.",
+      "explain": "In fronted subordinate clause: verb at end, then main-clause verb immediately after comma.",
+      "en": "While you cook, I set the table.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 15
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Zeitfolge: ___ sie gegessen hatte, nahm sie ihre Tablette.",
+      "answer": "Nachdem sie gegessen hatte, nahm sie ihre Tablette.",
+      "explain": "The meal happened before taking the tablet.",
+      "en": "After she had eaten, she took her tablet.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 16
+    },
+    {
+      "topic": "Temporalsätze",
+      "prompt": "Zeitfolge: ___ die Ausstellung eröffnet wird, müssen alle Bilder hängen.",
+      "answer": "Bevor die Ausstellung eröffnet wird, müssen alle Bilder hängen.",
+      "explain": "bevor: the preparations must happen before opening.",
+      "en": "Before the exhibition is opened, all the pictures must be hanging.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 17
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Ich ziehe ___ die Schuhe an.",
+      "answer": "Ich ziehe mir die Schuhe an.",
+      "explain": "die Schuhe = direct accusative object, so reflexive pronoun = dative mir.",
+      "en": "I put on my shoes.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 18
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Ich ziehe ___ schnell an.",
+      "answer": "Ich ziehe mich schnell an.",
+      "explain": "No separate accusative object, so mich.",
+      "en": "I get dressed quickly.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 19
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Du wäschst ___ die Hände.",
+      "answer": "Du wäschst dir die Hände.",
+      "explain": "Hände is accusative object; dir is reflexive dative.",
+      "en": "You wash your hands.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 20
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Du wäschst ___ vor dem Essen.",
+      "answer": "Du wäschst dich vor dem Essen.",
+      "explain": "No second direct object → dich.",
+      "en": "You wash yourself before eating.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 21
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Sie kämmt ___ die Haare.",
+      "answer": "Sie kämmt sich die Haare.",
+      "explain": "3rd-person dative and accusative reflexive are both sich; Haare is the object.",
+      "en": "She combs her hair.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 22
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Wir können ___ das gut merken.",
+      "answer": "Wir können uns das gut merken.",
+      "explain": "Das is the accusative object, uns is dative reflexive.",
+      "en": "We can remember that well.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 23
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Er freut ___ auf die Aufführung.",
+      "answer": "Er freut sich auf die Aufführung.",
+      "explain": "sich freuen auf + Akkusativ; reflexive is accusative.",
+      "en": "He is looking forward to the performance.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 24
+    },
+    {
+      "topic": "Reflexivpronomen Akk./Dat.",
+      "prompt": "Setzen Sie ein: Ich stelle ___ eine andere Lösung vor.",
+      "answer": "Ich stelle mir eine andere Lösung vor.",
+      "explain": "eine andere Lösung is accusative object → mir.",
+      "en": "I imagine a different solution.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 25
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Verbinden: Ich mag Klassik. Ich mag Jazz. (sowohl … als auch)",
+      "answer": "Ich mag sowohl Klassik als auch Jazz.",
+      "explain": "Two positive alternatives, both included.",
+      "en": "I like both classical music and jazz.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 26
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Verbinden: Sie entwirft Bühnenbilder. Sie baut sie auch. (nicht nur … sondern auch)",
+      "answer": "Sie entwirft nicht nur Bühnenbilder, sondern baut sie auch.",
+      "explain": "Two parallel verbal phrases; sondern introduces the additional action.",
+      "en": "She not only designs sets but also builds them.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 27
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Verbinden: Wir besuchen ein Museum. Oder wir gehen ins Theater.",
+      "answer": "Entweder besuchen wir ein Museum, oder wir gehen ins Theater.",
+      "explain": "entweder … oder offers alternatives.",
+      "en": "We either visit a museum or go to the theatre.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 28
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Ergänzen: Er hat ___ Zeit ___ Lust auf die Aufführung.",
+      "answer": "Er hat weder Zeit noch Lust auf die Aufführung.",
+      "explain": "weder … noch already negates both items; no extra nicht.",
+      "en": "He has neither time nor interest in the performance.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 29
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Verbinden: Das Theater ist klein. Die Aufführungen sind sehr gut. (zwar … aber)",
+      "answer": "Das Theater ist zwar klein, aber die Aufführungen sind sehr gut.",
+      "explain": "Contrast despite a stated fact.",
+      "en": "The theatre is small, but its performances are very good.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 30
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Verbinden: Das Bild gefällt mir. Es ist aber sehr teuer. (einerseits … andererseits)",
+      "answer": "Einerseits gefällt mir das Bild, andererseits ist es sehr teuer.",
+      "explain": "Two perspectives; finite verbs are in position two.",
+      "en": "On one hand I like the picture, on the other it is very expensive.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 31
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Ergänzen: Sie ist ___ freundlich, ___ auch geduldig.",
+      "answer": "Sie ist nicht nur freundlich, sondern auch geduldig.",
+      "explain": "nicht nur ... sondern auch intensifies the positive qualities.",
+      "en": "She is not only friendly but also patient.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 32
+    },
+    {
+      "topic": "Zweiteilige Konnektoren",
+      "prompt": "Ergänzen: Ich nehme ___ den Bus ___ das Fahrrad; ich gehe zu Fuß.",
+      "answer": "Ich nehme weder den Bus noch das Fahrrad; ich gehe zu Fuß.",
+      "explain": "weder … noch negates both means of transport.",
+      "en": "I take neither the bus nor the bike; I walk.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 33
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Aktiv → Passiv Präsens: Die Techniker prüfen die Beleuchtung.",
+      "answer": "Die Beleuchtung wird von den Technikern geprüft.",
+      "explain": "werden (conjugated) + Partizip II; the old object becomes subject.",
+      "en": "The lighting is checked by the technicians.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 34
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Aktiv → Passiv Präteritum: Eine Putzfrau reinigte die Statue.",
+      "answer": "Die Statue wurde von einer Putzfrau gereinigt.",
+      "explain": "wurde + Partizip II = passive past.",
+      "en": "The statue was cleaned by a cleaner.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 35
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Aktiv → Passiv Perfekt: Jemand hat die Kulissen gebaut.",
+      "answer": "Die Kulissen sind gebaut worden.",
+      "explain": "sein + Partizip II + worden, not geworden.",
+      "en": "The sets have been built.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 36
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Aktiv → Passiv mit Modalverb: Man muss die Requisiten kontrollieren.",
+      "answer": "Die Requisiten müssen kontrolliert werden.",
+      "explain": "modal verb + Partizip II + werden.",
+      "en": "The props must be checked.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 37
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Aktiv → Passiv mit Modalverb: Man darf die Bilder nicht anfassen.",
+      "answer": "Die Bilder dürfen nicht angefasst werden.",
+      "explain": "dürfen + nicht + Partizip II + werden.",
+      "en": "The paintings must not be touched.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 38
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Passiv ergänzen: Das Bühnenbild ___ gestern ___ (aufbauen).",
+      "answer": "Das Bühnenbild wurde gestern aufgebaut.",
+      "explain": "wurde + aufgebaut in Präteritum.",
+      "en": "The stage scenery was erected yesterday.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 39
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Passiv ergänzen: Die Eintrittskarten ___ online ___ ___ (verkaufen, Perfekt).",
+      "answer": "Die Eintrittskarten sind online verkauft worden.",
+      "explain": "sind + verkauft + worden.",
+      "en": "The tickets have been sold online.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 40
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Aktiv → Passiv: Die Künstlerin malt das Bild.",
+      "answer": "Das Bild wird von der Künstlerin gemalt.",
+      "explain": "von + dative agent: von der Künstlerin.",
+      "en": "The picture is being painted by the artist.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 41
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Passiv Vergangenheit: Gestern ___ die Ausstellung ___ (eröffnen).",
+      "answer": "Gestern wurde die Ausstellung eröffnet.",
+      "explain": "Verb-second: wurde in position two after Gestern.",
+      "en": "Yesterday the exhibition was opened.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 42
+    },
+    {
+      "topic": "Passiv und Modalverben",
+      "prompt": "Passiv mit Modalverb: Das Museum soll die Bilder schützen.",
+      "answer": "Die Bilder sollen vom Museum geschützt werden.",
+      "explain": "sollen + geschützt + werden.",
+      "en": "The paintings should be protected by the museum.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 43
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Bildung Partizip I: die Menschen (warten) → ?",
+      "answer": "die wartenden Menschen",
+      "explain": "Infinitive warten + d + adjective ending -en after die (plural).",
+      "en": "the waiting people",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 44
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Bildung Partizip II: das Bild (beschädigen) → ?",
+      "answer": "das beschädigte Bild",
+      "explain": "Partizip II beschädigt + weak adjective ending -e.",
+      "en": "the damaged painting",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 45
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Ergänzen: Die ___ Kinder spielen im Garten. (lachen)",
+      "answer": "Die lachenden Kinder spielen im Garten.",
+      "explain": "Partizip I actively doing the action; definite plural -en.",
+      "en": "The laughing children are playing in the garden.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 46
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Ergänzen: Das ___ Gemälde hängt wieder im Museum. (restaurieren)",
+      "answer": "Das restaurierte Gemälde hängt wieder im Museum.",
+      "explain": "Partizip II indicates a completed result.",
+      "en": "The restored painting is hanging in the museum again.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 47
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Artikel und Endung: mit dem ___ Schauspieler (tanzen)",
+      "answer": "mit dem tanzenden Schauspieler",
+      "explain": "Dative masculine definite dem → adjective ending -en.",
+      "en": "with the dancing actor",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 48
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Artikel und Endung: ein ___ Bühnenbild (entwerfen)",
+      "answer": "ein entworfenes Bühnenbild",
+      "explain": "Neuter nominative with ein → mixed declension -es.",
+      "en": "a designed stage set",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 49
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Artikel und Endung: eine ___ Ausstellung (eröffnen)",
+      "answer": "eine eröffnete Ausstellung",
+      "explain": "Feminine nominative after eine → -e.",
+      "en": "an inaugurated exhibition",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 50
+    },
+    {
+      "topic": "Partizip I / II als Adjektiv",
+      "prompt": "Gegensatz: die ___ Künstlerin / das ___ Bild (malen)",
+      "answer": "die malende Künstlerin / das gemalte Bild",
+      "explain": "malend = person doing the action; gemalt = completed result.",
+      "en": "the painting artist / the painted picture",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 51
+    },
+    {
+      "topic": "Zusatz aus Lektion 8/9",
+      "prompt": "brauchen + zu: Du musst den Pullover nicht anziehen.",
+      "answer": "Du brauchst den Pullover nicht anzuziehen.",
+      "explain": "nicht brauchen + zu expresses lack of necessity.",
+      "en": "You do not need to put on the sweater.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 52
+    },
+    {
+      "topic": "Zusatz aus Lektion 8/9",
+      "prompt": "brauchen + zu: Sie müssen nur anrufen.",
+      "answer": "Sie brauchen nur anzurufen.",
+      "explain": "nur brauchen + zu = only need to.",
+      "en": "You only need to call.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 53
+    },
+    {
+      "topic": "Zusatz aus Lektion 8/9",
+      "prompt": "Modalpartikel: „Du hast ___ recht!“ (shared knowledge)",
+      "answer": "Du hast ja recht!",
+      "explain": "ja in a statement conveys shared or obvious knowledge.",
+      "en": "You are right, after all!",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 54
+    },
+    {
+      "topic": "Zusatz aus Lektion 8/9",
+      "prompt": "Modalpartikel: „Warte ___!“ (friendly request)",
+      "answer": "Warte mal!",
+      "explain": "mal makes an imperative sound more casual/friendly.",
+      "en": "Wait a moment!",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 55
+    },
+    {
+      "topic": "Zusatz aus Lektion 8/9",
+      "prompt": "Negation: „Das Bild gefällt mir ___ .“ (not at all)",
+      "answer": "Das Bild gefällt mir überhaupt nicht.",
+      "explain": "überhaupt nicht strengthens a full-sentence negation.",
+      "en": "I do not like the picture at all.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 56
+    },
+    {
+      "topic": "Zusatz aus Lektion 8/9",
+      "prompt": "Satzstellung: „nicht / die Ausstellung / ich / interessant / finde“",
+      "answer": "Ich finde die Ausstellung nicht interessant.",
+      "explain": "nicht directly before the adjective being negated.",
+      "en": "I do not find the exhibition interesting.",
+      "emoji": "🧩",
+      "alt": "",
+      "audioIndex": 57
+    }
+  ],
+  "readings": [
+    {
+      "chapter": "7",
+      "title": "Lesen 1 · Konflikte in einer WG",
+      "text": "Als Jana vor zwei Jahren in eine Wohngemeinschaft gezogen war, kannte sie ihre Mitbewohner noch nicht. Anfangs verstanden sich alle gut. Sie kochten gemeinsam und teilten die Hausarbeit. Doch seitdem ihr Mitbewohner Tim einen neuen Job hat, kommt er oft spät nach Hause. Manchmal macht er Musik, während Jana schon schläft. Jana war zunächst sehr ärgerlich, wollte aber keinen Streit. Nachdem sie eine Woche lang schlecht geschlafen hatte, sprach sie Tim ruhig an. Sie sagte: „Ich fühle mich müde, wenn nachts Musik läuft.“ Tim entschuldigte sich. Er hatte gar nicht bemerkt, dass er die anderen störte. Beide einigten sich darauf, nach 22 Uhr leise zu sein. Außerdem verteilen jetzt alle die Hausarbeit gerechter. Jana findet, dass man Konflikte mit Ich-Botschaften oft besser lösen kann als mit Vorwürfen.",
+      "questions": [
+        [
+          "Warum war Jana müde?",
+          [
+            "Wegen lauter Musik in der Nacht.",
+            "Weil sie jeden Tag kochte.",
+            "Weil sie keinen Job hatte."
+          ],
+          0
+        ],
+        [
+          "Was war passiert, bevor Jana mit Tim sprach?",
+          [
+            "Sie war ausgezogen.",
+            "Sie hatte eine Woche schlecht geschlafen.",
+            "Sie hatte die Musik lauter gestellt."
+          ],
+          1
+        ],
+        [
+          "Wie reagierte Tim?",
+          [
+            "Er entschuldigte sich.",
+            "Er ignorierte Jana.",
+            "Er rief seine Freunde."
+          ],
+          0
+        ],
+        [
+          "Worauf einigten sie sich?",
+          [
+            "Musik nur am Wochenende.",
+            "Nach 22 Uhr leise sein.",
+            "Keine Gäste mehr einladen."
+          ],
+          1
+        ],
+        [
+          "Was empfiehlt der Text?",
+          [
+            "Ich-Botschaften statt Vorwürfen.",
+            "Konflikte immer ignorieren.",
+            "Sofort ausziehen."
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "chapter": "8",
+      "title": "Lesen 2 · Informationen im Krankenhaus",
+      "text": "Willkommen in unserer Klinik! Wir wünschen Ihnen eine schnelle Genesung. Die Mahlzeiten werden täglich frisch zubereitet; vegetarisches Essen kann bestellt werden. Wasser steht auf allen Stationen kostenlos zur Verfügung. Besucherinnen und Besucher sind am Nachmittag besonders willkommen. Bitte nehmen Sie Rücksicht auf die anderen Patientinnen und Patienten. Wertsachen sollten im Schließfach aufbewahrt werden. Die Benutzung des Fernsehgeräts kostet zwei Euro pro Tag. Wenn Sie Fragen haben, wenden Sie sich bitte an die Rezeption. Im Notfall drücken Sie den Alarmknopf neben Ihrem Bett. Das Rauchen ist im gesamten Gebäude verboten. Wer sich nicht gut fühlt, sollte sofort die Pflegekraft informieren.",
+      "questions": [
+        [
+          "Was ist kostenlos?",
+          [
+            "Fernsehen",
+            "Wasser",
+            "Alle Telefongespräche"
+          ],
+          1
+        ],
+        [
+          "Wo sollen Wertsachen bleiben?",
+          [
+            "Im Schließfach",
+            "Auf dem Flur",
+            "In der Cafeteria"
+          ],
+          0
+        ],
+        [
+          "Wie viel kostet das Fernsehen pro Tag?",
+          [
+            "Nichts",
+            "Zwei Euro",
+            "Fünf Euro"
+          ],
+          1
+        ],
+        [
+          "Wann sind Besuche besonders willkommen?",
+          [
+            "Morgens",
+            "Nachmittags",
+            "Nachts"
+          ],
+          1
+        ],
+        [
+          "Was soll man im Notfall tun?",
+          [
+            "Zurück nach Hause gehen",
+            "Die Rezeption verlassen",
+            "Den Alarmknopf drücken"
+          ],
+          2
+        ]
+      ]
+    },
+    {
+      "chapter": "9",
+      "title": "Lesen 3 · Ein ungewöhnliches Kunstwerk",
+      "text": "In einem kleinen Museum wurde gestern eine neue Ausstellung eröffnet. Eine Künstlerin hatte eine Installation aus alten Holzstücken und Papier gebaut. Die Materialien lagen absichtlich auf dem Boden. Eine neue Reinigungskraft glaubte jedoch, dass die Gegenstände Müll seien. Während die Besucher in einem anderen Raum waren, räumte sie einige Teile weg. Als die Künstlerin zurückkam, bemerkte sie die Veränderung sofort. Das Kunstwerk war teilweise beschädigt worden. Zum Glück konnten die meisten Teile wieder zusammengesetzt werden. Die Museumsleitung erklärte später, dass ungewöhnliche Installationen deutlicher beschildert werden müssen. Die Künstlerin war zwar enttäuscht, aber sie wollte die Reinigungskraft nicht beschuldigen.",
+      "questions": [
+        [
+          "Woraus bestand die Installation?",
+          [
+            "Nur aus Metall",
+            "Aus alten Holzstücken und Papier",
+            "Aus Glas und Stein"
+          ],
+          1
+        ],
+        [
+          "Warum räumte die Reinigungskraft Teile weg?",
+          [
+            "Sie hielt sie für Müll.",
+            "Die Künstlerin hatte sie darum gebeten.",
+            "Die Ausstellung war vorbei."
+          ],
+          0
+        ],
+        [
+          "Was war das Ergebnis?",
+          [
+            "Alles war verloren.",
+            "Die Ausstellung wurde abgesagt.",
+            "Ein Teil des Werks war beschädigt."
+          ],
+          2
+        ],
+        [
+          "Was forderte die Museumsleitung?",
+          [
+            "Neue Eintrittskarten",
+            "Deutlichere Schilder",
+            "Mehr Besucher"
+          ],
+          1
+        ],
+        [
+          "Wie reagierte die Künstlerin?",
+          [
+            "Enttäuscht, aber ohne Schuldzuweisung.",
+            "Sehr zufrieden.",
+            "Sie kündigte sofort."
+          ],
+          0
+        ]
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "chapter": "7",
+      "title": "Schreiben 1 · Konflikt in der WG",
+      "prompt": "Deine Mitbewohnerin räumt die Küche selten auf. Schreibe ihr eine freundliche Nachricht (80–100 Wörter). Beschreibe das Problem, formuliere eine Ich-Botschaft, schlage eine Lösung vor und verwende nachdem / seitdem oder bevor.",
+      "model": "Hallo Mia, seitdem wir zusammenwohnen, teilen wir uns die Küche. In letzter Zeit bleibt das Geschirr aber oft stehen. Ich fühle mich gestresst, wenn ich nach der Arbeit alles allein aufräumen muss. Nachdem ich gestern gekocht hatte, habe ich auch noch das ganze Geschirr gespült. Ich möchte keinen Streit, sondern eine faire Lösung finden. Können wir einen Putzplan machen? Dann könnten wir die Aufgaben gerecht verteilen. Ich hoffe, du verstehst mich. Liebe Grüße, Sara",
+      "tips": "Friendly greeting, Ich-Botschaft, practical solution; check verb-final nachdem and seitdem."
+    },
+    {
+      "chapter": "8",
+      "title": "Schreiben 2 · Anfrage an die Klinik",
+      "prompt": "Du hast nächste Woche einen Termin im Krankenhaus. Schreibe eine höfliche E-Mail (80–100 Wörter). Frage nach Besuchszeiten, Wertsachen und Essen. Verwende mindestens einen Passivsatz und einen reflexiven Satz.",
+      "model": "Sehr geehrte Damen und Herren, nächste Woche habe ich einen Termin in Ihrer Klinik. Ich möchte mich gern über einige Regeln informieren. Wann dürfen mich meine Angehörigen besuchen? Können Wertsachen im Zimmer aufbewahrt werden, oder gibt es ein Schließfach? Außerdem würde ich gern wissen, ob vegetarisches Essen angeboten wird. Ich muss mich auf meinen Aufenthalt vorbereiten und möchte keine wichtigen Dinge vergessen. Vielen Dank für Ihre Hilfe. Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen, Lena Müller",
+      "tips": "Use formal Sie, indirect questions with verb at the end, and passive with werden."
+    },
+    {
+      "chapter": "9",
+      "title": "Schreiben 3 · Meinung zu einer Ausstellung",
+      "prompt": "Du hast eine Kunstausstellung besucht. Schreibe einen kurzen Beitrag (90–110 Wörter). Beschreibe mindestens ein Werk, bewerte es und verwende zwei zweiteilige Konnektoren sowie einen Passivsatz.",
+      "model": "Letztes Wochenende habe ich eine Ausstellung moderner Kunst besucht. Besonders interessant fand ich eine Skulptur aus Holz, die von einer jungen Künstlerin entworfen worden war. Einerseits sah sie ungewöhnlich aus, andererseits hatte sie eine klare Aussage. Die Bilder waren zwar schön, aber manche Erklärungen waren schwer zu verstehen. Mir gefiel nicht nur die Ausstellung, sondern auch das Gespräch mit den anderen Besuchern. Viele Werke wurden aus alten Materialien hergestellt. Meiner Meinung nach sollte Kunst sowohl zum Nachdenken anregen als auch Spaß machen. Ich würde das Museum gern noch einmal besuchen.",
+      "tips": "Use einerseits/andererseits, zwar/aber, nicht nur/sondern auch, passive: wurden hergestellt."
+    }
+  ],
+  "vocabulary": [
+    {
+      "chapter": "7",
+      "de": "die Beute",
+      "en": "prey; loot",
+      "example": "Der Fuchs wollte die Beute für sich behalten.",
+      "exampleEn": "The fox wanted to keep the prey for himself.",
+      "emoji": "🦊",
+      "category": "Wortschatz",
+      "audioIndex": 0
+    },
+    {
+      "chapter": "7",
+      "de": "die Moral",
+      "en": "moral; lesson",
+      "example": "Die Moral der Fabel ist, dass man nicht alles glauben sollte.",
+      "exampleEn": "The moral of the fable is that one should not believe everything.",
+      "emoji": "📖",
+      "category": "Wortschatz",
+      "audioIndex": 1
+    },
+    {
+      "chapter": "7",
+      "de": "das Sprichwort",
+      "en": "proverb",
+      "example": "Kennst du ein Sprichwort über Freundschaft?",
+      "exampleEn": "Do you know a proverb about friendship?",
+      "emoji": "💬",
+      "category": "Wortschatz",
+      "audioIndex": 2
+    },
+    {
+      "chapter": "7",
+      "de": "die Lebensweisheit",
+      "en": "life lesson; piece of wisdom",
+      "example": "Diese Lebensweisheit hilft mir bei Konflikten.",
+      "exampleEn": "This piece of wisdom helps me in conflicts.",
+      "emoji": "💡",
+      "category": "Wortschatz",
+      "audioIndex": 3
+    },
+    {
+      "chapter": "7",
+      "de": "der Rabe",
+      "en": "raven",
+      "example": "Der Rabe sitzt mit einem Stück Käse auf dem Baum.",
+      "exampleEn": "The raven is sitting in a tree with a piece of cheese.",
+      "emoji": "🐦",
+      "category": "Wortschatz",
+      "audioIndex": 4
+    },
+    {
+      "chapter": "7",
+      "de": "der Fuchs",
+      "en": "fox",
+      "example": "Der Fuchs ist in der Geschichte besonders schlau.",
+      "exampleEn": "The fox is especially clever in the story.",
+      "emoji": "🦊",
+      "category": "Wortschatz",
+      "audioIndex": 5
+    },
+    {
+      "chapter": "7",
+      "de": "der Bär",
+      "en": "bear",
+      "example": "Der Bär streitet mit dem Löwen.",
+      "exampleEn": "The bear is arguing with the lion.",
+      "emoji": "🐻",
+      "category": "Wortschatz",
+      "audioIndex": 6
+    },
+    {
+      "chapter": "7",
+      "de": "der Löwe",
+      "en": "lion",
+      "example": "Der Löwe wollte zuerst nicht nachgeben.",
+      "exampleEn": "At first, the lion did not want to give in.",
+      "emoji": "🦁",
+      "category": "Wortschatz",
+      "audioIndex": 7
+    },
+    {
+      "chapter": "7",
+      "de": "der Hirsch",
+      "en": "deer; stag",
+      "example": "Der Hirsch läuft durch den Wald.",
+      "exampleEn": "The stag is running through the forest.",
+      "emoji": "🦌",
+      "category": "Wortschatz",
+      "audioIndex": 8
+    },
+    {
+      "chapter": "7",
+      "de": "die Wohngemeinschaft",
+      "en": "shared flat; shared housing",
+      "example": "In unserer Wohngemeinschaft teilen wir die Aufgaben.",
+      "exampleEn": "In our shared flat we divide the chores.",
+      "emoji": "🏠",
+      "category": "Wortschatz",
+      "audioIndex": 9
+    },
+    {
+      "chapter": "7",
+      "de": "das Kloster",
+      "en": "monastery",
+      "example": "Das ehemalige Kloster wird heute als Wohnhaus genutzt.",
+      "exampleEn": "The former monastery is used as housing today.",
+      "emoji": "⛪",
+      "category": "Wortschatz",
+      "audioIndex": 10
+    },
+    {
+      "chapter": "7",
+      "de": "das Zusammenleben",
+      "en": "living together",
+      "example": "Gute Regeln erleichtern das Zusammenleben.",
+      "exampleEn": "Good rules make living together easier.",
+      "emoji": "🏡",
+      "category": "Wortschatz",
+      "audioIndex": 11
+    },
+    {
+      "chapter": "7",
+      "de": "die Clique",
+      "en": "circle of friends",
+      "example": "Unsere Clique trifft sich einmal im Monat.",
+      "exampleEn": "Our circle of friends meets once a month.",
+      "emoji": "👥",
+      "category": "Wortschatz",
+      "audioIndex": 12
+    },
+    {
+      "chapter": "7",
+      "de": "die Auseinandersetzung",
+      "en": "dispute; confrontation",
+      "example": "Nach der Auseinandersetzung haben wir uns versöhnt.",
+      "exampleEn": "After the dispute, we made up.",
+      "emoji": "🗣️",
+      "category": "Wortschatz",
+      "audioIndex": 13
+    },
+    {
+      "chapter": "7",
+      "de": "die Meinungsverschiedenheit",
+      "en": "difference of opinion",
+      "example": "Eine Meinungsverschiedenheit muss kein großer Streit werden.",
+      "exampleEn": "A difference of opinion need not become a big argument.",
+      "emoji": "⚖️",
+      "category": "Wortschatz",
+      "audioIndex": 14
+    },
+    {
+      "chapter": "7",
+      "de": "die Ich-Botschaft",
+      "en": "I-statement",
+      "example": "Mit einer Ich-Botschaft erkläre ich, wie ich mich fühle.",
+      "exampleEn": "With an I-statement, I explain how I feel.",
+      "emoji": "🫶",
+      "category": "Wortschatz",
+      "audioIndex": 15
+    },
+    {
+      "chapter": "7",
+      "de": "Kritik äußern",
+      "en": "to express criticism",
+      "example": "Man sollte Kritik ruhig und höflich äußern.",
+      "exampleEn": "One should express criticism calmly and politely.",
+      "emoji": "🗨️",
+      "category": "Wortschatz",
+      "audioIndex": 16
+    },
+    {
+      "chapter": "7",
+      "de": "Kritik annehmen",
+      "en": "to accept criticism",
+      "example": "Es fällt mir manchmal schwer, Kritik anzunehmen.",
+      "exampleEn": "Sometimes I find it difficult to accept criticism.",
+      "emoji": "👂",
+      "category": "Wortschatz",
+      "audioIndex": 17
+    },
+    {
+      "chapter": "7",
+      "de": "einen Konflikt lösen",
+      "en": "to resolve a conflict",
+      "example": "Wir wollen gemeinsam einen Konflikt lösen.",
+      "exampleEn": "We want to resolve a conflict together.",
+      "emoji": "🤝",
+      "category": "Wortschatz",
+      "audioIndex": 18
+    },
+    {
+      "chapter": "7",
+      "de": "beleidigt sein",
+      "en": "to feel offended",
+      "example": "Sie war beleidigt, weil niemand ihr zugehört hatte.",
+      "exampleEn": "She was offended because nobody had listened to her.",
+      "emoji": "😠",
+      "category": "Wortschatz",
+      "audioIndex": 19
+    },
+    {
+      "chapter": "7",
+      "de": "die gegenseitige Unterstützung",
+      "en": "mutual support",
+      "example": "Gegenseitige Unterstützung ist in einer WG wichtig.",
+      "exampleEn": "Mutual support is important in a shared flat.",
+      "emoji": "🤝",
+      "category": "Wortschatz",
+      "audioIndex": 20
+    },
+    {
+      "chapter": "7",
+      "de": "die Hausarbeit gerecht verteilen",
+      "en": "to divide housework fairly",
+      "example": "Wir müssen die Hausarbeit gerecht verteilen.",
+      "exampleEn": "We need to divide the housework fairly.",
+      "emoji": "🧹",
+      "category": "Wortschatz",
+      "audioIndex": 21
+    },
+    {
+      "chapter": "7",
+      "de": "die Vorliebe",
+      "en": "preference",
+      "example": "Bei uns hat jeder andere Vorlieben beim Essen.",
+      "exampleEn": "In our household everyone has different food preferences.",
+      "emoji": "❤️",
+      "category": "Wortschatz",
+      "audioIndex": 22
+    },
+    {
+      "chapter": "7",
+      "de": "sich versöhnen",
+      "en": "to reconcile; make up",
+      "example": "Nach dem Streit haben sie sich wieder versöhnt.",
+      "exampleEn": "They made up after the argument.",
+      "emoji": "🤗",
+      "category": "Wortschatz",
+      "audioIndex": 23
+    },
+    {
+      "chapter": "7",
+      "de": "sich gegenseitig helfen",
+      "en": "to help one another",
+      "example": "In unserer Wohngemeinschaft helfen wir uns gegenseitig.",
+      "exampleEn": "In our shared flat we help one another.",
+      "emoji": "🙌",
+      "category": "Wortschatz",
+      "audioIndex": 24
+    },
+    {
+      "chapter": "7",
+      "de": "die Bewohnerin",
+      "en": "female resident",
+      "example": "Die Bewohnerin hilft bei der Gartenarbeit.",
+      "exampleEn": "The resident helps with gardening.",
+      "emoji": "👩",
+      "category": "Wortschatz",
+      "audioIndex": 25
+    },
+    {
+      "chapter": "8",
+      "de": "das Schließfach",
+      "en": "locker; lockable compartment",
+      "example": "Wertsachen können Sie in einem Schließfach aufbewahren.",
+      "exampleEn": "You can store valuables in a locker.",
+      "emoji": "🔐",
+      "category": "Wortschatz",
+      "audioIndex": 26
+    },
+    {
+      "chapter": "8",
+      "de": "die Rezeption",
+      "en": "reception desk",
+      "example": "Fragen Sie bitte an der Rezeption nach.",
+      "exampleEn": "Please ask at reception.",
+      "emoji": "🛎️",
+      "category": "Wortschatz",
+      "audioIndex": 27
+    },
+    {
+      "chapter": "8",
+      "de": "die Genesung",
+      "en": "recovery",
+      "example": "Wir wünschen Ihnen eine schnelle Genesung.",
+      "exampleEn": "We wish you a speedy recovery.",
+      "emoji": "💐",
+      "category": "Wortschatz",
+      "audioIndex": 28
+    },
+    {
+      "chapter": "8",
+      "de": "sich die Hände waschen",
+      "en": "to wash one’s hands",
+      "example": "Vor dem Essen wasche ich mir die Hände.",
+      "exampleEn": "I wash my hands before eating.",
+      "emoji": "🧼",
+      "category": "Wortschatz",
+      "audioIndex": 29
+    },
+    {
+      "chapter": "8",
+      "de": "sich die Zähne putzen",
+      "en": "to brush one’s teeth",
+      "example": "Ich putze mir morgens und abends die Zähne.",
+      "exampleEn": "I brush my teeth morning and evening.",
+      "emoji": "🪥",
+      "category": "Wortschatz",
+      "audioIndex": 30
+    },
+    {
+      "chapter": "8",
+      "de": "sich die Haare kämmen",
+      "en": "to comb one’s hair",
+      "example": "Sie kämmt sich vor dem Spiegel die Haare.",
+      "exampleEn": "She combs her hair in front of the mirror.",
+      "emoji": "💇",
+      "category": "Wortschatz",
+      "audioIndex": 31
+    },
+    {
+      "chapter": "8",
+      "de": "die Sonnencreme",
+      "en": "sunscreen",
+      "example": "Ich creme mich vor dem Spaziergang mit Sonnencreme ein.",
+      "exampleEn": "I put on sunscreen before the walk.",
+      "emoji": "☀️",
+      "category": "Wortschatz",
+      "audioIndex": 32
+    },
+    {
+      "chapter": "8",
+      "de": "sich etwas merken",
+      "en": "to remember something",
+      "example": "Ich kann mir neue Wörter besser merken, wenn ich sie höre.",
+      "exampleEn": "I remember new words better when I hear them.",
+      "emoji": "🧠",
+      "category": "Wortschatz",
+      "audioIndex": 33
+    },
+    {
+      "chapter": "8",
+      "de": "der Chor",
+      "en": "choir",
+      "example": "Meine Nachbarin singt in einem Chor.",
+      "exampleEn": "My neighbour sings in a choir.",
+      "emoji": "🎶",
+      "category": "Wortschatz",
+      "audioIndex": 34
+    },
+    {
+      "chapter": "8",
+      "de": "der Takt",
+      "en": "rhythm; beat",
+      "example": "Beim Singen bleiben alle im gleichen Takt.",
+      "exampleEn": "When singing, everyone keeps the same beat.",
+      "emoji": "🥁",
+      "category": "Wortschatz",
+      "audioIndex": 35
+    },
+    {
+      "chapter": "8",
+      "de": "die Pflegekraft",
+      "en": "nurse; care worker",
+      "example": "Die Pflegekraft erklärt dem Patienten die Behandlung.",
+      "exampleEn": "The care worker explains the treatment to the patient.",
+      "emoji": "🧑‍⚕️",
+      "category": "Wortschatz",
+      "audioIndex": 36
+    },
+    {
+      "chapter": "8",
+      "de": "Hilfe anbieten",
+      "en": "to offer help",
+      "example": "Kann ich Ihnen bei der Aufgabe Hilfe anbieten?",
+      "exampleEn": "Can I offer you help with the task?",
+      "emoji": "🫱",
+      "category": "Wortschatz",
+      "audioIndex": 37
+    },
+    {
+      "chapter": "8",
+      "de": "Hilfe annehmen",
+      "en": "to accept help",
+      "example": "Vielen Dank, ich nehme Ihre Hilfe gern an.",
+      "exampleEn": "Thank you, I gladly accept your help.",
+      "emoji": "🙏",
+      "category": "Wortschatz",
+      "audioIndex": 38
+    },
+    {
+      "chapter": "8",
+      "de": "Hilfe ablehnen",
+      "en": "to decline help",
+      "example": "Danke, aber ich möchte die Hilfe lieber ablehnen.",
+      "exampleEn": "Thank you, but I would rather decline the help.",
+      "emoji": "✋",
+      "category": "Wortschatz",
+      "audioIndex": 39
+    },
+    {
+      "chapter": "8",
+      "de": "die Ruhezeiten",
+      "en": "quiet hours; rest periods",
+      "example": "Bitte halten Sie die Ruhezeiten in der Klinik ein.",
+      "exampleEn": "Please respect the quiet hours in the clinic.",
+      "emoji": "🤫",
+      "category": "Wortschatz",
+      "audioIndex": 40
+    },
+    {
+      "chapter": "8",
+      "de": "das Verbot",
+      "en": "prohibition; ban",
+      "example": "Im Krankenhaus gilt ein Rauchverbot.",
+      "exampleEn": "There is a smoking ban in the hospital.",
+      "emoji": "🚫",
+      "category": "Wortschatz",
+      "audioIndex": 41
+    },
+    {
+      "chapter": "8",
+      "de": "die Fernsehgebühr",
+      "en": "television charge; fee",
+      "example": "Die Fernsehgebühr wird bei der Entlassung bezahlt.",
+      "exampleEn": "The television charge is paid upon discharge.",
+      "emoji": "📺",
+      "category": "Wortschatz",
+      "audioIndex": 42
+    },
+    {
+      "chapter": "8",
+      "de": "der Krankenhausaufenthalt",
+      "en": "hospital stay",
+      "example": "Während des Krankenhausaufenthalts brauche ich Ruhe.",
+      "exampleEn": "During the hospital stay I need rest.",
+      "emoji": "🏥",
+      "category": "Wortschatz",
+      "audioIndex": 43
+    },
+    {
+      "chapter": "8",
+      "de": "die Nachttischschublade",
+      "en": "bedside drawer",
+      "example": "Die Anleitung liegt in der Nachttischschublade.",
+      "exampleEn": "The instructions are in the bedside drawer.",
+      "emoji": "🛏️",
+      "category": "Wortschatz",
+      "audioIndex": 44
+    },
+    {
+      "chapter": "8",
+      "de": "die Melodie",
+      "en": "melody",
+      "example": "Ich kann mir die Melodie gut merken.",
+      "exampleEn": "I can remember the melody well.",
+      "emoji": "🎼",
+      "category": "Wortschatz",
+      "audioIndex": 45
+    },
+    {
+      "chapter": "9",
+      "de": "die Skulptur",
+      "en": "sculpture",
+      "example": "Vor dem Museum steht eine moderne Skulptur.",
+      "exampleEn": "A modern sculpture stands in front of the museum.",
+      "emoji": "🗿",
+      "category": "Wortschatz",
+      "audioIndex": 46
+    },
+    {
+      "chapter": "9",
+      "de": "die Reinigungskraft",
+      "en": "cleaner; cleaning worker",
+      "example": "Die Reinigungskraft wusste nicht, dass es Kunst war.",
+      "exampleEn": "The cleaner did not know it was art.",
+      "emoji": "🧽",
+      "category": "Wortschatz",
+      "audioIndex": 47
+    },
+    {
+      "chapter": "9",
+      "de": "eine Fälschung",
+      "en": "a forgery; fake",
+      "example": "Das Bild stellte sich als Fälschung heraus.",
+      "exampleEn": "The painting turned out to be a forgery.",
+      "emoji": "🖼️",
+      "category": "Wortschatz",
+      "audioIndex": 48
+    },
+    {
+      "chapter": "9",
+      "de": "die Beschädigung",
+      "en": "damage",
+      "example": "Das Museum meldete die Beschädigung des Bildes.",
+      "exampleEn": "The museum reported the damage to the picture.",
+      "emoji": "💥",
+      "category": "Wortschatz",
+      "audioIndex": 49
+    },
+    {
+      "chapter": "9",
+      "de": "der Bühnenbildner",
+      "en": "set designer (male)",
+      "example": "Der Bühnenbildner entwickelt die Idee für die Bühne.",
+      "exampleEn": "The set designer develops the idea for the stage.",
+      "emoji": "🎭",
+      "category": "Wortschatz",
+      "audioIndex": 50
+    },
+    {
+      "chapter": "9",
+      "de": "die Bühnenbildnerin",
+      "en": "set designer (female)",
+      "example": "Die Bühnenbildnerin zeichnet zunächst einen Plan.",
+      "exampleEn": "The set designer first draws a plan.",
+      "emoji": "🎨",
+      "category": "Wortschatz",
+      "audioIndex": 51
+    },
+    {
+      "chapter": "9",
+      "de": "das Bühnenbild",
+      "en": "stage set",
+      "example": "Das Bühnenbild wurde aus Holz gebaut.",
+      "exampleEn": "The set was built out of wood.",
+      "emoji": "🎪",
+      "category": "Wortschatz",
+      "audioIndex": 52
+    },
+    {
+      "chapter": "9",
+      "de": "die Aufführung",
+      "en": "performance",
+      "example": "Die Aufführung beginnt um acht Uhr.",
+      "exampleEn": "The performance starts at eight o’clock.",
+      "emoji": "🎟️",
+      "category": "Wortschatz",
+      "audioIndex": 53
+    },
+    {
+      "chapter": "9",
+      "de": "das Skript",
+      "en": "script",
+      "example": "Der Schauspieler lernt das Skript für die Aufführung.",
+      "exampleEn": "The actor learns the script for the performance.",
+      "emoji": "📃",
+      "category": "Wortschatz",
+      "audioIndex": 54
+    },
+    {
+      "chapter": "9",
+      "de": "der Regisseur",
+      "en": "director (male)",
+      "example": "Der Regisseur erklärt, wie die Szene gespielt werden soll.",
+      "exampleEn": "The director explains how the scene should be played.",
+      "emoji": "🎬",
+      "category": "Wortschatz",
+      "audioIndex": 55
+    },
+    {
+      "chapter": "9",
+      "de": "die Regisseurin",
+      "en": "director (female)",
+      "example": "Die Regisseurin gibt den Schauspielern Anweisungen.",
+      "exampleEn": "The director gives the actors instructions.",
+      "emoji": "🎬",
+      "category": "Wortschatz",
+      "audioIndex": 56
+    },
+    {
+      "chapter": "9",
+      "de": "die Probe",
+      "en": "rehearsal",
+      "example": "Morgen findet die erste Probe im Theater statt.",
+      "exampleEn": "Tomorrow the first rehearsal will take place at the theatre.",
+      "emoji": "🎭",
+      "category": "Wortschatz",
+      "audioIndex": 57
+    },
+    {
+      "chapter": "9",
+      "de": "das Schattentheater",
+      "en": "shadow theatre",
+      "example": "Für das Schattentheater braucht man Licht und Figuren.",
+      "exampleEn": "For shadow theatre, you need light and figures.",
+      "emoji": "🕯️",
+      "category": "Wortschatz",
+      "audioIndex": 58
+    },
+    {
+      "chapter": "9",
+      "de": "die Requisite",
+      "en": "prop (theatre)",
+      "example": "Diese Requisite wurde in der Werkstatt hergestellt.",
+      "exampleEn": "This prop was made in the workshop.",
+      "emoji": "🎩",
+      "category": "Wortschatz",
+      "audioIndex": 59
+    },
+    {
+      "chapter": "9",
+      "de": "der Vorhang",
+      "en": "curtain",
+      "example": "Der Vorhang wird vor Beginn der Aufführung geöffnet.",
+      "exampleEn": "The curtain is opened before the performance starts.",
+      "emoji": "🎞️",
+      "category": "Wortschatz",
+      "audioIndex": 60
+    },
+    {
+      "chapter": "9",
+      "de": "die Werkstatt",
+      "en": "workshop",
+      "example": "In der Werkstatt werden die Kulissen gebaut.",
+      "exampleEn": "The stage scenery is built in the workshop.",
+      "emoji": "🛠️",
+      "category": "Wortschatz",
+      "audioIndex": 61
+    },
+    {
+      "chapter": "9",
+      "de": "etwas entwerfen",
+      "en": "to design; sketch something",
+      "example": "Sie entwirft ein neues Bühnenbild.",
+      "exampleEn": "She designs a new stage set.",
+      "emoji": "✏️",
+      "category": "Wortschatz",
+      "audioIndex": 62
+    },
+    {
+      "chapter": "9",
+      "de": "mitwirken",
+      "en": "to participate; take part",
+      "example": "An der Aufführung wirken zwanzig Personen mit.",
+      "exampleEn": "Twenty people take part in the performance.",
+      "emoji": "👥",
+      "category": "Wortschatz",
+      "audioIndex": 63
+    },
+    {
+      "chapter": "9",
+      "de": "sich beteiligen",
+      "en": "to participate; get involved",
+      "example": "Viele Jugendliche beteiligen sich am Kunstprojekt.",
+      "exampleEn": "Many young people get involved in the art project.",
+      "emoji": "🙋",
+      "category": "Wortschatz",
+      "audioIndex": 64
+    },
+    {
+      "chapter": "9",
+      "de": "der Zeitungsartikel",
+      "en": "newspaper article",
+      "example": "Der Zeitungsartikel informiert über die Ausstellung.",
+      "exampleEn": "The newspaper article reports on the exhibition.",
+      "emoji": "📰",
+      "category": "Wortschatz",
+      "audioIndex": 65
+    },
+    {
+      "chapter": "9",
+      "de": "die Improvisation",
+      "en": "improvisation",
+      "example": "Bei der Improvisation muss man spontan reagieren.",
+      "exampleEn": "During improvisation, you have to react spontaneously.",
+      "emoji": "🎭",
+      "category": "Wortschatz",
+      "audioIndex": 66
+    },
+    {
+      "chapter": "9",
+      "de": "die Restaurierung",
+      "en": "restoration",
+      "example": "Die Restaurierung des Gemäldes dauerte mehrere Monate.",
+      "exampleEn": "The restoration of the painting took several months.",
+      "emoji": "🖌️",
+      "category": "Wortschatz",
+      "audioIndex": 67
+    },
+    {
+      "chapter": "9",
+      "de": "der Kunstsammler",
+      "en": "art collector",
+      "example": "Der Kunstsammler möchte das Bild ersteigern.",
+      "exampleEn": "The art collector wants to buy the painting at auction.",
+      "emoji": "🖼️",
+      "category": "Wortschatz",
+      "audioIndex": 68
+    },
+    {
+      "chapter": "9",
+      "de": "die Kulisse",
+      "en": "scenery; stage backdrop",
+      "example": "Die Kulissen werden vor der Premiere aufgebaut.",
+      "exampleEn": "The scenery is erected before the premiere.",
+      "emoji": "🏛️",
+      "category": "Wortschatz",
+      "audioIndex": 69
+    },
+    {
+      "chapter": "9",
+      "de": "der Putzlappen",
+      "en": "cleaning cloth",
+      "example": "Der Putzlappen lag neben der Installation.",
+      "exampleEn": "The cleaning cloth lay next to the installation.",
+      "emoji": "🧽",
+      "category": "Wortschatz",
+      "audioIndex": 70
+    },
+    {
+      "chapter": "9",
+      "de": "die Vernissage",
+      "en": "exhibition opening",
+      "example": "Zur Vernissage kommen viele Gäste.",
+      "exampleEn": "Many guests come to the exhibition opening.",
+      "emoji": "🥂",
+      "category": "Wortschatz",
+      "audioIndex": 71
+    },
+    {
+      "chapter": "7",
+      "de": "Sei mir nicht böse.",
+      "en": "Please don’t be angry with me.",
+      "example": "Sei mir nicht böse, aber ich sehe das anders.",
+      "exampleEn": "Please don’t be angry, but I see it differently.",
+      "emoji": "🤝",
+      "category": "Redemittel",
+      "audioIndex": 72
+    },
+    {
+      "chapter": "7",
+      "de": "Wir finden bestimmt einen Kompromiss.",
+      "en": "We will surely find a compromise.",
+      "example": "Wir finden bestimmt einen Kompromiss, wenn wir ruhig sprechen.",
+      "exampleEn": "We will surely find a compromise if we speak calmly.",
+      "emoji": "💬",
+      "category": "Redemittel",
+      "audioIndex": 73
+    },
+    {
+      "chapter": "7",
+      "de": "Ich wünsche mir, dass …",
+      "en": "I wish that …",
+      "example": "Ich wünsche mir, dass wir die Aufgaben gerechter verteilen.",
+      "exampleEn": "I wish that we would divide the tasks more fairly.",
+      "emoji": "💭",
+      "category": "Redemittel",
+      "audioIndex": 74
+    },
+    {
+      "chapter": "7",
+      "de": "Das nervt mich wirklich.",
+      "en": "That really annoys me.",
+      "example": "Das nervt mich wirklich, aber ich möchte ruhig bleiben.",
+      "exampleEn": "That really annoys me, but I want to stay calm.",
+      "emoji": "😤",
+      "category": "Redemittel",
+      "audioIndex": 75
+    },
+    {
+      "chapter": "8",
+      "de": "Das ist dringend notwendig.",
+      "en": "That is urgently necessary.",
+      "example": "Es ist dringend notwendig, die Ärztin anzurufen.",
+      "exampleEn": "It is urgently necessary to call the doctor.",
+      "emoji": "🚨",
+      "category": "Redemittel",
+      "audioIndex": 76
+    },
+    {
+      "chapter": "8",
+      "de": "Kann ich etwas für Sie tun?",
+      "en": "Can I do anything for you?",
+      "example": "Kann ich etwas für Sie tun, während Sie warten?",
+      "exampleEn": "Can I do anything for you while you wait?",
+      "emoji": "🤲",
+      "category": "Redemittel",
+      "audioIndex": 77
+    },
+    {
+      "chapter": "9",
+      "de": "Im Gegensatz dazu …",
+      "en": "In contrast …",
+      "example": "Im Gegensatz dazu finde ich dieses Bild langweilig.",
+      "exampleEn": "In contrast, I find this picture boring.",
+      "emoji": "🔀",
+      "category": "Redemittel",
+      "audioIndex": 78
+    },
+    {
+      "chapter": "9",
+      "de": "Meiner Meinung nach …",
+      "en": "In my opinion …",
+      "example": "Meiner Meinung nach sollte Kunst für alle zugänglich sein.",
+      "exampleEn": "In my opinion, art should be accessible to everyone.",
+      "emoji": "💭",
+      "category": "Redemittel",
+      "audioIndex": 79
+    }
+  ]
+}
