@@ -252,7 +252,7 @@ def validate_images(html: str) -> None:
     expect(expected.issubset(pictures), f"Missing illustration groups: {expected - set(pictures)}")
     for group, mapping in pictures.items():
         # wortflip-bonus-picture-validator-v1: support separately installed bonus decks.
-        if group not in GROUPS and group not in ('post','chapter8','chapter9','webwords','exam'):
+        if group not in GROUPS and group not in ('post','chapter8','chapter9','webwords','exam','newwords'):
             error(f"Unknown picture group: {group}")
             continue
         if group not in GROUPS:
@@ -611,6 +611,30 @@ def validate_exam_victoria() -> None:
     print('Exam Victoria: 204 recordings, 4 thirty-minute sessions × 4 speeds validated.')
 
 
+
+def validate_newword_victoria() -> None:
+    """Additional My New Words cards must have aligned real Victoria MP3s and images."""
+    doc=read_json(ROOT/'data/newwords-cards.json')
+    tracks=read_json(ROOT/'audio/tracks.json')
+    html=(ROOT/'index.html').read_text(encoding='utf-8')
+    rows=doc.get('cards',[]) if isinstance(doc,dict) else []
+    expect(bool(rows), 'New Words: cards not found')
+    expect(js_json_constant(html,'NEW_WORD_CARDS')==rows,'New Words: JS/JSON mismatch')
+    expect(len({str(c.get('de','')).casefold() for c in rows})==len(rows),'New Words: repeated German entries')
+    for c in rows:
+        for f in ('de','en','example','exampleEn','topic','type','cefr'):
+            expect(bool(str(c.get(f,''))),f'New Words: missing {f}')
+    collections=tracks.get('bonus_collections',{}) if isinstance(tracks,dict) else {}
+    for kind,field in (('words','de'),('examples','example')):
+        manifest=collections.get('newwords_'+kind,[])
+        expect(len(manifest)==len(rows),f'New Words: {kind} MP3 count mismatch')
+        for i,c in enumerate(rows):
+            if i>=len(manifest):break
+            dest=f'audio/bonus/newwords/{"word" if kind=="words" else "example"}-{i:03d}.mp3'
+            expect(manifest[i]=={'text':c[field],'file':dest}, f'New Words: {kind} #{i} manifest mismatch')
+            check_mp3(ROOT/dest)
+    print(f'New Words: {len(rows)} cards, {2*len(rows)} Victoria audio clips verified.')
+
 def main() -> int:
     if not (ROOT / "index.html").is_file():
         error("Run the validator in the WortFlip repository checkout")
@@ -627,6 +651,7 @@ def main() -> int:
     validate_device_data(cards)
     validate_bonus_30min()
     validate_exam_victoria()
+    validate_newword_victoria()
     validate_pwa()
     if errors:
         print(f"FAILED: {len(errors)} checks failed.", file=sys.stderr)

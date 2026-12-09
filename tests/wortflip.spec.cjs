@@ -265,3 +265,24 @@ test('B1.2 exam recorded Victoria clips, pictures and 30-minute sessions', async
     await expect(page.locator('#audio')).toHaveAttribute('src',new RegExp(`exam7-01-${speed}\.mp3`));
   }
 });
+
+
+test('newwords-victoria-20261209: picture, recorded voice and independent progress', async ({page}) => {
+  await page.goto(HOME);
+  await page.locator('#tab-newwords').click();
+  await expect(page.locator('#total-count')).toHaveText('33');
+  await expect(page.locator('#audio-mode')).toHaveValue('recorded');
+  await expect(page.locator('#audio-mode')).toBeEnabled();
+  await expect(page.locator('#word')).toHaveText("necessary; needed");
+  await page.locator('#flashcard').click();
+  await expect(page.locator('#word')).toHaveText("nötig");
+  await expect(page.locator('#example-de')).toContainText('Ausweis');
+  await expect(page.locator('#word-picture-frame')).toBeVisible();
+  await expect(page.locator('#word-picture')).toHaveAttribute('src','./images/newwords-000.webp');
+  await expect.poll(async () => page.locator('#word-picture').evaluate(img=>img.complete && img.naturalWidth>0)).toBe(true);
+  await page.locator('#known-btn').click();
+  await expect(page.locator('#known')).toHaveText('1');
+  await page.reload();
+  await page.locator('#tab-newwords').click();
+  await expect(page.locator('#known')).toHaveText('1');
+});

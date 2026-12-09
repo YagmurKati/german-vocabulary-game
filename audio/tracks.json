@@ -12668,6 +12668,274 @@
         "text": "Ich freue mich darauf, die Ausstellung zu sehen.",
         "file": "audio/bonus/chapter9/example-131.mp3"
       }
+    ],
+    "newwords_words": [
+      {
+        "text": "nötig",
+        "file": "audio/bonus/newwords/word-000.mp3"
+      },
+      {
+        "text": "sich gesund ernähren",
+        "file": "audio/bonus/newwords/word-001.mp3"
+      },
+      {
+        "text": "gerecht",
+        "file": "audio/bonus/newwords/word-002.mp3"
+      },
+      {
+        "text": "verteilen",
+        "file": "audio/bonus/newwords/word-003.mp3"
+      },
+      {
+        "text": "ausbilden",
+        "file": "audio/bonus/newwords/word-004.mp3"
+      },
+      {
+        "text": "die Feuerwehrleute",
+        "file": "audio/bonus/newwords/word-005.mp3"
+      },
+      {
+        "text": "der Leitsatz",
+        "file": "audio/bonus/newwords/word-006.mp3"
+      },
+      {
+        "text": "der Verein",
+        "file": "audio/bonus/newwords/word-007.mp3"
+      },
+      {
+        "text": "die Aufnahme",
+        "file": "audio/bonus/newwords/word-008.mp3"
+      },
+      {
+        "text": "die Gesellschaft",
+        "file": "audio/bonus/newwords/word-009.mp3"
+      },
+      {
+        "text": "das Amt",
+        "file": "audio/bonus/newwords/word-010.mp3"
+      },
+      {
+        "text": "die Arbeitsstelle",
+        "file": "audio/bonus/newwords/word-011.mp3"
+      },
+      {
+        "text": "die Bewerberin",
+        "file": "audio/bonus/newwords/word-012.mp3"
+      },
+      {
+        "text": "die Behinderung",
+        "file": "audio/bonus/newwords/word-013.mp3"
+      },
+      {
+        "text": "unterstützen",
+        "file": "audio/bonus/newwords/word-014.mp3"
+      },
+      {
+        "text": "das Gebäck",
+        "file": "audio/bonus/newwords/word-015.mp3"
+      },
+      {
+        "text": "begründen",
+        "file": "audio/bonus/newwords/word-016.mp3"
+      },
+      {
+        "text": "verwenden",
+        "file": "audio/bonus/newwords/word-017.mp3"
+      },
+      {
+        "text": "der Ausdruck",
+        "file": "audio/bonus/newwords/word-018.mp3"
+      },
+      {
+        "text": "die Tafel",
+        "file": "audio/bonus/newwords/word-019.mp3"
+      },
+      {
+        "text": "tätig sein",
+        "file": "audio/bonus/newwords/word-020.mp3"
+      },
+      {
+        "text": "deswegen",
+        "file": "audio/bonus/newwords/word-021.mp3"
+      },
+      {
+        "text": "darum",
+        "file": "audio/bonus/newwords/word-022.mp3"
+      },
+      {
+        "text": "deshalb",
+        "file": "audio/bonus/newwords/word-023.mp3"
+      },
+      {
+        "text": "ich würde gern",
+        "file": "audio/bonus/newwords/word-024.mp3"
+      },
+      {
+        "text": "die Werte in der Gesellschaft",
+        "file": "audio/bonus/newwords/word-025.mp3"
+      },
+      {
+        "text": "die Staatsform",
+        "file": "audio/bonus/newwords/word-026.mp3"
+      },
+      {
+        "text": "auf verschiedenen Wegen",
+        "file": "audio/bonus/newwords/word-027.mp3"
+      },
+      {
+        "text": "die Bildung",
+        "file": "audio/bonus/newwords/word-028.mp3"
+      },
+      {
+        "text": "achten auf (+ Akk.)",
+        "file": "audio/bonus/newwords/word-029.mp3"
+      },
+      {
+        "text": "der Mut",
+        "file": "audio/bonus/newwords/word-030.mp3"
+      },
+      {
+        "text": "der Trick",
+        "file": "audio/bonus/newwords/word-031.mp3"
+      },
+      {
+        "text": "die gerechte Behandlung",
+        "file": "audio/bonus/newwords/word-032.mp3"
+      }
+    ],
+    "newwords_examples": [
+      {
+        "text": "Für die Anmeldung ist ein Ausweis nötig.",
+        "file": "audio/bonus/newwords/example-000.mp3"
+      },
+      {
+        "text": "Ich versuche, mich auch im Winter gesund zu ernähren.",
+        "file": "audio/bonus/newwords/example-001.mp3"
+      },
+      {
+        "text": "Ich finde es wichtig, dass alle Menschen gerecht behandelt werden.",
+        "file": "audio/bonus/newwords/example-002.mp3"
+      },
+      {
+        "text": "Wir verteilen die Aufgaben gerecht in unserer Gruppe.",
+        "file": "audio/bonus/newwords/example-003.mp3"
+      },
+      {
+        "text": "Die Firma bildet jedes Jahr neue Fachkräfte aus.",
+        "file": "audio/bonus/newwords/example-004.mp3"
+      },
+      {
+        "text": "Die Feuerwehrleute haben den Brand schnell gelöscht.",
+        "file": "audio/bonus/newwords/example-005.mp3"
+      },
+      {
+        "text": "Unser Leitsatz lautet: Alle Menschen sollen die gleichen Chancen haben.",
+        "file": "audio/bonus/newwords/example-006.mp3"
+      },
+      {
+        "text": "Sie ist seit zwei Jahren Mitglied in einem Sportverein.",
+        "file": "audio/bonus/newwords/example-007.mp3"
+      },
+      {
+        "text": "Die Aufnahme des Gesprächs kann ich mir später noch einmal anhören.",
+        "file": "audio/bonus/newwords/example-008.mp3"
+      },
+      {
+        "text": "Bildung spielt in unserer Gesellschaft eine große Rolle.",
+        "file": "audio/bonus/newwords/example-009.mp3"
+      },
+      {
+        "text": "Für den neuen Pass muss ich einen Termin beim Amt vereinbaren.",
+        "file": "audio/bonus/newwords/example-010.mp3"
+      },
+      {
+        "text": "Sie sucht eine neue Arbeitsstelle in Berlin.",
+        "file": "audio/bonus/newwords/example-011.mp3"
+      },
+      {
+        "text": "Die Bewerberin hat ihre Unterlagen gestern eingereicht.",
+        "file": "audio/bonus/newwords/example-012.mp3"
+      },
+      {
+        "text": "Menschen mit Behinderung müssen überall die gleichen Chancen haben.",
+        "file": "audio/bonus/newwords/example-013.mp3"
+      },
+      {
+        "text": "Meine Freunde unterstützen mich bei der Prüfungsvorbereitung.",
+        "file": "audio/bonus/newwords/example-014.mp3"
+      },
+      {
+        "text": "Zum Kaffee gibt es frisches Gebäck.",
+        "file": "audio/bonus/newwords/example-015.mp3"
+      },
+      {
+        "text": "Bitte begründen Sie Ihre Meinung mit einem Beispiel.",
+        "file": "audio/bonus/newwords/example-016.mp3"
+      },
+      {
+        "text": "In der Prüfung sollten wir passende Konnektoren verwenden.",
+        "file": "audio/bonus/newwords/example-017.mp3"
+      },
+      {
+        "text": "Diesen Ausdruck habe ich heute im Deutschkurs gelernt.",
+        "file": "audio/bonus/newwords/example-018.mp3"
+      },
+      {
+        "text": "Die Lehrerin schreibt den neuen Ausdruck an die Tafel.",
+        "file": "audio/bonus/newwords/example-019.mp3"
+      },
+      {
+        "text": "Sie ist seit fünf Jahren im Gesundheitswesen tätig.",
+        "file": "audio/bonus/newwords/example-020.mp3"
+      },
+      {
+        "text": "Ich war krank. Deswegen konnte ich nicht zum Kurs kommen.",
+        "file": "audio/bonus/newwords/example-021.mp3"
+      },
+      {
+        "text": "Die Prüfung ist nächste Woche. Darum lerne ich jeden Abend.",
+        "file": "audio/bonus/newwords/example-022.mp3"
+      },
+      {
+        "text": "Ich möchte besser Deutsch sprechen. Deshalb übe ich jeden Tag.",
+        "file": "audio/bonus/newwords/example-023.mp3"
+      },
+      {
+        "text": "Ich würde gern an diesem Kurs teilnehmen.",
+        "file": "audio/bonus/newwords/example-024.mp3"
+      },
+      {
+        "text": "Respekt und Gleichberechtigung sind wichtige Werte in unserer Gesellschaft.",
+        "file": "audio/bonus/newwords/example-025.mp3"
+      },
+      {
+        "text": "Die Demokratie ist eine Staatsform, in der die Menschen ihre Vertreter wählen.",
+        "file": "audio/bonus/newwords/example-026.mp3"
+      },
+      {
+        "text": "Man kann auf verschiedenen Wegen Deutsch lernen.",
+        "file": "audio/bonus/newwords/example-027.mp3"
+      },
+      {
+        "text": "Gute Bildung ist für alle Kinder wichtig.",
+        "file": "audio/bonus/newwords/example-028.mp3"
+      },
+      {
+        "text": "Wir sollten auf die Bedürfnisse anderer Menschen achten.",
+        "file": "audio/bonus/newwords/example-029.mp3"
+      },
+      {
+        "text": "Es braucht Mut, seine Meinung offen zu sagen.",
+        "file": "audio/bonus/newwords/example-030.mp3"
+      },
+      {
+        "text": "Dieser Trick hilft mir, neue Wörter besser zu behalten.",
+        "file": "audio/bonus/newwords/example-031.mp3"
+      },
+      {
+        "text": "Alle Bewerberinnen und Bewerber haben Anspruch auf eine gerechte Behandlung.",
+        "file": "audio/bonus/newwords/example-032.mp3"
+      }
     ]
   },
   "bonus_voice": {
