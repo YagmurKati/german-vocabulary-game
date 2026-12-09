@@ -1,0 +1,112 @@
+name: Install my new B1 words with real Victoria voice and pictures
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-newwords-victoria-20261209
+  cancel-in-progress: false
+
+jobs:
+  install_new_words:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - name: Check out the latest WortFlip main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Use Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Use Node.js for existing WortFlip validation
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install simple illustration renderer
+        run: |
+          python3 -m pip install 'pillow==11.3.0'
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fonts-dejavu-core
+
+      - name: Unpack the built-in new-words installer (no extra uploads)
+        env:
+          INSTALLER_ZLIB_BASE64: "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"
+        run: |
+          python3 - <<'PYCODE'
+          import os,base64,zlib
+          from pathlib import Path
+          raw=zlib.decompress(base64.b64decode(os.environ['INSTALLER_ZLIB_BASE64']))
+          Path('/tmp/wortflip_newwords_20261209.py').write_bytes(raw)
+          print('Unpacked the single-file vocabulary, picture and Victoria installer.',len(raw),'bytes')
+          PYCODE
+          python3 -m py_compile /tmp/wortflip_newwords_20261209.py
+
+      - name: Add only unique flashcards, pictures and stable progress IDs
+        run: |
+          python3 /tmp/wortflip_newwords_20261209.py prepare
+          # A second prepare must not add duplicates or reassign old IDs.
+          python3 /tmp/wortflip_newwords_20261209.py prepare
+
+      - name: Start the original local Victoria Kokoro voice server
+        run: |
+          docker run -d --name wortflip-victoria-newwords \
+            -e KOKOROTTS_DEVICE=cpu \
+            -p 127.0.0.1:7860:7860 \
+            ghcr.io/hangry-labs/kokorotts:v1.0_tiny
+          python3 - <<'PYCODE'
+          import time,urllib.request
+          for i in range(120):
+              try:
+                  with urllib.request.urlopen('http://127.0.0.1:7860/health/ready',timeout=5) as r:
+                      if r.status==200:
+                          print('Victoria df_victoria speech server ready');break
+              except Exception: pass
+              time.sleep(5)
+          else: raise SystemExit('Victoria server did not start')
+          PYCODE
+
+      - name: Record German vocabulary and example sentences with df_victoria
+        run: python3 /tmp/wortflip_newwords_20261209.py record
+
+      - name: Verify the new pictures, audio, data, existing cards and JavaScript
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 /tmp/wortflip_newwords_20261209.py verify
+          python3 tests/validate_repo.py
+          python3 -m compileall -q scripts tests
+
+      - name: Commit only the new library and its verified assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html sw.js data/newwords-cards.json \
+            images/newwords-*.webp audio/bonus/newwords/*.mp3 \
+            audio/tracks.json tests/validate_repo.py tests/wortflip.spec.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add duplicate-free B1 words with illustrated flashcards and Victoria recordings'
+            git push origin HEAD:main
+          else
+            echo 'All new-word cards and Victoria recordings are already installed.'
+          fi
+
+      - name: Start gated GitHub Pages CI after the workflow-generated commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run ci.yml --ref main
+          echo 'Triggered existing validation, browser tests and Pages deployment.'
+
+      - name: Victoria diagnostic logs on error
+        if: failure()
+        run: docker logs --tail=80 wortflip-victoria-newwords || true
