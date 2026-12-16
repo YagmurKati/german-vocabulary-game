@@ -283,6 +283,21 @@ html[data-theme="dark"] #listen-toggle{background:#2f2950;color:#e8dcff;border-c
 .listen-by-level-details .listen-options>label{display:flex;flex-direction:column;gap:6px;max-width:100%}
 .listen-by-level-details .listen-options select{max-width:100%;min-width:0}
 @media(max-width:680px){.listen-unified-long{padding:5px}.listen-by-level-details{padding:10px}}
+
+/* wortflip-compact-flashcards-v1 */
+/* Shorter card; keep tall/long German phrases readable by using min-height. */
+.flashcard, .flashcard.flipped {
+  min-height: 165px;
+  padding: 18px 14px;
+}
+/* Hide "ENGLISH · PROMPT" / "DEUTSCH · ANSWER" on both sides. */
+.flashcard .lang { display: none !important; }
+/* Keep the tap instruction, but bring it closer to the word. */
+.flashcard .help { margin-top: 10px; }
+@media (max-width: 680px) {
+  .flashcard { min-height: 125px; padding: 13px 10px; }
+  .flashcard.flipped { min-height: 105px; padding: 11px 10px; }
+}
 </style>
 </head>
 <body>
