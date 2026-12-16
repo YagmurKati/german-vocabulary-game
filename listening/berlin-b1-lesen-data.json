@@ -1,0 +1,1164 @@
+{
+  "version": 1,
+  "title": "Berliner Sprachtest für die Einbürgerung B1 · Lesen",
+  "basedOn": "Berlin VHS 2025 official model test structure",
+  "examTimeMinutes": 30,
+  "scoreWeights": {
+    "anzeigen": 2.5,
+    "richtigFalschEach": 1,
+    "ueberschrift": 2.5
+  },
+  "source": "https://www.berlin.de/vhs/_assets/marzahn-hellersdorf/20250515_final_modelltest.pdf",
+  "vocab": [
+    {
+      "topic": "Zeit & Termine",
+      "de": "die Anmeldefrist",
+      "en": "registration deadline",
+      "example": "Die Anmeldefrist endet am Freitag.",
+      "exampleEn": "The registration deadline ends on Friday.",
+      "note": "A deadline is a final date, not the first day of registration.",
+      "emoji": "📅"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "die Teilnahmegebühr",
+      "en": "participation fee",
+      "example": "Die Teilnahmegebühr beträgt 15 Euro.",
+      "exampleEn": "The participation fee is 15 euros.",
+      "note": "Not the same as kostenlos (free of charge).",
+      "emoji": "💶"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "einhalten",
+      "en": "to meet (a deadline or rule)",
+      "example": "Bitte halten Sie die Frist ein.",
+      "exampleEn": "Please meet the deadline.",
+      "note": "A person can miss the deadline even if they have already filled out a form.",
+      "emoji": "⏱️"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "nachträglich",
+      "en": "afterwards; subsequently",
+      "example": "Eine nachträgliche Anmeldung ist nicht möglich.",
+      "exampleEn": "Late registration is not possible.",
+      "note": "A negative statement changes the entire offer.",
+      "emoji": "⌛"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "der Ersatztermin",
+      "en": "alternative appointment",
+      "example": "Bei Krankheit bekommen Sie einen Ersatztermin.",
+      "exampleEn": "If you are ill, you will get an alternative appointment.",
+      "note": "A replacement date is not the original appointment.",
+      "emoji": "🗓️"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "verbindlich",
+      "en": "binding; definite",
+      "example": "Die Anmeldung ist verbindlich.",
+      "exampleEn": "Registration is binding.",
+      "note": "Often means you cannot cancel without consequences.",
+      "emoji": "🔐"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "unverbindlich",
+      "en": "non-binding",
+      "example": "Das erste Beratungsgespräch ist unverbindlich.",
+      "exampleEn": "The first consultation is non-binding.",
+      "note": "Opposite of verbindlich.",
+      "emoji": "🔓"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "gültig bis",
+      "en": "valid until",
+      "example": "Der Gutschein ist bis Ende Mai gültig.",
+      "exampleEn": "The voucher is valid until the end of May.",
+      "note": "Pay attention to the final day.",
+      "emoji": "🎫"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "ab sofort",
+      "en": "effective immediately",
+      "example": "Die neuen Öffnungszeiten gelten ab sofort.",
+      "exampleEn": "The new opening hours apply immediately.",
+      "note": "Not from next week.",
+      "emoji": "⚡"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "bis einschließlich",
+      "en": "up to and including",
+      "example": "Das Büro bleibt bis einschließlich Montag geschlossen.",
+      "exampleEn": "The office remains closed through Monday.",
+      "note": "Monday is INCLUDED in the closure.",
+      "emoji": "🗓️"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "spätestens am",
+      "en": "no later than (date)",
+      "example": "Die Bewerbung muss spätestens am 12. Juni ankommen.",
+      "exampleEn": "The application must arrive by June 12 at the latest.",
+      "note": "Spätestens sets a deadline, not a starting date.",
+      "emoji": "📮"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "frühestens ab",
+      "en": "no earlier than",
+      "example": "Frühestens ab September gibt es wieder freie Plätze.",
+      "exampleEn": "New places are available no earlier than September.",
+      "note": "It might start later.",
+      "emoji": "🗓️"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "jeweils",
+      "en": "each time; respectively",
+      "example": "Die Beratung findet jeweils dienstags statt.",
+      "exampleEn": "Consultation takes place on Tuesdays each week.",
+      "note": "Check recurring opening times.",
+      "emoji": "🔁"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "ausnahmsweise",
+      "en": "exceptionally",
+      "example": "Ausnahmsweise ist die Bibliothek am Sonntag geöffnet.",
+      "exampleEn": "The library is exceptionally open on Sunday.",
+      "note": "This is not the usual schedule.",
+      "emoji": "⭐"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "vorübergehend",
+      "en": "temporarily",
+      "example": "Die Straße ist vorübergehend gesperrt.",
+      "exampleEn": "The street is temporarily closed.",
+      "note": "Contrast with dauerhaft: permanently.",
+      "emoji": "🚧"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "dauerhaft",
+      "en": "permanently",
+      "example": "Der Eingang ist dauerhaft geschlossen.",
+      "exampleEn": "The entrance is permanently closed.",
+      "note": "Not the same as vorübergehend.",
+      "emoji": "🚪"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "zunächst",
+      "en": "at first; initially",
+      "example": "Zunächst füllen Sie das Formular aus.",
+      "exampleEn": "First, fill out the form.",
+      "note": "Marks the first step, not the final step.",
+      "emoji": "1️⃣"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "anschließend",
+      "en": "afterwards; subsequently",
+      "example": "Anschließend geben Sie das Formular ab.",
+      "exampleEn": "Afterwards you hand in the form.",
+      "note": "Marks a later step in the sequence.",
+      "emoji": "2️⃣"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "inzwischen",
+      "en": "in the meantime; by now",
+      "example": "Inzwischen gibt es auch Abendkurse.",
+      "exampleEn": "By now there are evening courses too.",
+      "note": "Signals a change since earlier.",
+      "emoji": "🕓"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "bis auf Weiteres",
+      "en": "until further notice",
+      "example": "Das Schwimmbad bleibt bis auf Weiteres geschlossen.",
+      "exampleEn": "The pool remains closed until further notice.",
+      "note": "No exact reopening date is given.",
+      "emoji": "🏊"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "unter der Woche",
+      "en": "during the working week",
+      "example": "Unter der Woche ist das Büro länger geöffnet.",
+      "exampleEn": "During the week, the office stays open longer.",
+      "note": "Distinguish weekdays from weekends.",
+      "emoji": "🏢"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "werktags",
+      "en": "on working days",
+      "example": "Werktags beginnt der Kurs um acht Uhr.",
+      "exampleEn": "On working days, the course begins at eight.",
+      "note": "In German notices, Werktag can include Saturday; check the context.",
+      "emoji": "🗓️"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "außerhalb der Öffnungszeiten",
+      "en": "outside opening hours",
+      "example": "Außerhalb der Öffnungszeiten erreichen Sie uns per E-Mail.",
+      "exampleEn": "Outside opening hours, you can contact us by email.",
+      "note": "Email access does not mean in-person service is open.",
+      "emoji": "📧"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "im Voraus",
+      "en": "in advance",
+      "example": "Bitte bezahlen Sie die Gebühr im Voraus.",
+      "exampleEn": "Please pay the fee in advance.",
+      "note": "Payment happens before the service.",
+      "emoji": "💳"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "nach Vereinbarung",
+      "en": "by arrangement; by appointment",
+      "example": "Termine am Freitag sind nur nach Vereinbarung möglich.",
+      "exampleEn": "Friday appointments are only available by arrangement.",
+      "note": "Do not confuse with open walk-in hours.",
+      "emoji": "📞"
+    },
+    {
+      "topic": "Zeit & Termine",
+      "de": "ohne Voranmeldung",
+      "en": "without advance registration",
+      "example": "Sie können ohne Voranmeldung vorbeikommen.",
+      "exampleEn": "You can come without advance registration.",
+      "note": "Different from ohne Anmeldung on the day itself.",
+      "emoji": "🚶"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "nur mit Anmeldung",
+      "en": "only with registration",
+      "example": "Die Führung ist nur mit Anmeldung möglich.",
+      "exampleEn": "The guided tour is only available with registration.",
+      "note": "A condition: you must register.",
+      "emoji": "📝"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "unter bestimmten Voraussetzungen",
+      "en": "under certain conditions",
+      "example": "Unter bestimmten Voraussetzungen erhalten Sie eine Ermäßigung.",
+      "exampleEn": "You can receive a discount under certain conditions.",
+      "note": "Not everybody qualifies.",
+      "emoji": "🔎"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "vorausgesetzt, dass",
+      "en": "provided that",
+      "example": "Sie dürfen teilnehmen, vorausgesetzt, dass Sie angemeldet sind.",
+      "exampleEn": "You may participate provided you have registered.",
+      "note": "Read the condition after dass carefully.",
+      "emoji": "✅"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "nur wenn",
+      "en": "only if",
+      "example": "Sie bekommen den Preis nur, wenn Sie einen Ausweis zeigen.",
+      "exampleEn": "You get the price only if you show an ID.",
+      "note": "Unlike wenn, nur wenn means a strict condition.",
+      "emoji": "🔒"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "sofern",
+      "en": "as long as; provided that",
+      "example": "Die Fahrt findet statt, sofern das Wetter gut ist.",
+      "exampleEn": "The trip takes place provided the weather is good.",
+      "note": "The activity is conditional.",
+      "emoji": "☀️"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "andernfalls",
+      "en": "otherwise",
+      "example": "Bitte kommen Sie pünktlich; andernfalls verfällt Ihr Termin.",
+      "exampleEn": "Please arrive on time; otherwise your appointment expires.",
+      "note": "Signals a consequence if the condition fails.",
+      "emoji": "⚠️"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "es sei denn",
+      "en": "unless",
+      "example": "Die Veranstaltung ist kostenlos, es sei denn, Sie bestellen Essen.",
+      "exampleEn": "The event is free unless you order food.",
+      "note": "Exceptions can make a true/false answer false.",
+      "emoji": "🍽️"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "ausgenommen",
+      "en": "except; excluded",
+      "example": "Alle dürfen kommen, Kinder unter sechs Jahren ausgenommen.",
+      "exampleEn": "Everyone may come, except children under six.",
+      "note": "The excluded group cannot participate.",
+      "emoji": "🚫"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "ausschließlich",
+      "en": "exclusively; only",
+      "example": "Die Beratung findet ausschließlich online statt.",
+      "exampleEn": "Consultation takes place exclusively online.",
+      "note": "The word excludes other formats.",
+      "emoji": "💻"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "kostenpflichtig",
+      "en": "subject to a fee",
+      "example": "Die Teilnahme an der Führung ist kostenpflichtig.",
+      "exampleEn": "There is a fee to join the guided tour.",
+      "note": "Opposite of kostenfrei.",
+      "emoji": "💶"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "kostenfrei",
+      "en": "free of charge",
+      "example": "Kinder bis zwölf Jahre fahren kostenfrei.",
+      "exampleEn": "Children up to age twelve travel free of charge.",
+      "note": "Read the age limit exactly.",
+      "emoji": "🆓"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "gegen Gebühr",
+      "en": "for a fee",
+      "example": "Kopien bekommen Sie gegen Gebühr.",
+      "exampleEn": "You can get copies for a fee.",
+      "note": "Means payment is required.",
+      "emoji": "🪙"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "die Ermäßigung",
+      "en": "discount; reduced charge",
+      "example": "Studierende bekommen eine Ermäßigung.",
+      "exampleEn": "Students receive a discount.",
+      "note": "A discount is not automatically free.",
+      "emoji": "🏷️"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "der ermäßigte Preis",
+      "en": "reduced price",
+      "example": "Der ermäßigte Preis gilt nur für Schülerinnen und Schüler.",
+      "exampleEn": "The reduced price applies only to schoolchildren.",
+      "note": "Read who is eligible.",
+      "emoji": "🎟️"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "verpflichtend",
+      "en": "mandatory; compulsory",
+      "example": "Die Teilnahme am Einführungskurs ist verpflichtend.",
+      "exampleEn": "Participation in the introductory course is compulsory.",
+      "note": "Opposite of freiwillig.",
+      "emoji": "📋"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "freiwillig",
+      "en": "voluntary",
+      "example": "Die Teilnahme an der Umfrage ist freiwillig.",
+      "exampleEn": "Taking part in the survey is voluntary.",
+      "note": "No requirement to participate.",
+      "emoji": "🙋"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "die Regelung",
+      "en": "regulation; arrangement",
+      "example": "Die neue Regelung gilt ab April.",
+      "exampleEn": "The new regulation applies from April.",
+      "note": "Check when the rule starts.",
+      "emoji": "📜"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "betroffen",
+      "en": "affected",
+      "example": "Von der Sperrung sind zwei Buslinien betroffen.",
+      "exampleEn": "Two bus lines are affected by the closure.",
+      "note": "Not necessarily every line.",
+      "emoji": "🚌"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "verschoben",
+      "en": "postponed",
+      "example": "Der Vortrag wurde auf nächsten Dienstag verschoben.",
+      "exampleEn": "The talk was postponed until next Tuesday.",
+      "note": "The event is delayed, not necessarily cancelled.",
+      "emoji": "📆"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "entfallen",
+      "en": "be cancelled; be omitted",
+      "example": "Heute entfällt die letzte Unterrichtsstunde.",
+      "exampleEn": "The last lesson is cancelled today.",
+      "note": "Synonym in this context: fällt aus.",
+      "emoji": "🚫"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "die Bekanntmachung",
+      "en": "public notice; announcement",
+      "example": "Die Bekanntmachung hängt am Eingang.",
+      "exampleEn": "The notice is posted at the entrance.",
+      "note": "Not all announcements are letters.",
+      "emoji": "📣"
+    },
+    {
+      "topic": "Bedingungen & Ausnahmen",
+      "de": "darauf hinweisen",
+      "en": "point out; draw attention to",
+      "example": "Die Schule weist auf die neuen Regeln hin.",
+      "exampleEn": "The school draws attention to the new rules.",
+      "note": "Find what the reader is being warned about.",
+      "emoji": "☝️"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "hingegen",
+      "en": "whereas; by contrast",
+      "example": "Morgens ist es ruhig, abends hingegen sehr voll.",
+      "exampleEn": "It is quiet in the morning, whereas in the evening it is crowded.",
+      "note": "Two contrasting facts.",
+      "emoji": "↔️"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "dennoch",
+      "en": "nevertheless",
+      "example": "Die Preise steigen, dennoch kommen viele Gäste.",
+      "exampleEn": "Prices are rising; nevertheless many guests come.",
+      "note": "The second statement may contradict expectations.",
+      "emoji": "🔀"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "allerdings",
+      "en": "however; nevertheless",
+      "example": "Der Eintritt ist frei, allerdings muss man sich anmelden.",
+      "exampleEn": "Admission is free; however, you must register.",
+      "note": "The second clause limits the first.",
+      "emoji": "⚠️"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "im Gegensatz zu",
+      "en": "in contrast to",
+      "example": "Im Gegensatz zum Bus fährt die Bahn nachts.",
+      "exampleEn": "Unlike the bus, the train runs at night.",
+      "note": "Pay attention to which option has the feature.",
+      "emoji": "⚖️"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "dagegen",
+      "en": "by contrast; on the other hand",
+      "example": "Am Samstag ist geöffnet, am Sonntag dagegen nicht.",
+      "exampleEn": "It is open on Saturday, but not on Sunday.",
+      "note": "The contrast reverses the statement.",
+      "emoji": "↔️"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "aufgrund",
+      "en": "due to; because of",
+      "example": "Aufgrund von Bauarbeiten fällt der Zug aus.",
+      "exampleEn": "The train is cancelled due to construction.",
+      "note": "Indicates the reason, not the result.",
+      "emoji": "🏗️"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "folglich",
+      "en": "consequently",
+      "example": "Es gibt keine Plätze mehr; folglich ist die Anmeldung geschlossen.",
+      "exampleEn": "There are no places left; consequently registration is closed.",
+      "note": "Signals a logical result.",
+      "emoji": "➡️"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "tatsächlich",
+      "en": "in fact; actually",
+      "example": "Tatsächlich waren nur zwanzig Personen da.",
+      "exampleEn": "In fact, only twenty people attended.",
+      "note": "May correct an earlier expectation.",
+      "emoji": "🔍"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "knapp",
+      "en": "just under; almost",
+      "example": "Knapp fünfzig Personen haben sich angemeldet.",
+      "exampleEn": "Just under fifty people registered.",
+      "note": "Knapp 50 means fewer than 50, not more.",
+      "emoji": "📊"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "höchstens",
+      "en": "at most",
+      "example": "Sie dürfen höchstens zwei Gäste mitbringen.",
+      "exampleEn": "You may bring at most two guests.",
+      "note": "Not three guests.",
+      "emoji": "2️⃣"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "mehr als",
+      "en": "more than",
+      "example": "Mehr als hundert Menschen kamen zur Veranstaltung.",
+      "exampleEn": "More than one hundred people came to the event.",
+      "note": "Over a hundred, not exactly a hundred.",
+      "emoji": "📈"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "weniger als",
+      "en": "fewer / less than",
+      "example": "Weniger als zehn Plätze sind frei.",
+      "exampleEn": "Fewer than ten places remain.",
+      "note": "Could be 9 or fewer.",
+      "emoji": "📉"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "fast alle",
+      "en": "almost everyone; almost all",
+      "example": "Fast alle Teilnehmenden waren zufrieden.",
+      "exampleEn": "Almost all participants were satisfied.",
+      "note": "Almost all does not mean every single person.",
+      "emoji": "👥"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "die Minderheit",
+      "en": "minority",
+      "example": "Nur eine Minderheit bevorzugt die Onlineberatung.",
+      "exampleEn": "Only a minority prefer online advice.",
+      "note": "Opposite of Mehrheit.",
+      "emoji": "👤"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "jede zweite Person",
+      "en": "every second person",
+      "example": "Jede zweite Person nutzt das Fahrrad.",
+      "exampleEn": "Every second person uses a bicycle.",
+      "note": "Means approximately 50%, not two people.",
+      "emoji": "🚲"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "im Durchschnitt",
+      "en": "on average",
+      "example": "Im Durchschnitt dauert der Weg 25 Minuten.",
+      "exampleEn": "On average, the journey takes 25 minutes.",
+      "note": "An average does not describe every journey.",
+      "emoji": "📉"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "zunehmend",
+      "en": "increasingly",
+      "example": "Die Menschen nutzen zunehmend digitale Angebote.",
+      "exampleEn": "People are increasingly using digital services.",
+      "note": "Signals an upward trend.",
+      "emoji": "📈"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "zurückgehen",
+      "en": "to decrease; decline",
+      "example": "Die Zahl der Anmeldungen ist zurückgegangen.",
+      "exampleEn": "The number of registrations has decreased.",
+      "note": "Opposite of ansteigen.",
+      "emoji": "📉"
+    },
+    {
+      "topic": "Zahlen & Aussagen",
+      "de": "ansteigen",
+      "en": "to increase; rise",
+      "example": "Die Mieten sind im vergangenen Jahr angestiegen.",
+      "exampleEn": "Rents rose last year.",
+      "note": "Distinguish rising from falling.",
+      "emoji": "📈"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Überschrift",
+      "en": "headline; title",
+      "example": "Welche Überschrift passt zum ganzen Artikel?",
+      "exampleEn": "Which headline fits the entire article?",
+      "note": "Pick the main idea, not one isolated detail.",
+      "emoji": "📰"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Hauptaussage",
+      "en": "main point; central claim",
+      "example": "Die Hauptaussage steht oft nicht im ersten Satz.",
+      "exampleEn": "The main point is often not in the first sentence.",
+      "note": "Consider the full text.",
+      "emoji": "🎯"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Behauptung",
+      "en": "statement; claim",
+      "example": "Prüfen Sie, ob die Behauptung im Text steht.",
+      "exampleEn": "Check whether the claim appears in the text.",
+      "note": "Do not add outside assumptions.",
+      "emoji": "❓"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "behaupten",
+      "en": "to claim; assert",
+      "example": "Der Bericht behauptet, die Kosten seien gesunken.",
+      "exampleEn": "The report claims the costs have fallen.",
+      "note": "Claims are not automatically proven.",
+      "emoji": "💬"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Kernaussage",
+      "en": "core message",
+      "example": "Welche Kernaussage beschreibt den gesamten Text?",
+      "exampleEn": "Which core message describes the entire text?",
+      "note": "Focus on the repeated central theme.",
+      "emoji": "🧠"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "ableiten aus",
+      "en": "to infer from",
+      "example": "Die Antwort lässt sich aus dem zweiten Absatz ableiten.",
+      "exampleEn": "The answer can be inferred from the second paragraph.",
+      "note": "Infer only what the text supports.",
+      "emoji": "🧩"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Beratungsstelle",
+      "en": "advice centre",
+      "example": "Die Beratungsstelle hilft bei Fragen zum Antrag.",
+      "exampleEn": "The advice centre helps with questions about the application.",
+      "note": "Not necessarily the office that decides the application.",
+      "emoji": "🏢"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Erreichbarkeit",
+      "en": "accessibility; availability",
+      "example": "Die Erreichbarkeit der Praxis ist abends eingeschränkt.",
+      "exampleEn": "The practice is harder to reach in the evenings.",
+      "note": "Can refer to reaching a place or person.",
+      "emoji": "📞"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "der barrierefreie Zugang",
+      "en": "step-free accessible entrance",
+      "example": "Der barrierefreie Zugang liegt auf der Rückseite.",
+      "exampleEn": "The accessible entrance is at the back.",
+      "note": "Accessibility may be via a different door.",
+      "emoji": "♿"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die gemeinnützige Organisation",
+      "en": "nonprofit organisation",
+      "example": "Die gemeinnützige Organisation bietet kostenlose Beratung.",
+      "exampleEn": "The nonprofit organisation offers free advice.",
+      "note": "Gemeinnützig does not automatically make all its services free.",
+      "emoji": "🤝"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Förderung",
+      "en": "funding; support",
+      "example": "Die Stadt bietet Förderung für Sprachkurse an.",
+      "exampleEn": "The city offers funding for language courses.",
+      "note": "Support may be financial or practical.",
+      "emoji": "🌱"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Antragstellung",
+      "en": "submission of an application",
+      "example": "Die Antragstellung ist ab Januar online möglich.",
+      "exampleEn": "Submitting applications online is possible from January.",
+      "note": "Not the date when a decision is issued.",
+      "emoji": "📝"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "der Antragseingang",
+      "en": "receipt of an application",
+      "example": "Sie bekommen eine Nachricht über den Antragseingang.",
+      "exampleEn": "You receive a notification that your application arrived.",
+      "note": "Receipt does not mean approval.",
+      "emoji": "📨"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "sich eignen für",
+      "en": "be suitable for",
+      "example": "Der Kurs eignet sich für Anfängerinnen und Anfänger.",
+      "exampleEn": "The course is suitable for beginners.",
+      "note": "Check who the offer is designed for.",
+      "emoji": "🧩"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "die Befragung",
+      "en": "survey; questioning",
+      "example": "An der Befragung nahmen 300 Menschen teil.",
+      "exampleEn": "Three hundred people took part in the survey.",
+      "note": "Participants are not the whole population.",
+      "emoji": "📊"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "im Vergleich zu",
+      "en": "compared with",
+      "example": "Im Vergleich zum Vorjahr gab es mehr Besucher.",
+      "exampleEn": "Compared with last year, there were more visitors.",
+      "note": "Find the comparison year.",
+      "emoji": "📊"
+    },
+    {
+      "topic": "Texte verstehen",
+      "de": "der Zweck",
+      "en": "purpose",
+      "example": "Der Zweck der Aktion ist, Energie zu sparen.",
+      "exampleEn": "The purpose of the campaign is to save energy.",
+      "note": "The purpose is not always the result.",
+      "emoji": "🎯"
+    }
+  ],
+  "tests": [
+    {
+      "title": "Termine & Bürgerbüro",
+      "ad": {
+        "situation": "Sie möchten Ihren Personalausweis erneuern. Sie suchen eine Stelle, bei der Sie einen Termin für den Antrag buchen können.",
+        "options": [
+          "Kopierladen am Markt: Wir drucken Bewerbungen und kopieren Ausweise. Geöffnet täglich 9 bis 19 Uhr. Keine Behördenleistungen.",
+          "Bürgerbüro Nord: Beantragen Sie hier Ihren Personalausweis. Bitte buchen Sie vor dem Besuch einen Termin über unser Onlineportal. Bringen Sie Ihr altes Dokument und ein Foto mit.",
+          "Berlin entdecken: Wir bieten Stadtführungen durch historische Rathäuser. Treffpunkt am Sonntag um 14 Uhr. Anmeldung per E-Mail."
+        ],
+        "answer": 1,
+        "why": "Only the Bürgerbüro offers the ID application service and appointment booking; copying services do not issue identity documents."
+      },
+      "article": {
+        "title": "Neue Termine im Bürgerbüro",
+        "text": "Das Bürgerbüro in der Lindenstraße hat seine Terminvergabe verändert. Seit Montag können Besucherinnen und Besucher ihre Termine nur noch online buchen. Wer dabei Hilfe braucht, kann dienstags zwischen 10 und 12 Uhr kostenlos die Telefonberatung nutzen. Für manche Dokumente müssen trotzdem Gebühren bezahlt werden. Am Donnerstag ist das Büro nun bis 19 Uhr geöffnet, damit auch Berufstätige einen Termin wahrnehmen können. Neu ist außerdem eine kurze Videoberatung, bei der allgemeine Fragen beantwortet werden. Allerdings kann man bei dieser Beratung keinen Ausweis beantragen: Dafür ist weiterhin ein persönlicher Besuch nötig. Für die Abholung fertiger Dokumente ist keine zusätzliche Buchung erforderlich. Das Amt empfiehlt, vor dem Besuch die benötigten Unterlagen auf seiner Internetseite zu prüfen.",
+        "statements": [
+          {
+            "text": "Alle Termine für Anträge werden jetzt im Internet gebucht.",
+            "answer": true,
+            "why": "The article says applications are booked online only."
+          },
+          {
+            "text": "Jeder Besuch im Bürgerbüro ist kostenlos.",
+            "answer": false,
+            "why": "Some documents still have fees."
+          },
+          {
+            "text": "Donnerstags können Berufstätige auch am Abend kommen.",
+            "answer": true,
+            "why": "Thursday opening hours extend until 19:00."
+          },
+          {
+            "text": "Einen Ausweis kann man jetzt während der Videoberatung beantragen.",
+            "answer": false,
+            "why": "Video consultations do not replace in-person applications."
+          }
+        ]
+      },
+      "headline": {
+        "text": "Viele Städte bieten inzwischen digitale Formulare für ihre Bürgerinnen und Bürger an. Das spart häufig Zeit, denn man muss nicht für jede Frage zum Amt fahren. Trotzdem möchten einige Menschen weiterhin persönlich beraten werden. Besonders ältere Personen haben manchmal Schwierigkeiten mit Onlineformularen. Daher setzen die Verwaltungen zunehmend auf beide Möglichkeiten: einfache Anträge im Internet und persönliche Hilfe vor Ort. In einigen Stadtteilen erklären Ehrenamtliche außerdem, wie man digitale Dienste benutzt. Ziel ist nicht, alle Büros zu schließen, sondern die Angebote leichter zugänglich zu machen.",
+        "options": [
+          "Bürgerbüros werden vollständig geschlossen",
+          "Digital und persönlich: zwei Wege zum Amt",
+          "Alle Anträge müssen persönlich gestellt werden"
+        ],
+        "answer": 1,
+        "why": "The text focuses on combining digital services with in-person help, not eliminating one of them."
+      }
+    },
+    {
+      "title": "Gesundheit & Beratung",
+      "ad": {
+        "situation": "Nach einer Verletzung brauchen Sie Physiotherapie. Sie können nur nach der Arbeit am Abend kommen.",
+        "options": [
+          "Physiotherapie am Platz: Behandlung nach ärztlicher Verordnung. Termine montags bis donnerstags auch bis 20 Uhr. Bitte vorher anrufen.",
+          "Krankenhaus Mitte: Unsere Notaufnahme ist rund um die Uhr für dringende medizinische Notfälle geöffnet. Keine regelmäßige Physiotherapie.",
+          "Fit im Park: Jeden Morgen gemeinsames Yoga und leichtes Training. Keine medizinische Behandlung. Ohne Anmeldung."
+        ],
+        "answer": 0,
+        "why": "The physiotherapy practice offers the requested medical treatment and evening appointments; exercise courses and emergency care are different services."
+      },
+      "article": {
+        "title": "Gesundheitsberatung im Kiez",
+        "text": "Im Stadtteilzentrum gibt es seit April ein neues Beratungsangebot für ältere Menschen. Wer mindestens 60 Jahre alt ist und im Bezirk wohnt, kann sich dort kostenlos über Bewegung, Ernährung und Angebote in der Nachbarschaft informieren. Die Beratung findet jeden Mittwoch statt. Eine Anmeldung ist erforderlich, weil nur wenige Termine frei sind. Es geht nicht darum, Krankheiten zu untersuchen oder Medikamente zu verschreiben. Wer Beschwerden hat, soll weiterhin seine Arztpraxis aufsuchen. Viele Besucherinnen und Besucher finden es hilfreich, sich über Spaziergruppen und gemeinsame Kochkurse zu informieren. Einige Gruppen treffen sich am Wochenende, andere unter der Woche. Die Beratungsstelle ist mit der Straßenbahn gut erreichbar; ein barrierefreier Eingang befindet sich hinter dem Gebäude.",
+        "statements": [
+          {
+            "text": "Die Beratung richtet sich an Personen ab 60 Jahren aus dem Bezirk.",
+            "answer": true,
+            "why": "The article explicitly gives both the age and residence requirements."
+          },
+          {
+            "text": "Für die Beratung muss man eine Gebühr bezahlen.",
+            "answer": false,
+            "why": "The text says kostenlos."
+          },
+          {
+            "text": "Man kann ohne Termin vorbeikommen.",
+            "answer": false,
+            "why": "Registration is required."
+          },
+          {
+            "text": "Die Beratungsstelle verschreibt bei Bedarf Medikamente.",
+            "answer": false,
+            "why": "It does not prescribe medicine."
+          }
+        ]
+      },
+      "headline": {
+        "text": "Viele Berufstätige sitzen täglich mehrere Stunden vor dem Bildschirm. Fachleute empfehlen deshalb, regelmäßig aufzustehen und sich kurz zu bewegen. Schon ein kleiner Spaziergang in der Mittagspause oder ein paar Minuten Treppensteigen können helfen, sich wacher zu fühlen. Nicht jede Person hat Zeit für ein langes Sporttraining, aber kurze Bewegungspausen lassen sich oft leichter in den Alltag einbauen. Wer im Homeoffice arbeitet, kann sich zum Beispiel einen Wecker stellen. Wichtig ist, die Bewegung regelmäßig zu wiederholen, statt nur einmal pro Woche aktiv zu sein.",
+        "options": [
+          "Bildschirmarbeit wird bald verboten",
+          "Kleine Bewegungspausen im Arbeitsalltag",
+          "Sport ist nur am Wochenende sinnvoll"
+        ],
+        "answer": 1,
+        "why": "The article repeatedly recommends short, regular activity breaks during the working day."
+      }
+    },
+    {
+      "title": "Bahn, Bus & Verkehr",
+      "ad": {
+        "situation": "Sie möchten ein gebrauchtes Fahrrad für höchstens 80 Euro kaufen. Sie brauchen kein Fahrrad zum Mieten.",
+        "options": [
+          "City-Rad: Moderne Fahrräder tageweise mieten. 8 Euro pro Tag, Rückgabe am Abend. Kein Verkauf.",
+          "Radwerkstatt: Wir reparieren Fahrräder und zeigen Ihnen in Kursen, wie Sie einen Reifen wechseln. Keine Fahrräder zum Verkauf.",
+          "Fahrradbörse am Bahnhof: Geprüfte gebrauchte Fahrräder ab 65 Euro. Verkauf samstags 10 bis 16 Uhr. Probefahrt möglich."
+        ],
+        "answer": 2,
+        "why": "The situation requires a purchase at most €80; the bicycle market sells second-hand bikes from €65."
+      },
+      "article": {
+        "title": "Änderungen an der Straßenbahnlinie M4",
+        "text": "Wegen Bauarbeiten fährt die Straßenbahnlinie M4 vom 1. bis 15. Mai abends nur bis 21 Uhr. Danach werden bis zum Ende des Tages Ersatzbusse eingesetzt. Tagsüber bleibt der normale Fahrplan bestehen. Die Ersatzbusse halten nicht an jeder bisherigen Haltestelle; an der Station Rathausplatz befindet sich die Ersatzhaltestelle 200 Meter weiter in der Nebenstraße. Fahrgäste benötigen kein zusätzliches Ticket: Ihre gültigen Fahrscheine gelten auch im Ersatzverkehr. Am Feiertag am 1. Mai fahren die Busse nach dem Sonntagsfahrplan. Die Verkehrsbetriebe bitten alle Fahrgäste, vor der Fahrt die aktuellen Verbindungen in der App zu prüfen. Wer ein Fahrrad mitnehmen möchte, sollte beachten, dass dies in den Ersatzbussen nicht möglich ist.",
+        "statements": [
+          {
+            "text": "Tagsüber fährt die Linie M4 weiterhin wie gewohnt.",
+            "answer": true,
+            "why": "The article says the normal daytime schedule remains."
+          },
+          {
+            "text": "Die Bauarbeiten beginnen täglich schon um 19 Uhr mit Ersatzbussen.",
+            "answer": false,
+            "why": "Replacement buses run after 21:00."
+          },
+          {
+            "text": "Für die Ersatzbusse braucht man keine zusätzliche Fahrkarte.",
+            "answer": true,
+            "why": "Regular valid tickets remain valid."
+          },
+          {
+            "text": "Die Ersatzhaltestelle am Rathausplatz ist genau am alten Ort.",
+            "answer": false,
+            "why": "The replacement stop is 200 metres away."
+          }
+        ]
+      },
+      "headline": {
+        "text": "In einer wachsenden Stadt fahren immer mehr Menschen mit Bus und Bahn. Damit die Fahrzeuge abends nicht zu voll werden, plant das Verkehrsunternehmen auf einigen Strecken zusätzliche Verbindungen. Besonders freitags und samstags soll man später noch nach Hause kommen können. Tagsüber ändert sich zunächst nichts. Die neuen Fahrten werden ab Oktober angeboten, wenn genügend Fahrerinnen und Fahrer zur Verfügung stehen. Wer die neuen Fahrpläne sehen möchte, findet sie vor dem Start auf der Internetseite des Unternehmens.",
+        "options": [
+          "Neue Verbindungen am Abend geplant",
+          "Fahrkarten werden im Oktober kostenlos",
+          "Weniger Busse am Wochenende"
+        ],
+        "answer": 0,
+        "why": "The article is about extra evening services; it says nothing about free tickets."
+      }
+    },
+    {
+      "title": "Wohnen & Nachbarschaft",
+      "ad": {
+        "situation": "Sie suchen für Ihre achtjährige Tochter eine Betreuung nach der Schule. Sie benötigen das Angebot montags bis freitags.",
+        "options": [
+          "Feriencamp Abenteuer: Zwei Wochen im August für Jugendliche ab 12 Jahren. Übernachtung inklusive.",
+          "Kreativkurs für Erwachsene: Zeichnen lernen am Mittwochabend. Ohne Kinderbetreuung.",
+          "Schülerclub Sonnenhof: Für Kinder von 6 bis 11 Jahren. Betreuung und Hausaufgabenhilfe jeden Schultag von 13 bis 17 Uhr. Bitte anmelden."
+        ],
+        "answer": 2,
+        "why": "The Schülerclub matches both the child’s age and weekday afternoon care."
+      },
+      "article": {
+        "title": "Ein gemeinsamer Garten im Innenhof",
+        "text": "Die Bewohnerinnen und Bewohner eines Mietshauses möchten gemeinsam einen kleinen Garten im Innenhof anlegen. Beim ersten Treffen am 5. April besprachen sie, welche Pflanzen geeignet sind und wer sich um das Gießen kümmert. Die Hausverwaltung erlaubt das Projekt, solange die Feuerwehrzufahrt frei bleibt. Wer mitmachen möchte, muss sich bis zum 14. April bei der Haussprecherin melden. Die Teilnahme ist kostenlos. Gartengeräte werden aus einem gemeinsamen Fonds bezahlt, den die Hausverwaltung unterstützt. Auch Familien mit Kindern können mithelfen. Haustiere sollen jedoch nicht in die Beete gelassen werden. Für den Sommer ist außerdem ein kleines Nachbarschaftsfest geplant. Dafür werden noch Personen gesucht, die Getränke und Kuchen organisieren möchten.",
+        "statements": [
+          {
+            "text": "Die Hausverwaltung hat den Gemeinschaftsgarten erlaubt.",
+            "answer": true,
+            "why": "Permission was given with the condition that access remains clear."
+          },
+          {
+            "text": "Die Anmeldung ist auch noch am 20. April möglich.",
+            "answer": false,
+            "why": "The deadline is April 14."
+          },
+          {
+            "text": "Alle Teilnehmenden müssen eigenes Werkzeug kaufen.",
+            "answer": false,
+            "why": "Tools are paid from a joint fund."
+          },
+          {
+            "text": "Kinder dürfen sich an dem Projekt beteiligen.",
+            "answer": true,
+            "why": "Families with children may help."
+          }
+        ]
+      },
+      "headline": {
+        "text": "Eine Familie überlegt, aus der Innenstadt in eine kleinere Gemeinde umzuziehen. Dort sind größere Wohnungen häufig günstiger und es gibt mehr Grünflächen. Allerdings müssen viele Berufstätige einen längeren Weg zur Arbeit einplanen. Auch das Freizeitangebot für Jugendliche ist manchmal kleiner als in der Stadt. Deshalb informieren sich die Eltern vor einem Umzug über Schulen, Busverbindungen und Vereine. Sie möchten nicht nur die Miete vergleichen, sondern auch prüfen, wie der Alltag der Familie aussehen würde. Eine Entscheidung haben sie noch nicht getroffen.",
+        "options": [
+          "Alle Familien müssen aufs Land ziehen",
+          "Warum niemand mehr in der Stadt wohnen möchte",
+          "Wohnen außerhalb der Stadt: Chancen und Schwierigkeiten"
+        ],
+        "answer": 2,
+        "why": "The article weighs benefits and drawbacks of moving to a smaller town."
+      }
+    },
+    {
+      "title": "Arbeit & Weiterbildung",
+      "ad": {
+        "situation": "Sie arbeiten werktags und möchten einen vierwöchigen Deutschkurs besuchen, der samstags stattfindet.",
+        "options": [
+          "Deutsch am Samstag: Vier Samstage hintereinander, 9 bis 13 Uhr. Kursgebühr: 35 Euro. Anmeldung bis 3. März.",
+          "Online-Deutsch: Lernen Sie flexibel von zu Hause. Der Kurs dauert sechs Monate und findet nur digital statt.",
+          "Deutsch für Berufstätige: Montags und mittwochs von 18 bis 20 Uhr. Dauer: zehn Wochen."
+        ],
+        "answer": 0,
+        "why": "The Saturday course is the only offer matching both Saturday and four weeks."
+      },
+      "article": {
+        "title": "Fortbildung neben dem Beruf",
+        "text": "Eine Firma in Berlin bietet ihren Beschäftigten seit diesem Jahr zusätzliche Fortbildungen an. Die Kurse zu Computerprogrammen finden zweimal pro Woche nachmittags statt. Wer teilnehmen möchte, muss sich vorher bei der Personalabteilung anmelden. Die Beschäftigten zahlen zunächst selbst, können aber die Hälfte der Kursgebühr zurückbekommen, wenn sie mindestens 80 Prozent des Unterrichts besuchen. Für Personen, die in Teilzeit arbeiten, gibt es auch einen digitalen Abendkurs. Die Geschäftsleitung hofft, dass sich dadurch mehr Mitarbeiterinnen und Mitarbeiter weiterbilden. Besonders das Interesse an Tabellenprogrammen ist groß. Ein Kurs über Bewerbungsgespräche wurde dagegen wegen zu weniger Anmeldungen verschoben. Die Anmeldungen für das nächste Halbjahr beginnen Ende August.",
+        "statements": [
+          {
+            "text": "Alle Fortbildungen sind für Mitarbeitende automatisch kostenlos.",
+            "answer": false,
+            "why": "Participants pay initially and can receive only half back under conditions."
+          },
+          {
+            "text": "Für die Kurse ist eine Anmeldung erforderlich.",
+            "answer": true,
+            "why": "Registration with HR is required."
+          },
+          {
+            "text": "Teilzeitbeschäftigte können auch abends online lernen.",
+            "answer": true,
+            "why": "There is an online evening course for part-time employees."
+          },
+          {
+            "text": "Der Kurs zu Bewerbungsgesprächen findet wie geplant statt.",
+            "answer": false,
+            "why": "It has been postponed due to too few registrations."
+          }
+        ]
+      },
+      "headline": {
+        "text": "Immer mehr Erwachsene lernen neue Computerprogramme, auch wenn sie seit vielen Jahren im Beruf stehen. In Kursen üben sie zum Beispiel, Dokumente zu bearbeiten oder sicher mit Passwörtern umzugehen. Manche Lernende bevorzugen Unterricht in kleinen Gruppen, andere möchten lieber zu Hause Videos ansehen. Bildungseinrichtungen bieten deshalb verschiedene Kursformen an. Entscheidend ist, dass die Teilnehmenden das Gelernte im Alltag anwenden können. Wer regelmäßig übt und Fragen stellt, macht oft schnell Fortschritte.",
+        "options": [
+          "Computerkurse sind nur für Kinder sinnvoll",
+          "Onlinekurse ersetzen alle Schulen",
+          "Digitale Kompetenzen lernen – auch im Erwachsenenalter"
+        ],
+        "answer": 2,
+        "why": "The central theme is adults improving digital skills through different learning formats."
+      }
+    },
+    {
+      "title": "Umwelt & Alltag",
+      "ad": {
+        "situation": "Ihr alter Wasserkocher ist kaputt. Sie möchten das Gerät am Samstag kostenlos abgeben und richtig entsorgen.",
+        "options": [
+          "Technikbörse: Wir kaufen funktionierende Laptops und Smartphones. Samstag geschlossen.",
+          "Recyclinghof West: Annahme alter Elektrogeräte kostenlos. Samstag 8 bis 14 Uhr. Bitte keine Restabfälle mitbringen.",
+          "Reparaturtreff: Wir prüfen kaputte Kleingeräte mittwochs gegen eine freiwillige Spende. Keine Entsorgung."
+        ],
+        "answer": 1,
+        "why": "The recycling centre is open on Saturday and accepts electrical appliances for free disposal."
+      },
+      "article": {
+        "title": "Neue Regeln für die Müllabfuhr",
+        "text": "In einigen Straßen des Bezirks ändern sich ab Juni die Abholtage für Mülltonnen. Die Papiertonnen werden künftig dienstags geleert, die Biotonnen dagegen freitags. Restmüll wird weiterhin montags abgeholt. Wer alte Möbel oder große Elektrogeräte abholen lassen möchte, muss mindestens zwei Wochen vorher online einen Termin buchen. Für kleine Elektrogeräte ist die Abgabe am Recyclinghof kostenlos. An gesetzlichen Feiertagen findet keine reguläre Müllabfuhr statt; die Ersatztermine stehen auf der Internetseite des Entsorgungsbetriebs. Die Verwaltung verteilt in den kommenden Tagen einen neuen Kalender an alle Haushalte. Sie bittet darum, die Tonnen erst am Abend vor dem Abholtermin auf die Straße zu stellen.",
+        "statements": [
+          {
+            "text": "Die Papiertonnen werden ab Juni freitags geleert.",
+            "answer": false,
+            "why": "Paper collection changes to Tuesday."
+          },
+          {
+            "text": "Restmüll wird weiterhin montags abgeholt.",
+            "answer": true,
+            "why": "The Monday collection remains unchanged."
+          },
+          {
+            "text": "Für die Abholung alter Möbel muss man vorher einen Termin buchen.",
+            "answer": true,
+            "why": "A booking at least two weeks in advance is required."
+          },
+          {
+            "text": "An Feiertagen findet die Müllabfuhr ganz normal statt.",
+            "answer": false,
+            "why": "Regular collection does not take place on public holidays."
+          }
+        ]
+      },
+      "headline": {
+        "text": "Bei Stadtfesten wird viel Essen und Trinken verkauft. Früher landeten dabei große Mengen Einwegbecher im Müll. Nun setzen mehrere Veranstalter auf wiederverwendbare Becher. Die Gäste bezahlen beim Kauf eines Getränks ein kleines Pfand und bekommen es zurück, wenn sie den Becher abgeben. Ein Teil der Besucher findet das zunächst ungewohnt. Die Veranstalter berichten jedoch, dass deutlich weniger Abfall entsteht. Für die Reinigung der Becher wird eine gemeinsame Spülstation genutzt. Das System soll künftig auch bei anderen Veranstaltungen ausprobiert werden.",
+        "options": [
+          "Bei Stadtfesten gibt es keine Getränke mehr",
+          "Stadtfeste reduzieren Müll mit Mehrwegbechern",
+          "Das Pfandsystem wurde überall abgeschafft"
+        ],
+        "answer": 1,
+        "why": "The key innovation is reusable deposit cups that reduce waste."
+      }
+    },
+    {
+      "title": "Freizeit & Ehrenamt",
+      "ad": {
+        "situation": "Sie möchten ehrenamtlich ältere Menschen besuchen. Sie haben dienstags und donnerstags am Nachmittag Zeit.",
+        "options": [
+          "Seniorenpflege: Gesucht wird eine ausgebildete Pflegekraft für 30 Stunden pro Woche. Bezahlte Arbeitsstelle.",
+          "Online-Lesekreis: Freiwillige treffen sich einmal monatlich per Video, um Bücher zu besprechen. Keine Hausbesuche.",
+          "Zeit schenken: Wir suchen Freiwillige, die ältere Menschen dienstags und donnerstags zwischen 15 und 17 Uhr besuchen. Kostenloses Vorbereitungstreffen."
+        ],
+        "answer": 2,
+        "why": "The volunteer visiting project matches the times and activity; paid nursing employment is different."
+      },
+      "article": {
+        "title": "Kulturwochenende im Stadtpark",
+        "text": "Am letzten Wochenende im August organisiert der Bezirk ein Kulturfest im Stadtpark. Die Open-Air-Konzerte sind kostenfrei, für die Kunstausstellung im Pavillon wird jedoch eine Eintrittsgebühr erhoben. Am Samstag beginnt das Programm um 11 Uhr mit einem Kinderworkshop. Die Ausstellung öffnet erst um 13 Uhr. Wer an einer Führung teilnehmen möchte, muss sich bis zum Donnerstag davor anmelden, weil nur zwanzig Plätze zur Verfügung stehen. Bei starkem Regen werden die Konzerte in das Kulturhaus verlegt. Das Kinderprogramm findet dagegen auch bei leichtem Regen draußen statt. Die Veranstalter empfehlen, mit Bus und Bahn anzureisen, da in der Nähe nur wenige Parkplätze vorhanden sind.",
+        "statements": [
+          {
+            "text": "Für die Open-Air-Konzerte muss man Eintritt bezahlen.",
+            "answer": false,
+            "why": "The concerts are free; the exhibition is charged."
+          },
+          {
+            "text": "Der Kinderworkshop beginnt am Samstagvormittag.",
+            "answer": true,
+            "why": "It starts Saturday at 11:00."
+          },
+          {
+            "text": "Für die Führung darf man sich noch am Samstag anmelden.",
+            "answer": false,
+            "why": "Registration closes on the preceding Thursday."
+          },
+          {
+            "text": "Bei starkem Regen findet das Konzert im Kulturhaus statt.",
+            "answer": true,
+            "why": "The concerts move indoors in heavy rain."
+          }
+        ]
+      },
+      "headline": {
+        "text": "In einer Berliner Nachbarschaft treffen sich seit einem Jahr junge und ältere Menschen regelmäßig zum gemeinsamen Kochen. Die Jüngeren helfen manchmal bei der Nutzung von Smartphones, während die Älteren ihre Lieblingsrezepte zeigen. Viele Teilnehmende erzählen, dass sie früher kaum Kontakt zu ihren Nachbarn hatten. Inzwischen sind Freundschaften entstanden. Die Treffen werden von Freiwilligen organisiert und sind kostenlos. Die Organisatoren möchten das Angebot ausbauen, weil der Wunsch nach persönlichem Austausch groß ist.",
+        "options": [
+          "Nachbarschaftstreffen kosten immer viel Geld",
+          "Gemeinsame Treffen stärken den Kontakt zwischen Generationen",
+          "Warum Kochen nur für ältere Menschen geeignet ist"
+        ],
+        "answer": 1,
+        "why": "The text is about connecting generations through shared activities, not just cooking."
+      }
+    },
+    {
+      "title": "Familie & Bildung",
+      "ad": {
+        "situation": "Sie suchen für Ihr fünfjähriges Kind einen Schwimmkurs. Sie können samstags am Vormittag kommen.",
+        "options": [
+          "Schwimmen für Schulkinder: Ab sieben Jahren, dienstags 16 bis 17 Uhr. Schwimmabzeichen möglich.",
+          "Wassergewöhnung: Für Kinder von vier bis sechs Jahren, jeden Samstag von 9 bis 10 Uhr. Eltern können am Beckenrand bleiben.",
+          "Fit im Wasser: Wassergymnastik für Erwachsene, sonntags um 11 Uhr. Anmeldung erforderlich."
+        ],
+        "answer": 1,
+        "why": "The water-familiarisation course matches both the age (4–6) and Saturday morning."
+      },
+      "article": {
+        "title": "Frühstück in der Schule",
+        "text": "An einer Grundschule im Bezirk erhalten seit Februar einige Kinder morgens ein kostenloses Frühstück. Das Angebot richtet sich an Familien, die finanzielle Unterstützung benötigen. Die Eltern müssen ihre Kinder vorher anmelden. Jeden Schultag gibt es Brot, Obst und Getränke; einmal pro Woche wird zusätzlich ein warmes Gericht angeboten. Für Kinder, die keine Milchprodukte essen können, gibt es Alternativen. Die Schule arbeitet mit einer gemeinnützigen Organisation zusammen, die Lebensmittel und freiwillige Helferinnen und Helfer bereitstellt. Die Lehrkräfte berichten, dass viele Kinder nach dem Frühstück konzentrierter lernen. Für die Sommerferien ist das Angebot noch nicht geplant. Die Schule möchte zunächst Erfahrungen sammeln und erst danach über eine Fortsetzung entscheiden.",
+        "statements": [
+          {
+            "text": "Das Frühstücksangebot ist für alle Familien ohne Anmeldung offen.",
+            "answer": false,
+            "why": "Only eligible families can use it and registration is required."
+          },
+          {
+            "text": "Es gibt auch Möglichkeiten für Kinder ohne Milchprodukte.",
+            "answer": true,
+            "why": "The text explicitly mentions alternatives."
+          },
+          {
+            "text": "Das Frühstück wird auch in den Sommerferien angeboten.",
+            "answer": false,
+            "why": "There are currently no plans for the summer holiday."
+          },
+          {
+            "text": "Die Schule arbeitet mit einer gemeinnützigen Organisation zusammen.",
+            "answer": true,
+            "why": "A nonprofit provides food and volunteers."
+          }
+        ]
+      },
+      "headline": {
+        "text": "Immer mehr Familien überlegen gemeinsam, wie viel Zeit Kinder mit Smartphone oder Tablet verbringen sollten. Fachleute empfehlen feste Regeln, die zum Alter passen. Wichtig sei außerdem, dass Erwachsene selbst ein gutes Vorbild sind. Statt Geräte grundsätzlich zu verbieten, können Eltern gemeinsam mit ihren Kindern geeignete Inhalte auswählen und über Risiken sprechen. Manche Familien legen zum Beispiel fest, dass beim Essen keine Bildschirme genutzt werden. So bleibt auch Zeit für Gespräche. Entscheidend ist nicht nur die Zahl der Minuten, sondern auch, was Kinder online machen.",
+        "options": [
+          "Klare Regeln helfen Familien beim Umgang mit Medien",
+          "Kinder dürfen ab sofort keine Tablets mehr besitzen",
+          "Alle Eltern müssen dieselbe Bildschirmzeit festlegen"
+        ],
+        "answer": 0,
+        "why": "The central message is age-appropriate rules and discussion, not a complete ban."
+      }
+    }
+  ]
+}
