@@ -1,0 +1,132 @@
+name: Fix Berliner B1 Lesen flashcard English translation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-berlin-b1-lesen-translation-fix
+  cancel-in-progress: false
+
+jobs:
+  fix_lesen_translation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out newest WortFlip main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Make the reverse side show English inside the card
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          
+          page=Path('listening/berlin-b1-lesen.html')
+          if not page.is_file():
+              raise SystemExit('The Berliner B1 Lesen page is not installed yet. Run the Lesen installer first.')
+          html=page.read_text(encoding='utf-8')
+          old="$('flash-word').textContent=card.de;"
+          new="$('flash-word').textContent=revealed?card.en:card.de;$('flash-word').lang=revealed?'en':'de';$('flashcard').setAttribute('aria-label',revealed?'Show German word':'Reveal English meaning');"
+          if html.count(new)==1:
+              print('Lesen flashcard translation is already fixed; no duplicate changes.')
+          elif html.count(old)==1:
+              html=html.replace(old,new,1)
+              print('German front -> English back now flips inside the card.')
+          else:
+              raise RuntimeError('Unexpected Lesen flashcard renderer. Stopped to avoid damaging your site.')
+          if 'Tap to hide translation' in html:
+              if html.count('Tap to hide translation')!=1:
+                  raise RuntimeError('Unexpected Lesen instruction text.')
+              html=html.replace('Tap to hide translation','Tap to show German',1)
+          if html.count(new)!=1:raise RuntimeError('Flip code did not install exactly once.')
+          page.write_text(html,encoding='utf-8')
+          
+          # Bump the existing PWA cache only after the actual HTML patch succeeds.
+          sw_path=Path('sw.js')
+          sw=sw_path.read_text(encoding='utf-8')
+          m=re.search(r"(?m)^const CACHE_NAME = '([^']+)';$",sw)
+          if not m:raise RuntimeError('Could not find existing PWA cache name.')
+          name=m.group(1)
+          suffix='-berlin-lesen-translation-v1'
+          if not name.endswith(suffix):
+              sw=sw.replace("const CACHE_NAME = '"+name+"';","const CACHE_NAME = '"+name+suffix+"';",1)
+              sw_path.write_text(sw,encoding='utf-8')
+              print('PWA cache version refreshed.')
+          else:
+              print('PWA cache already refreshed.')
+          PY
+
+      - name: Check reading cards and every existing WortFlip collection
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, tempfile, re
+          from pathlib import Path
+          from html.parser import HTMLParser
+          page=Path('listening/berlin-b1-lesen.html')
+          src=page.read_text(encoding='utf-8')
+          card_data=json.loads(Path('listening/berlin-b1-lesen-data.json').read_text(encoding='utf-8'))
+          assert card_data['vocab'][0]['de']=='die Anmeldefrist'
+          assert card_data['vocab'][0]['en']=='registration deadline'
+          needle="$('flash-word').textContent=revealed?card.en:card.de;"
+          assert src.count(needle)==1,'English word is not visible on the flipped card'
+          assert "$('flash-word').textContent=card.de;" not in src
+          assert "Tap to show German" in src
+          class Scripts(HTMLParser):
+              def __init__(self):super().__init__();self.in_script=False;self.text=[];self.scripts=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='script':
+                      self.in_script=dict(attrs).get('type','') not in ('application/json',)
+                      self.text=[]
+              def handle_data(self,s):
+                  if self.in_script:self.text.append(s)
+              def handle_endtag(self,tag):
+                  if tag=='script' and self.in_script:
+                      self.scripts.append(''.join(self.text));self.in_script=False
+          p=Scripts();p.feed(src)
+          assert len(p.scripts)==1
+          with tempfile.NamedTemporaryFile(mode='w',suffix='.js',encoding='utf-8') as f:
+              f.write(p.scripts[0]);f.flush()
+              subprocess.run(['node','--check',f.name],check=True)
+          print('Validated: card flips to English, reading data intact, JavaScript syntax valid.')
+          PY
+          git diff --check
+          python3 tests/validate_repo.py
+
+      - name: Save only the reading flip fix and cache refresh
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add listening/berlin-b1-lesen.html sw.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Fix Berliner B1 Lesen flashcards: English on reverse side'
+            git push origin main
+          else
+            echo 'Fix already installed: no changes needed.'
+          fi
+
+      - name: Start validation and website deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh workflow run ci.yml --ref main; then
+            echo 'CI and GitHub Pages deployment requested. Check the CI workflow status in Actions.'
+          else
+            echo 'Automatic deployment unavailable. Manually run Actions > WortFlip CI and gated GitHub Pages deployment > Run workflow > main.'
+          fi
