@@ -1,0 +1,144 @@
+name: Fix Berliner B1 Lesen English flip v2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-berlin-b1-lesen-english-flip-v2
+  cancel-in-progress: false
+
+jobs:
+  repair_lesen_flashcard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out the newest WortFlip main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Make the back of Berliner Lesen flashcards show English
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          page = Path('listening/berlin-b1-lesen.html')
+          if not page.is_file():
+              raise SystemExit('Missing Berliner B1 Lesen page. Install Lesen first.')
+          html = page.read_text(encoding='utf-8')
+
+          original = "$('flash-word').textContent=card.de;"
+          fixed = ("$('flash-word').textContent=revealed?card.en:card.de;"
+                   "$('flash-word').lang=revealed?'en':'de';"
+                   "$('flashcard').setAttribute('aria-label',"
+                   "revealed?'Show German word':'Reveal English meaning');")
+          if html.count(fixed) == 1:
+              print('Reading card already flips to English; no duplicate changes.')
+          elif html.count(original) == 1:
+              html = html.replace(original, fixed, 1)
+              print('Patched the card text: German front, English back.')
+          else:
+              raise RuntimeError('Unexpected Lesen card code. Refusing unsafe edit.')
+          old_hint = 'Tap to hide translation'
+          new_hint = 'Tap to show German'
+          if old_hint in html:
+              if html.count(old_hint) != 1:
+                  raise RuntimeError('Unexpected number of instruction labels')
+              html = html.replace(old_hint, new_hint, 1)
+          if html.count(fixed) != 1 or new_hint not in html:
+              raise RuntimeError('Flip correction could not be verified')
+          page.write_text(html, encoding='utf-8')
+
+          # Change the service worker cache version once, so installed PWAs refresh.
+          sw_file = Path('sw.js')
+          sw = sw_file.read_text(encoding='utf-8')
+          match = re.search(r"(?m)^const CACHE_NAME = '([^']+)';$", sw)
+          if not match:
+              raise RuntimeError('WortFlip PWA cache name was not found')
+          old_name = match.group(1)
+          suffix = '-berlin-lesen-english-flip-v2'
+          if not old_name.endswith(suffix):
+              sw = sw.replace("const CACHE_NAME = '" + old_name + "';",
+                              "const CACHE_NAME = '" + old_name + suffix + "';", 1)
+              sw_file.write_text(sw, encoding='utf-8')
+          PY
+
+      - name: Validate flip, JavaScript and all existing WortFlip assets
+        # Important: the existing validator uses the GitHub Releases API.
+        # Without GH_TOKEN it can fail with HTTP 403 (anonymous rate limit).
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, tempfile
+          from pathlib import Path
+          from html.parser import HTMLParser
+
+          page = Path('listening/berlin-b1-lesen.html')
+          html = page.read_text(encoding='utf-8')
+          data = json.loads(Path('listening/berlin-b1-lesen-data.json').read_text(encoding='utf-8'))
+          assert len(data['vocab']) > 0 and len(data['tests']) == 8
+          assert data['vocab'][0]['de'] == 'die Anmeldefrist'
+          assert data['vocab'][0]['en'] == 'registration deadline'
+          assert html.count("$('flash-word').textContent=revealed?card.en:card.de;") == 1
+          assert "$('flash-word').textContent=card.de;" not in html
+          assert 'Tap to show German' in html
+          class Scripts(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.active=False; self.parts=[]; self.scripts=[]
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'script':
+                      self.active = dict(attrs).get('type','') != 'application/json'
+                      self.parts = []
+              def handle_data(self, chunk):
+                  if self.active: self.parts.append(chunk)
+              def handle_endtag(self, tag):
+                  if tag == 'script' and self.active:
+                      self.scripts.append(''.join(self.parts)); self.active=False
+          parser=Scripts();parser.feed(html)
+          assert len(parser.scripts) == 1, 'Expected one application script'
+          with tempfile.NamedTemporaryFile(mode='w', suffix='.js', encoding='utf-8') as file:
+              file.write(parser.scripts[0]); file.flush()
+              subprocess.run(['node', '--check', file.name], check=True)
+          print('The reading card front/back and JavaScript syntax are valid.')
+          PY
+          git diff --check
+          python3 tests/validate_repo.py
+
+      - name: Commit only the reading UI fix and PWA cache update
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add listening/berlin-b1-lesen.html sw.js
+          if git diff --cached --quiet; then
+            echo 'Fix already installed; no changes needed.'
+          else
+            git commit -m 'Fix Berliner Lesen flip: show English on the back of cards'
+            git push origin main
+          fi
+
+      - name: Request fresh validated GitHub Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh workflow run ci.yml --ref main; then
+            echo 'Deployment requested. Check WortFlip CI and gated GitHub Pages deployment.'
+          else
+            echo 'Please manually run Actions > WortFlip CI and gated GitHub Pages deployment > main.'
+          fi
