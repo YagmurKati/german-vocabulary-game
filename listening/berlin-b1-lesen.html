@@ -17,6 +17,17 @@ main{max-width:980px;margin:0 auto;padding:18px 16px 72px}.top{display:flex;alig
 .flashcard.flipped{border-color:#77b6a4;background:linear-gradient(140deg,#1c3c40,#20383b)}.flash-word{font-size:clamp(25px,5vw,36px);font-weight:800;line-height:1.22}.flash-hint{font-size:12px;color:#c5d2e7}.emoji{font-size:25px;line-height:1.2}.answerbox{padding:15px 3px 4px;line-height:1.6}.answerbox p{margin:6px 0}.answerbox b{color:#afe8cd}.note{border-left:3px solid #8e8ad7;padding:7px 11px;margin-top:8px;background:#25344a;color:#ecdefa;font-size:14px;border-radius:0 8px 8px 0}.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:10px;background:#2c3e5a;color:var(--ink);font-weight:690;padding:10px 14px}.btn:hover{border-color:#b3b0ed}.btn:disabled{opacity:.35;cursor:not-allowed}.btn-primary{background:#39816c;border-color:#64ae96}.btn-danger{background:#794450;border-color:#b97b88}.navleft{display:flex;gap:7px}.detailcount{font-size:13px;color:var(--muted)}.empty{text-align:center;padding:35px 5px;color:var(--muted)}
 .instructions{font-size:13px;color:var(--muted);line-height:1.55}.reading-set{margin:14px 0}.reading-set h3{margin:0 0 10px;color:#d9e3fa;font-size:19px}.task{padding:16px;border:1px solid #52617e;border-radius:13px;background:#1f304a;margin:13px 0}.task h3{font-size:17px;margin:0 0 10px}.situation{padding:12px;background:#2f3d54;border-radius:9px;margin:0 0 13px;font-weight:650}.ad-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.option{display:block;background:#243754;border:1px solid #586988;border-radius:11px;padding:12px;cursor:pointer;line-height:1.5;overflow-wrap:anywhere}.option:has(input:checked){outline:2px solid #a2e3ca;background:#28534e}.option input{accent-color:#83d8bd}.opt-head{font-weight:800;color:#d6e5f7;margin-bottom:4px}.article{white-space:pre-line;background:#e8ebee;color:#192637;padding:18px;border-radius:12px;line-height:1.68;margin-bottom:16px}.article strong{color:#172239}.question{padding:12px 0;border-top:1px solid #3c526f}.question:first-child{border-top:0}.choices{display:flex;flex-wrap:wrap;gap:10px;margin-top:7px}.choice{font-size:14px;padding:8px 12px;border:1px solid #62728c;border-radius:9px;cursor:pointer;background:#243651}.choice:has(input:checked){background:#28534e;border-color:#89d3b9}.choice input{accent-color:#88d5b9}.feedback{background:#172d32;border:1px solid #679f8e;color:#daf7e7;padding:11px;border-radius:9px;margin:9px 0 0;font-size:14px}.feedback.bad{background:#422e39;border-color:#b4798a;color:#ffe1e7}.result{padding:16px;border:1px solid #8cc4b0;background:#213e3b;border-radius:13px;margin:16px 0}.result strong{font-size:22px}.result p{margin:6px 0}.timer{font-weight:800;font-variant-numeric:tabular-nums;padding:7px 12px;background:#303e58;border-radius:10px}.timer.warning{color:#ffd2aa}.flex{display:flex;flex-wrap:wrap;gap:9px;align-items:center}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.step{border:1px solid #405776;background:#20334f;padding:14px;border-radius:12px}.step b{color:var(--accent)}ol{padding-left:22px}li{margin:7px 0}footer{margin-top:24px;color:var(--muted);font-size:13px;border-top:1px solid #334661;padding-top:15px}
 @media(max-width:720px){.ad-grid,.grid3{grid-template-columns:1fr}.panel{padding:15px}.flashcard{min-height:125px;padding:16px 12px}.tabs{gap:7px}.tab{padding:9px 12px}.article{padding:13px}.task{padding:12px}.top{align-items:flex-start}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* wortflip-berlin-b1-lesen-victoria-audio-v1 */
+.lesen-audio-bar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;padding:12px 0 7px}
+.lesen-audio-bar button{border:1px solid #6abda5;border-radius:11px;background:#1f504b;color:#f5fff9;font:inherit;font-size:14px;font-weight:720;padding:10px 14px;cursor:pointer;min-height:44px}
+.lesen-audio-bar button:hover{background:#28665e}
+.lesen-audio-bar button:focus-visible,.lesen-audio-bar select:focus-visible{outline:3px solid #d5ef8c;outline-offset:3px}
+.lesen-audio-bar button:disabled{opacity:.5;cursor:default}
+.lesen-audio-bar label{font-size:13px;font-weight:600;color:#d4e4ed;display:flex;align-items:center;gap:7px}
+.lesen-audio-bar select{background:#22354e;color:#f9feff;border:1px solid #718ba0;border-radius:8px;font:inherit;padding:9px 5px}
+.lesen-audio-status{min-height:1.4em;font-size:12px;color:#c5d2e7;text-align:center;padding:0 10px 6px}
+@media(max-width:550px){.lesen-audio-bar{gap:7px}.lesen-audio-bar button{font-size:13px;padding:9px 11px}.lesen-audio-bar label{font-size:12px}}
 </style>
 </head>
 <body><main>
@@ -34,7 +45,15 @@ main{max-width:980px;margin:0 auto;padding:18px 16px 72px}.top{display:flex;alig
 <div class="toolbar"><div><h2>Exam reading vocabulary</h2><p class="small" style="margin:0">German first, English on the back. Tap to reveal.</p></div><div class="scoreline" id="card-stats" aria-live="polite"></div></div>
 <div class="toolbar"><select id="topic"><option value="all">All reading topics</option></select><select id="filter"><option value="all">All cards</option><option value="unseen">Not reviewed</option><option value="again">Practice again</option></select><button class="btn" id="shuffle" type="button">Shuffle</button></div>
 <div class="progress"><div id="card-progress"></div></div>
-<div id="card-contents"><button id="flashcard" type="button" class="flashcard" aria-label="Reveal translation"><span id="visual" class="emoji" aria-hidden="true"></span><span id="flash-word" class="flash-word"></span><span class="flash-hint" id="flash-hint">Tap to reveal meaning</span></button><div class="answerbox" id="answerbox" hidden></div></div>
+<div id="card-contents"><button id="flashcard" type="button" class="flashcard" aria-label="Reveal translation"><span id="visual" class="emoji" aria-hidden="true"></span><span id="flash-word" class="flash-word"></span><span class="flash-hint" id="flash-hint">Tap to reveal meaning</span></button><div class="lesen-audio-bar" role="group" aria-label="German pronunciation with Victoria voice">
+  <button type="button" id="lesen-listen-word" aria-label="Listen to the German word">🔊 Word</button>
+  <button type="button" id="lesen-listen-example" aria-label="Listen to the German example sentence">🔊 Example</button>
+  <label for="lesen-audio-speed">Speed
+    <select id="lesen-audio-speed" aria-label="German pronunciation speed">
+      <option value="1">100%</option><option value="0.8">80%</option><option value="0.6">60%</option><option value="0.4">40%</option>
+    </select>
+  </label>
+</div><div class="lesen-audio-status" role="status" aria-live="polite" id="lesen-audio-status"></div><div class="answerbox" id="answerbox" hidden></div></div>
 <div class="empty" id="card-empty" hidden>Nothing in this selection. Choose another filter.</div>
 <div class="controls"><div class="navleft"><button class="btn" type="button" id="prev">← Previous</button><button class="btn" type="button" id="next">Next →</button></div><span class="detailcount" id="card-count"></span></div>
 <div class="controls"><button class="btn btn-danger" type="button" id="again" disabled>↻ Practise again</button><button class="btn btn-primary" type="button" id="known" disabled>✓ I know this</button></div>
@@ -80,6 +99,67 @@ function shiftCard(by){if(!order.length)return;at=Math.max(0,Math.min(order.leng
 function markCard(status){if(!revealed||!order.length)return;ratings[order[at]]=status;save(KEY_C,ratings);if($('filter').value!=='all'){createOrder();return;}at=Math.min(at+1,order.length-1);revealed=false;renderCard();}
 $('flashcard').addEventListener('click',flipCard);$('prev').addEventListener('click',()=>shiftCard(-1));$('next').addEventListener('click',()=>shiftCard(1));$('again').addEventListener('click',()=>markCard('again'));$('known').addEventListener('click',()=>markCard('known'));$('topic').addEventListener('change',createOrder);$('filter').addEventListener('change',createOrder);$('shuffle').addEventListener('click',()=>{for(let i=order.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}at=0;revealed=false;renderCard();});
 document.addEventListener('keydown',e=>{if($('tab-cards').hidden||e.altKey||e.ctrlKey||e.metaKey||['INPUT','SELECT','TEXTAREA','BUTTON'].includes(e.target.tagName))return;if(e.code==='Space'){e.preventDefault();flipCard();}else if(e.key==='ArrowLeft')shiftCard(-1);else if(e.key==='ArrowRight')shiftCard(1);else if(e.key==='1')markCard('again');else if(e.key==='2')markCard('known');});
+
+// wortflip-berlin-b1-lesen-victoria-audio-v1: one word + one example clip per card.
+const LESEN_VOICE_DIR='../audio/berlin-b1-lesen/';
+const LESEN_VOICE_SPEED_KEY='wortflip-berlin-b1-lesen-audio-speed-v1';
+let lesenVoicePlayer=null,lesenVoiceGeneration=0;
+try {const savedSpeed=localStorage.getItem(LESEN_VOICE_SPEED_KEY);if(['1','0.8','0.6','0.4'].includes(savedSpeed))$('lesen-audio-speed').value=savedSpeed;}catch(e){}
+function lesenAudioSpeed(){return Number($('lesen-audio-speed').value)||1;}
+function lesenAudioMessage(message){$('lesen-audio-status').textContent=message;}
+function stopLesenVoice(){
+ lesenVoiceGeneration++;
+ if(lesenVoicePlayer){lesenVoicePlayer.pause();lesenVoicePlayer.removeAttribute('src');lesenVoicePlayer.load();lesenVoicePlayer=null;}
+ if('speechSynthesis' in window)speechSynthesis.cancel();
+}
+function lesenDeviceFallback(text,kind,generation){
+ if(generation!==lesenVoiceGeneration)return;
+ if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){
+  lesenAudioMessage('Victoria recording unavailable. Check your connection.');return;
+ }
+ const voices=speechSynthesis.getVoices().filter(v=>/^de([-_]|$)/i.test(v.lang||''));
+ if(!voices.length){lesenAudioMessage('Victoria recording unavailable; no German device voice is installed.');return;}
+ const u=new SpeechSynthesisUtterance(text);
+ u.lang='de-DE';u.voice=voices.find(v=>/de[-_]DE/i.test(v.lang))||voices[0];u.rate=lesenAudioSpeed();
+ lesenAudioMessage('Victoria unavailable — playing German device voice instead.');
+ u.onerror=()=>{if(generation===lesenVoiceGeneration)lesenAudioMessage('German audio could not be played.');};
+ speechSynthesis.speak(u);
+}
+function playLesenVoice(kind){
+ if(!order.length)return;
+ const index=order[at],card=DATA.vocab[index];
+ const text=kind==='word'?card.de:card.example;
+ stopLesenVoice();
+ const generation=lesenVoiceGeneration;
+ const filename=(kind==='word'?'word-':'example-')+String(index).padStart(3,'0')+'.mp3';
+ const player=new Audio(LESEN_VOICE_DIR+filename+'?v=lesen-victoria-20261217');
+ lesenVoicePlayer=player;
+ player.playbackRate=lesenAudioSpeed();
+ player.preservesPitch=true;
+ lesenAudioMessage(kind==='word'?'Playing German word (Victoria)…':'Playing German sentence (Victoria)…');
+ let didFallback=false;
+ function fallback(){
+  if(didFallback||generation!==lesenVoiceGeneration)return;
+  didFallback=true;
+  if(lesenVoicePlayer===player){lesenVoicePlayer=null;player.pause();}
+  lesenDeviceFallback(text,kind,generation);
+ }
+ player.addEventListener('ended',()=>{if(generation===lesenVoiceGeneration)lesenAudioMessage('');});
+ player.addEventListener('error',fallback);
+ try{const playing=player.play();if(playing&&playing.catch)playing.catch(fallback);}catch(e){fallback();}
+}
+$('lesen-listen-word').addEventListener('click',()=>playLesenVoice('word'));
+$('lesen-listen-example').addEventListener('click',()=>playLesenVoice('example'));
+$('lesen-audio-speed').addEventListener('change',()=>{
+ try{localStorage.setItem(LESEN_VOICE_SPEED_KEY,$('lesen-audio-speed').value);}catch(e){}
+ if(lesenVoicePlayer)lesenVoicePlayer.playbackRate=lesenAudioSpeed();
+});
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',stopLesenVoice));
+for(const id of ['prev','next','again','known','shuffle'])$(id).addEventListener('click',stopLesenVoice);
+for(const id of ['topic','filter'])$(id).addEventListener('change',stopLesenVoice);
+document.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','1','2'].includes(e.key))stopLesenVoice();});
+window.addEventListener('pagehide',stopLesenVoice);
+
 createOrder();
 let timerHandle=null,seconds=1800,active=false,graded=false;
 function timeText(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}

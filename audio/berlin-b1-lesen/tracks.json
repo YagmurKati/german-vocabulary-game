@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "voice": "df_victoria",
+  "recorded_speed": 1.0,
+  "source": "listening/berlin-b1-lesen-data.json",
+  "cards": [
+    {
+      "index": 0,
+      "de": "die Anmeldefrist",
+      "example": "Die Anmeldefrist endet am Freitag.",
+      "word": "audio/berlin-b1-lesen/word-000.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-000.mp3"
+    },
+    {
+      "index": 1,
+      "de": "die Teilnahmegebühr",
+      "example": "Die Teilnahmegebühr beträgt 15 Euro.",
+      "word": "audio/berlin-b1-lesen/word-001.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-001.mp3"
+    },
+    {
+      "index": 2,
+      "de": "einhalten",
+      "example": "Bitte halten Sie die Frist ein.",
+      "word": "audio/berlin-b1-lesen/word-002.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-002.mp3"
+    },
+    {
+      "index": 3,
+      "de": "nachträglich",
+      "example": "Eine nachträgliche Anmeldung ist nicht möglich.",
+      "word": "audio/berlin-b1-lesen/word-003.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-003.mp3"
+    },
+    {
+      "index": 4,
+      "de": "der Ersatztermin",
+      "example": "Bei Krankheit bekommen Sie einen Ersatztermin.",
+      "word": "audio/berlin-b1-lesen/word-004.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-004.mp3"
+    },
+    {
+      "index": 5,
+      "de": "verbindlich",
+      "example": "Die Anmeldung ist verbindlich.",
+      "word": "audio/berlin-b1-lesen/word-005.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-005.mp3"
+    },
+    {
+      "index": 6,
+      "de": "unverbindlich",
+      "example": "Das erste Beratungsgespräch ist unverbindlich.",
+      "word": "audio/berlin-b1-lesen/word-006.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-006.mp3"
+    },
+    {
+      "index": 7,
+      "de": "gültig bis",
+      "example": "Der Gutschein ist bis Ende Mai gültig.",
+      "word": "audio/berlin-b1-lesen/word-007.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-007.mp3"
+    },
+    {
+      "index": 8,
+      "de": "ab sofort",
+      "example": "Die neuen Öffnungszeiten gelten ab sofort.",
+      "word": "audio/berlin-b1-lesen/word-008.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-008.mp3"
+    },
+    {
+      "index": 9,
+      "de": "bis einschließlich",
+      "example": "Das Büro bleibt bis einschließlich Montag geschlossen.",
+      "word": "audio/berlin-b1-lesen/word-009.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-009.mp3"
+    },
+    {
+      "index": 10,
+      "de": "spätestens am",
+      "example": "Die Bewerbung muss spätestens am 12. Juni ankommen.",
+      "word": "audio/berlin-b1-lesen/word-010.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-010.mp3"
+    },
+    {
+      "index": 11,
+      "de": "frühestens ab",
+      "example": "Frühestens ab September gibt es wieder freie Plätze.",
+      "word": "audio/berlin-b1-lesen/word-011.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-011.mp3"
+    },
+    {
+      "index": 12,
+      "de": "jeweils",
+      "example": "Die Beratung findet jeweils dienstags statt.",
+      "word": "audio/berlin-b1-lesen/word-012.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-012.mp3"
+    },
+    {
+      "index": 13,
+      "de": "ausnahmsweise",
+      "example": "Ausnahmsweise ist die Bibliothek am Sonntag geöffnet.",
+      "word": "audio/berlin-b1-lesen/word-013.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-013.mp3"
+    },
+    {
+      "index": 14,
+      "de": "vorübergehend",
+      "example": "Die Straße ist vorübergehend gesperrt.",
+      "word": "audio/berlin-b1-lesen/word-014.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-014.mp3"
+    },
+    {
+      "index": 15,
+      "de": "dauerhaft",
+      "example": "Der Eingang ist dauerhaft geschlossen.",
+      "word": "audio/berlin-b1-lesen/word-015.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-015.mp3"
+    },
+    {
+      "index": 16,
+      "de": "zunächst",
+      "example": "Zunächst füllen Sie das Formular aus.",
+      "word": "audio/berlin-b1-lesen/word-016.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-016.mp3"
+    },
+    {
+      "index": 17,
+      "de": "anschließend",
+      "example": "Anschließend geben Sie das Formular ab.",
+      "word": "audio/berlin-b1-lesen/word-017.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-017.mp3"
+    },
+    {
+      "index": 18,
+      "de": "inzwischen",
+      "example": "Inzwischen gibt es auch Abendkurse.",
+      "word": "audio/berlin-b1-lesen/word-018.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-018.mp3"
+    },
+    {
+      "index": 19,
+      "de": "bis auf Weiteres",
+      "example": "Das Schwimmbad bleibt bis auf Weiteres geschlossen.",
+      "word": "audio/berlin-b1-lesen/word-019.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-019.mp3"
+    },
+    {
+      "index": 20,
+      "de": "unter der Woche",
+      "example": "Unter der Woche ist das Büro länger geöffnet.",
+      "word": "audio/berlin-b1-lesen/word-020.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-020.mp3"
+    },
+    {
+      "index": 21,
+      "de": "werktags",
+      "example": "Werktags beginnt der Kurs um acht Uhr.",
+      "word": "audio/berlin-b1-lesen/word-021.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-021.mp3"
+    },
+    {
+      "index": 22,
+      "de": "außerhalb der Öffnungszeiten",
+      "example": "Außerhalb der Öffnungszeiten erreichen Sie uns per E-Mail.",
+      "word": "audio/berlin-b1-lesen/word-022.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-022.mp3"
+    },
+    {
+      "index": 23,
+      "de": "im Voraus",
+      "example": "Bitte bezahlen Sie die Gebühr im Voraus.",
+      "word": "audio/berlin-b1-lesen/word-023.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-023.mp3"
+    },
+    {
+      "index": 24,
+      "de": "nach Vereinbarung",
+      "example": "Termine am Freitag sind nur nach Vereinbarung möglich.",
+      "word": "audio/berlin-b1-lesen/word-024.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-024.mp3"
+    },
+    {
+      "index": 25,
+      "de": "ohne Voranmeldung",
+      "example": "Sie können ohne Voranmeldung vorbeikommen.",
+      "word": "audio/berlin-b1-lesen/word-025.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-025.mp3"
+    },
+    {
+      "index": 26,
+      "de": "nur mit Anmeldung",
+      "example": "Die Führung ist nur mit Anmeldung möglich.",
+      "word": "audio/berlin-b1-lesen/word-026.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-026.mp3"
+    },
+    {
+      "index": 27,
+      "de": "unter bestimmten Voraussetzungen",
+      "example": "Unter bestimmten Voraussetzungen erhalten Sie eine Ermäßigung.",
+      "word": "audio/berlin-b1-lesen/word-027.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-027.mp3"
+    },
+    {
+      "index": 28,
+      "de": "vorausgesetzt, dass",
+      "example": "Sie dürfen teilnehmen, vorausgesetzt, dass Sie angemeldet sind.",
+      "word": "audio/berlin-b1-lesen/word-028.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-028.mp3"
+    },
+    {
+      "index": 29,
+      "de": "nur wenn",
+      "example": "Sie bekommen den Preis nur, wenn Sie einen Ausweis zeigen.",
+      "word": "audio/berlin-b1-lesen/word-029.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-029.mp3"
+    },
+    {
+      "index": 30,
+      "de": "sofern",
+      "example": "Die Fahrt findet statt, sofern das Wetter gut ist.",
+      "word": "audio/berlin-b1-lesen/word-030.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-030.mp3"
+    },
+    {
+      "index": 31,
+      "de": "andernfalls",
+      "example": "Bitte kommen Sie pünktlich; andernfalls verfällt Ihr Termin.",
+      "word": "audio/berlin-b1-lesen/word-031.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-031.mp3"
+    },
+    {
+      "index": 32,
+      "de": "es sei denn",
+      "example": "Die Veranstaltung ist kostenlos, es sei denn, Sie bestellen Essen.",
+      "word": "audio/berlin-b1-lesen/word-032.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-032.mp3"
+    },
+    {
+      "index": 33,
+      "de": "ausgenommen",
+      "example": "Alle dürfen kommen, Kinder unter sechs Jahren ausgenommen.",
+      "word": "audio/berlin-b1-lesen/word-033.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-033.mp3"
+    },
+    {
+      "index": 34,
+      "de": "ausschließlich",
+      "example": "Die Beratung findet ausschließlich online statt.",
+      "word": "audio/berlin-b1-lesen/word-034.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-034.mp3"
+    },
+    {
+      "index": 35,
+      "de": "kostenpflichtig",
+      "example": "Die Teilnahme an der Führung ist kostenpflichtig.",
+      "word": "audio/berlin-b1-lesen/word-035.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-035.mp3"
+    },
+    {
+      "index": 36,
+      "de": "kostenfrei",
+      "example": "Kinder bis zwölf Jahre fahren kostenfrei.",
+      "word": "audio/berlin-b1-lesen/word-036.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-036.mp3"
+    },
+    {
+      "index": 37,
+      "de": "gegen Gebühr",
+      "example": "Kopien bekommen Sie gegen Gebühr.",
+      "word": "audio/berlin-b1-lesen/word-037.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-037.mp3"
+    },
+    {
+      "index": 38,
+      "de": "die Ermäßigung",
+      "example": "Studierende bekommen eine Ermäßigung.",
+      "word": "audio/berlin-b1-lesen/word-038.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-038.mp3"
+    },
+    {
+      "index": 39,
+      "de": "der ermäßigte Preis",
+      "example": "Der ermäßigte Preis gilt nur für Schülerinnen und Schüler.",
+      "word": "audio/berlin-b1-lesen/word-039.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-039.mp3"
+    },
+    {
+      "index": 40,
+      "de": "verpflichtend",
+      "example": "Die Teilnahme am Einführungskurs ist verpflichtend.",
+      "word": "audio/berlin-b1-lesen/word-040.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-040.mp3"
+    },
+    {
+      "index": 41,
+      "de": "freiwillig",
+      "example": "Die Teilnahme an der Umfrage ist freiwillig.",
+      "word": "audio/berlin-b1-lesen/word-041.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-041.mp3"
+    },
+    {
+      "index": 42,
+      "de": "die Regelung",
+      "example": "Die neue Regelung gilt ab April.",
+      "word": "audio/berlin-b1-lesen/word-042.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-042.mp3"
+    },
+    {
+      "index": 43,
+      "de": "betroffen",
+      "example": "Von der Sperrung sind zwei Buslinien betroffen.",
+      "word": "audio/berlin-b1-lesen/word-043.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-043.mp3"
+    },
+    {
+      "index": 44,
+      "de": "verschoben",
+      "example": "Der Vortrag wurde auf nächsten Dienstag verschoben.",
+      "word": "audio/berlin-b1-lesen/word-044.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-044.mp3"
+    },
+    {
+      "index": 45,
+      "de": "entfallen",
+      "example": "Heute entfällt die letzte Unterrichtsstunde.",
+      "word": "audio/berlin-b1-lesen/word-045.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-045.mp3"
+    },
+    {
+      "index": 46,
+      "de": "die Bekanntmachung",
+      "example": "Die Bekanntmachung hängt am Eingang.",
+      "word": "audio/berlin-b1-lesen/word-046.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-046.mp3"
+    },
+    {
+      "index": 47,
+      "de": "darauf hinweisen",
+      "example": "Die Schule weist auf die neuen Regeln hin.",
+      "word": "audio/berlin-b1-lesen/word-047.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-047.mp3"
+    },
+    {
+      "index": 48,
+      "de": "hingegen",
+      "example": "Morgens ist es ruhig, abends hingegen sehr voll.",
+      "word": "audio/berlin-b1-lesen/word-048.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-048.mp3"
+    },
+    {
+      "index": 49,
+      "de": "dennoch",
+      "example": "Die Preise steigen, dennoch kommen viele Gäste.",
+      "word": "audio/berlin-b1-lesen/word-049.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-049.mp3"
+    },
+    {
+      "index": 50,
+      "de": "allerdings",
+      "example": "Der Eintritt ist frei, allerdings muss man sich anmelden.",
+      "word": "audio/berlin-b1-lesen/word-050.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-050.mp3"
+    },
+    {
+      "index": 51,
+      "de": "im Gegensatz zu",
+      "example": "Im Gegensatz zum Bus fährt die Bahn nachts.",
+      "word": "audio/berlin-b1-lesen/word-051.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-051.mp3"
+    },
+    {
+      "index": 52,
+      "de": "dagegen",
+      "example": "Am Samstag ist geöffnet, am Sonntag dagegen nicht.",
+      "word": "audio/berlin-b1-lesen/word-052.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-052.mp3"
+    },
+    {
+      "index": 53,
+      "de": "aufgrund",
+      "example": "Aufgrund von Bauarbeiten fällt der Zug aus.",
+      "word": "audio/berlin-b1-lesen/word-053.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-053.mp3"
+    },
+    {
+      "index": 54,
+      "de": "folglich",
+      "example": "Es gibt keine Plätze mehr; folglich ist die Anmeldung geschlossen.",
+      "word": "audio/berlin-b1-lesen/word-054.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-054.mp3"
+    },
+    {
+      "index": 55,
+      "de": "tatsächlich",
+      "example": "Tatsächlich waren nur zwanzig Personen da.",
+      "word": "audio/berlin-b1-lesen/word-055.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-055.mp3"
+    },
+    {
+      "index": 56,
+      "de": "knapp",
+      "example": "Knapp fünfzig Personen haben sich angemeldet.",
+      "word": "audio/berlin-b1-lesen/word-056.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-056.mp3"
+    },
+    {
+      "index": 57,
+      "de": "höchstens",
+      "example": "Sie dürfen höchstens zwei Gäste mitbringen.",
+      "word": "audio/berlin-b1-lesen/word-057.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-057.mp3"
+    },
+    {
+      "index": 58,
+      "de": "mehr als",
+      "example": "Mehr als hundert Menschen kamen zur Veranstaltung.",
+      "word": "audio/berlin-b1-lesen/word-058.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-058.mp3"
+    },
+    {
+      "index": 59,
+      "de": "weniger als",
+      "example": "Weniger als zehn Plätze sind frei.",
+      "word": "audio/berlin-b1-lesen/word-059.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-059.mp3"
+    },
+    {
+      "index": 60,
+      "de": "fast alle",
+      "example": "Fast alle Teilnehmenden waren zufrieden.",
+      "word": "audio/berlin-b1-lesen/word-060.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-060.mp3"
+    },
+    {
+      "index": 61,
+      "de": "die Minderheit",
+      "example": "Nur eine Minderheit bevorzugt die Onlineberatung.",
+      "word": "audio/berlin-b1-lesen/word-061.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-061.mp3"
+    },
+    {
+      "index": 62,
+      "de": "jede zweite Person",
+      "example": "Jede zweite Person nutzt das Fahrrad.",
+      "word": "audio/berlin-b1-lesen/word-062.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-062.mp3"
+    },
+    {
+      "index": 63,
+      "de": "im Durchschnitt",
+      "example": "Im Durchschnitt dauert der Weg 25 Minuten.",
+      "word": "audio/berlin-b1-lesen/word-063.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-063.mp3"
+    },
+    {
+      "index": 64,
+      "de": "zunehmend",
+      "example": "Die Menschen nutzen zunehmend digitale Angebote.",
+      "word": "audio/berlin-b1-lesen/word-064.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-064.mp3"
+    },
+    {
+      "index": 65,
+      "de": "zurückgehen",
+      "example": "Die Zahl der Anmeldungen ist zurückgegangen.",
+      "word": "audio/berlin-b1-lesen/word-065.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-065.mp3"
+    },
+    {
+      "index": 66,
+      "de": "ansteigen",
+      "example": "Die Mieten sind im vergangenen Jahr angestiegen.",
+      "word": "audio/berlin-b1-lesen/word-066.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-066.mp3"
+    },
+    {
+      "index": 67,
+      "de": "die Überschrift",
+      "example": "Welche Überschrift passt zum ganzen Artikel?",
+      "word": "audio/berlin-b1-lesen/word-067.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-067.mp3"
+    },
+    {
+      "index": 68,
+      "de": "die Hauptaussage",
+      "example": "Die Hauptaussage steht oft nicht im ersten Satz.",
+      "word": "audio/berlin-b1-lesen/word-068.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-068.mp3"
+    },
+    {
+      "index": 69,
+      "de": "die Behauptung",
+      "example": "Prüfen Sie, ob die Behauptung im Text steht.",
+      "word": "audio/berlin-b1-lesen/word-069.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-069.mp3"
+    },
+    {
+      "index": 70,
+      "de": "behaupten",
+      "example": "Der Bericht behauptet, die Kosten seien gesunken.",
+      "word": "audio/berlin-b1-lesen/word-070.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-070.mp3"
+    },
+    {
+      "index": 71,
+      "de": "die Kernaussage",
+      "example": "Welche Kernaussage beschreibt den gesamten Text?",
+      "word": "audio/berlin-b1-lesen/word-071.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-071.mp3"
+    },
+    {
+      "index": 72,
+      "de": "ableiten aus",
+      "example": "Die Antwort lässt sich aus dem zweiten Absatz ableiten.",
+      "word": "audio/berlin-b1-lesen/word-072.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-072.mp3"
+    },
+    {
+      "index": 73,
+      "de": "die Beratungsstelle",
+      "example": "Die Beratungsstelle hilft bei Fragen zum Antrag.",
+      "word": "audio/berlin-b1-lesen/word-073.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-073.mp3"
+    },
+    {
+      "index": 74,
+      "de": "die Erreichbarkeit",
+      "example": "Die Erreichbarkeit der Praxis ist abends eingeschränkt.",
+      "word": "audio/berlin-b1-lesen/word-074.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-074.mp3"
+    },
+    {
+      "index": 75,
+      "de": "der barrierefreie Zugang",
+      "example": "Der barrierefreie Zugang liegt auf der Rückseite.",
+      "word": "audio/berlin-b1-lesen/word-075.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-075.mp3"
+    },
+    {
+      "index": 76,
+      "de": "die gemeinnützige Organisation",
+      "example": "Die gemeinnützige Organisation bietet kostenlose Beratung.",
+      "word": "audio/berlin-b1-lesen/word-076.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-076.mp3"
+    },
+    {
+      "index": 77,
+      "de": "die Förderung",
+      "example": "Die Stadt bietet Förderung für Sprachkurse an.",
+      "word": "audio/berlin-b1-lesen/word-077.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-077.mp3"
+    },
+    {
+      "index": 78,
+      "de": "die Antragstellung",
+      "example": "Die Antragstellung ist ab Januar online möglich.",
+      "word": "audio/berlin-b1-lesen/word-078.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-078.mp3"
+    },
+    {
+      "index": 79,
+      "de": "der Antragseingang",
+      "example": "Sie bekommen eine Nachricht über den Antragseingang.",
+      "word": "audio/berlin-b1-lesen/word-079.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-079.mp3"
+    },
+    {
+      "index": 80,
+      "de": "sich eignen für",
+      "example": "Der Kurs eignet sich für Anfängerinnen und Anfänger.",
+      "word": "audio/berlin-b1-lesen/word-080.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-080.mp3"
+    },
+    {
+      "index": 81,
+      "de": "die Befragung",
+      "example": "An der Befragung nahmen 300 Menschen teil.",
+      "word": "audio/berlin-b1-lesen/word-081.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-081.mp3"
+    },
+    {
+      "index": 82,
+      "de": "im Vergleich zu",
+      "example": "Im Vergleich zum Vorjahr gab es mehr Besucher.",
+      "word": "audio/berlin-b1-lesen/word-082.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-082.mp3"
+    },
+    {
+      "index": 83,
+      "de": "der Zweck",
+      "example": "Der Zweck der Aktion ist, Energie zu sparen.",
+      "word": "audio/berlin-b1-lesen/word-083.mp3",
+      "example_file": "audio/berlin-b1-lesen/example-083.mp3"
+    }
+  ]
+}
