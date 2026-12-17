@@ -1,0 +1,108 @@
+name: Repair Berliner B1 Speaking Writing installer
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: wortflip-berlin-b1-oral-repair
+  cancel-in-progress: false
+
+jobs:
+  repair_installer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out latest WortFlip main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install image compressor
+        run: python3 -m pip install 'pillow==11.3.0'
+
+      - name: Shrink the uploaded Speaking Writing installer below GitHub's 500 KB limit
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import base64, io, re, zipfile
+
+          path = Path('.github/workflows/WortFlip_Berliner_B1_Sprechen_Schreiben_Installer.yml')
+          if not path.is_file():
+              raise SystemExit('Original Speaking & Writing installer missing. Upload that file first.')
+          source = path.read_text(encoding='utf-8')
+          if len(source.encode('utf-8')) < 490 * 1024:
+              print('Original installer already fits GitHub workflow limit; nothing to change.')
+              raise SystemExit(0)
+          if 'name: Install Berliner B1 Sprechen und Schreiben exam trainer' not in source:
+              raise SystemExit('Unexpected installer; refusing to alter this workflow.')
+          pattern = r'(          bundle = """ )(.*?) ("""\n          Path\()'
+          # The original YAML embeds a base64 ZIP. Only the image bytes are changed.
+          match = re.search(r'(          bundle = """\s*)(.*?)(\s*"""\s*\n\s*Path\()', source, flags=re.S)
+          if not match:
+              raise SystemExit('Could not locate the original embedded training package.')
+          old_zip = base64.b64decode(match.group(2))
+          with zipfile.ZipFile(io.BytesIO(old_zip)) as original:
+              files = original.namelist()
+              if len(files) != 11 or len([f for f in files if f.endswith('.webp')]) != 9:
+                  raise SystemExit('Unexpected contents: expected HTML, JSON and nine photographs.')
+              out = io.BytesIO()
+              with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as compact:
+                  for filename in files:
+                      content = original.read(filename)
+                      if filename.endswith('.webp'):
+                          photo = Image.open(io.BytesIO(content)).convert('RGB')
+                          photo = photo.resize((550, 550), Image.Resampling.LANCZOS)
+                          compressed = io.BytesIO()
+                          photo.save(compressed, format='WEBP', quality=52, method=6)
+                          content = compressed.getvalue()
+                      compact.writestr(filename, content)
+          zipped = out.getvalue()
+          with zipfile.ZipFile(io.BytesIO(zipped)) as check:
+              assert check.testzip() is None
+              assert check.namelist() == files
+
+          encoded = base64.b64encode(zipped).decode('ascii')
+          wrapped = '\n' + '\n'.join('          ' + encoded[i:i+108] for i in range(0, len(encoded), 108)) + '\n          '
+          updated = source[:match.start(2)] + wrapped + source[match.end(2):]
+          if len(updated.encode('utf-8')) >= 490 * 1024:
+              raise SystemExit('Installer is still too large. No changes were made.')
+          if source != updated:
+              path.write_text(updated, encoding='utf-8')
+          print(f'Installer size: {len(source.encode())} -> {len(updated.encode())} bytes; ZIP: {len(old_zip)} -> {len(zipped)} bytes')
+          print('The installer logic and German training content are unchanged; nine photos are compressed.')
+          PY
+          git diff --check
+
+      - name: Commit only the repaired workflow
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .github/workflows/WortFlip_Berliner_B1_Sprechen_Schreiben_Installer.yml
+          if ! git diff --cached --quiet; then
+            git commit -m 'Repair Berliner B1 speaking-writing installer size for GitHub Actions'
+            git push origin main
+          else
+            echo 'Installer is already within GitHub size limit.'
+          fi
+
+      - name: Launch the repaired Speaking Writing installer
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh workflow run WortFlip_Berliner_B1_Sprechen_Schreiben_Installer.yml --ref main; then
+            echo 'Installer dispatched successfully. Check Actions for its separate run and deployment.'
+          else
+            echo 'Automatic dispatch was not accepted immediately after repair.'
+            echo 'Open Actions > Install Berliner B1 Sprechen und Schreiben exam trainer > Run workflow > main.'
+          fi
