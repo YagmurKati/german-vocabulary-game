@@ -2,9 +2,11 @@
 // Force refresh for corrected noun illustrations: Verspätung, Anschluss, Haltestelle, Fahrkartenautomat
 'use strict';
 // Refresh cached app shell and PWA manifest for the WortFlip name change.
-const CACHE_NAME = 'wortspiel-pwa-v105-newwords-victoria-20261209-compact-flashcards-v1-berlin-lesen-v1-berlin-lesen-english-flip-v2-berlin-lesen-victoria-v1-berlin-b1-speaking-writing-v1-berlin-b1-booster-533-v1';
+const CACHE_NAME = 'wortspiel-pwa-v105-newwords-victoria-20261209-compact-flashcards-v1-berlin-lesen-v1-berlin-lesen-english-flip-v2-berlin-lesen-victoria-v1-berlin-b1-speaking-writing-v1-berlin-b1-booster-533-v1-universal-theme-v1';
 const CACHE_PREFIX = 'wortspiel-pwa-';
 const ASSETS = [
+  './assets/wortflip-theme.css',
+  './assets/wortflip-theme.js',
   './', './index.html', './manifest.webmanifest', './audio/tracks.json',
   './icon-192.png', './icon-512.png',
   './icon-maskable-512.png', './apple-touch-icon.png',

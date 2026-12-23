@@ -1,15 +1,8 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<html data-wortflip-page="home" lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
 <meta name="theme-color" content="#1a2854">
-<script>
-(function(){
-  var choice=null;try{choice=localStorage.getItem('wortspiel-ui-theme')}catch(e){}
-  var prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
-  var theme=(choice==='dark'||choice==='light')?choice:(prefersDark?'dark':'light');
-  document.documentElement.setAttribute('data-theme',theme);
-  document.querySelector('meta[name="theme-color"]').setAttribute('content',theme==='dark'?'#121b34':'#1a2854');
-})();
-</script>
+<script src="./assets/wortflip-theme.js"></script>
+
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
@@ -299,6 +292,7 @@ html[data-theme="dark"] #listen-toggle{background:#2f2950;color:#e8dcff;border-c
   .flashcard.flipped { min-height: 105px; padding: 11px 10px; }
 }
 </style>
+<link rel="stylesheet" href="./assets/wortflip-theme.css">
 </head>
 <body>
 <header><div class="shell hero-row"><div class="hero-copy"><div class="eyebrow">Deutsch lernen · Free &amp; offline</div><h1>WortFlip <span aria-hidden="true">✦</span></h1><p>German Flashcards · Words, Sentences &amp; Listening</p></div><div class="header-actions"><button type="button" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light and dark mode"><span id="theme-icon" aria-hidden="true">☾</span> <span id="theme-label">Dark mode</span></button><button type="button" id="pwa-install-button" aria-label="Install app">Install app</button><button type="button" id="listen-toggle" aria-label="Open hands-free listening lessons">🎧 Listen</button><button type="button" id="speak-translate-mic" aria-label="Hold microphone and speak English; release to hear the German translation" aria-pressed="false" title="Hold 🎤, say English, release to hear German">🎤</button></div></div></header>
@@ -892,33 +886,7 @@ el('reset').addEventListener('click',()=>{if(!confirm('Reset all WortFlip learni
 document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;const t=e.target;if(t&&['INPUT','SELECT','TEXTAREA','BUTTON'].includes(t.tagName))return;if(e.key===' '){e.preventDefault();flip();}else if(e.key==='1'){rate('again');}else if(e.key==='2'){rate('known');}else if(e.key==='ArrowLeft'){next(-1);}else if(e.key==='ArrowRight'){next(1);}else if(e.key.toLowerCase()==='s'){sayGerman();}});
 load();changeLibrary('lookalikes');
 </script>
-<script>
-(function(){
-  var toggle=document.getElementById('theme-toggle');
-  var label=document.getElementById('theme-label');
-  var icon=document.getElementById('theme-icon');
-  function update(theme){
-    document.documentElement.setAttribute('data-theme',theme);
-    var dark=theme==='dark';
-    toggle.setAttribute('aria-pressed',String(dark));
-    toggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
-    label.textContent=dark?'Light mode':'Dark mode';
-    icon.textContent=dark?'☀':'☾';
-    document.querySelector('meta[name="theme-color"]').setAttribute('content',dark?'#121b34':'#1a2854');
-  }
-  update(document.documentElement.getAttribute('data-theme')||'light');
-  toggle.addEventListener('click',function(){
-    var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
-    update(next);
-    try{localStorage.setItem('wortspiel-ui-theme',next)}catch(e){}
-  });
-  var media=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');
-  if(media && typeof media.addEventListener==='function')media.addEventListener('change',function(e){
-    var stored=null;try{stored=localStorage.getItem('wortspiel-ui-theme')}catch(err){}
-    if(stored!=='light'&&stored!=='dark')update(e.matches?'dark':'light');
-  });
-})();
-</script>
+
 <script>
 // PWA only. The flashcards and saved progress remain identical to the original site.
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
