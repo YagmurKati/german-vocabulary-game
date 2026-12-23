@@ -89,6 +89,8 @@ jobs:
           cp index.html sw.js manifest.webmanifest icon-192.png icon-512.png \
              icon-maskable-512.png apple-touch-icon.png public/
           cp -R audio images listening public/
+          mkdir -p public/assets
+          cp assets/wortflip-theme.js assets/wortflip-theme.css public/assets/
           cp CREDITS.md CITATION.cff RIGHTS.md public/
           touch public/.nojekyll
       - name: Upload GitHub Pages artifact
