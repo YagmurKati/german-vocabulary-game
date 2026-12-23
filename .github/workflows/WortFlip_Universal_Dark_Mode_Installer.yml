@@ -1,0 +1,425 @@
+# Upload this single file to .github/workflows/ on main, then run manually.
+name: Install WortFlip universal light and dark mode
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wortflip-universal-theme
+  cancel-in-progress: false
+
+jobs:
+  install_theme:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out latest main (only theme-related files)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /index.html
+            /listening/*.html
+            /sw.js
+            /assets/wortflip-theme.js
+            /assets/wortflip-theme.css
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install shared theme on all six live pages
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          # The workflow is self-contained: these are the two shared runtime assets.
+          Path('assets').mkdir(exist_ok=True)
+          Path('assets/wortflip-theme.js').write_text(r'''/* WortFlip shared theme v1 — use the existing preference key. */
+          (function () {
+            'use strict';
+            var key = 'wortspiel-ui-theme';
+            var root = document.documentElement;
+            var media = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+            var german = (root.lang || '').toLowerCase().startsWith('de');
+            var sessionChoice = null;
+            var storageUnavailable = false;
+            function saved() {
+              try {
+                if (!storageUnavailable) {
+                  var value = localStorage.getItem(key);
+                  return value === 'light' || value === 'dark' ? value : null;
+                }
+              } catch (e) { storageUnavailable = true; }
+              return sessionChoice;
+            }
+            function apply(theme) {
+              var dark = theme === 'dark';
+              root.setAttribute('data-theme', theme);
+              var meta = document.querySelector('meta[name="theme-color"]');
+              var colors = document.querySelector('meta[name="color-scheme"]');
+              if (meta) meta.setAttribute('content', dark ? '#121b34' : '#1a2854');
+              if (colors) colors.setAttribute('content', theme);
+              var toggle = document.getElementById('theme-toggle');
+              var label = document.getElementById('theme-label');
+              var icon = document.getElementById('theme-icon');
+              var text = german
+                ? (dark ? 'Heller Modus' : 'Dunkler Modus')
+                : (dark ? 'Light mode' : 'Dark mode');
+              if (toggle) {
+                toggle.setAttribute('aria-pressed', String(dark));
+                toggle.setAttribute('aria-label', german
+                  ? (dark ? 'Zum hellen Modus wechseln' : 'Zum dunklen Modus wechseln')
+                  : (dark ? 'Switch to light mode' : 'Switch to dark mode'));
+                toggle.title = text;
+              }
+              if (label) label.textContent = text;
+              if (icon) icon.textContent = dark ? '☀' : '☾';
+            }
+            function sync() {
+              apply(saved() || (media && media.matches ? 'dark' : 'light'));
+            }
+            // Apply before the stylesheet and body render, to avoid a theme flash.
+            sync();
+            function bind() {
+              var toggle = document.getElementById('theme-toggle');
+              if (toggle) toggle.addEventListener('click', function () {
+                var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                sessionChoice = next;
+                try { localStorage.setItem(key, next); }
+                catch (e) { storageUnavailable = true; }
+                apply(next);
+              });
+              sync();
+            }
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind, {once:true});
+            else bind();
+            // Sync open tabs and the embedded 30-minute player.
+            window.addEventListener('storage', function (e) { if (e.key === key || e.key === null) sync(); });
+            window.addEventListener('pageshow', sync);
+            window.addEventListener('focus', sync);
+            if (media) {
+              if (media.addEventListener) media.addEventListener('change', sync);
+              else if (media.addListener) media.addListener(sync);
+            }
+          })();
+          ''', encoding='utf-8')
+          Path('assets/wortflip-theme.css').write_text(r'''/* WortFlip universal theme v1. Keep all original layout and activity styles. */
+          @media screen {
+            html[data-theme="light"] { color-scheme: light; }
+            html[data-theme="dark"] {
+              color-scheme: dark;
+              --wf-bg: #0d1526;
+              --wf-panel: #142137;
+              --wf-surface: #1b2b44;
+              --wf-input: #192a43;
+              --wf-line: #435674;
+              --wf-text: #e9f1ff;
+              --wf-muted: #b6c4d9;
+              --wf-link: #b0d6ff;
+              --wf-green-bg: #193d39;
+              --wf-green-line: #4a9d87;
+              --wf-green: #b1ead4;
+              --wf-gold-bg: #3e3425;
+              --wf-gold: #ffe0a2;
+              --wf-red-bg: #452c3b;
+              --wf-red: #ffc0c9;
+              --wf-violet-bg: #352e55;
+              --wf-violet: #dfd0ff;
+            }
+
+            /* Same button behavior as the home page; suitable for each page header. */
+            html:not([data-wortflip-page="home"]) #theme-toggle {
+              display:inline-flex; align-items:center; justify-content:center;
+              gap:6px; width:auto; margin:0; padding:8px 11px;
+              background:#e8effb; border:1px solid #b7c8e1;
+              color:#233b63; border-radius:10px; white-space:nowrap; line-height:1.3;
+              font:600 13px/1.3 system-ui, sans-serif; cursor:pointer;
+            }
+            html:not([data-wortflip-page="home"])[data-theme="dark"] #theme-toggle {
+              background:#253750; border-color:#587195; color:#e7edff;
+            }
+            html:not([data-wortflip-page="home"]) header #theme-toggle {
+              background:#ffffff20; border-color:#ffffff60; color:#fff;
+            }
+            html:not([data-wortflip-page="home"]) #theme-toggle:hover { filter:brightness(1.13); }
+            html:not([data-wortflip-page="home"]) #theme-toggle:focus-visible { outline:3px solid #e6a826; outline-offset:3px; }
+            html[data-wortflip-page="listening"] .top { flex-wrap:wrap; }
+
+            /* Keep the existing home appearance, including recently added exam links. */
+            html[data-wortflip-page="home"][data-theme="dark"] :is(#berlin-b1-lesen-link,#berlin-b1-speaking-writing-link,#berlin-b1-booster-link,#b1-exam-only-trainer) {
+              background:#1b344a!important; color:var(--wf-text)!important; border-color:#476582!important;
+            }
+            html[data-wortflip-page="home"][data-theme="dark"] :is(#berlin-b1-lesen-link,#berlin-b1-speaking-writing-link,#berlin-b1-booster-link,#b1-exam-only-trainer) a {
+              color:var(--wf-link)!important;
+            }
+
+            /* The three originally light-only B1 pages. */
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) {
+              --bg:var(--wf-bg); --paper:var(--wf-panel); --white:var(--wf-panel);
+              --ink:var(--wf-text); --soft:var(--wf-muted); --sub:var(--wf-muted);
+              --line:var(--wf-line); --accent:var(--wf-link); --mint:var(--wf-green);
+              --gold:var(--wf-gold-bg); --gold-ink:var(--wf-gold);
+              --cream:var(--wf-gold-bg); --shadow:0 12px 30px #030a1b66;
+              background:var(--wf-bg); color:var(--wf-text);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) body {
+              background:var(--wf-bg); color:var(--wf-text);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) main a {
+              color:var(--wf-link);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.section,.box,.panel) {
+              background:var(--wf-panel); border-color:var(--wf-line); box-shadow:0 12px 30px #030a1b66;
+            }
+            /* Speaking and booster nest invisible tabs in a box; do not alter display. */
+            html[data-theme="dark"][data-wortflip-page="speaking"] .panel {
+              background:transparent; box-shadow:none;
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.tab,.btn,.choice,.options label,.helper-tiles a,.examrow>a) {
+              background:var(--wf-surface); color:var(--wf-text); border-color:var(--wf-line);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.tab[aria-selected="true"],.btn.primary,.btn.blue) {
+              background:#315f91; color:#fff; border-color:#78a9dc;
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) .btn:hover:not(:disabled) {
+              filter:brightness(1.13);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.btn.green,.btn.correct,.choice.correct,.options label:has(input:checked)) {
+              background:var(--wf-green-bg); color:var(--wf-green); border-color:var(--wf-green-line);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.btn.warn,.btn.gold,.btn.weak,.menu-note,.pill.gold) {
+              background:var(--wf-gold-bg); color:var(--wf-gold); border-color:#927945;
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.choice.incorrect,.feedback.bad,.timing.low) {
+              color:var(--wf-red);
+            }
+            html[data-theme="dark"][data-wortflip-page="booster"] .choice.incorrect {
+              background:var(--wf-red-bg); border-color:#c87787;
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.input,.field,.control select,.control input,.textarea,.writingarea,.speakingnote) {
+              background:var(--wf-input); color:var(--wf-text); border-color:var(--wf-line);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(input,textarea)::placeholder {
+              color:#9daccc; opacity:1;
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.fields label,.control,.guide,.help,.hint,.fliphint,.subtle-en,.empty,.kbd,.foot,.footer,footer,.tiny,.number,.lead,.flipcard .trans,.topicrow small,.quiz-expl) {
+              color:var(--wf-muted);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.mini,.practice,.quiz-card,.topicrow,.speakingtext,.audio-box,.write-prompt,.textcard,.photochoice) {
+              background:var(--wf-surface); color:var(--wf-text); border-color:var(--wf-line);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.flashcard,.flash,.flipcard) {
+              background:linear-gradient(145deg,#222f4e,#17243c); color:var(--wf-text); border-color:#61688e;
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"]) :is(.flashcard.flipped,.flash.revealed) {
+              background:linear-gradient(145deg,#21443f,#182e35); border-color:#65a896;
+            }
+            html[data-theme="dark"][data-wortflip-page="exam"] .picture {
+              background:radial-gradient(circle,#33455d,#25314b); border-color:var(--wf-line);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.example,.model,.answer) {
+              background:var(--wf-green-bg); color:var(--wf-text); border-color:var(--wf-green-line);
+            }
+            html[data-theme="dark"][data-wortflip-page="exam"] .flipcard .example {
+              background:transparent; color:var(--wf-text);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.example .en,.example .english,.model .english,.flipcard .topic,.flipcard .tap,.feedback.good,.feedback:not(.bad)) {
+              color:var(--wf-green);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.lang-pill,.pill:not(.gold)) {
+              background:var(--wf-green-bg); color:var(--wf-green); border-color:var(--wf-green-line);
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.badge-count,.rule,.call) {
+              background:var(--wf-violet-bg); color:var(--wf-violet); border-color:#8578ac;
+            }
+            html[data-theme="dark"]:is([data-wortflip-page="speaking"],[data-wortflip-page="booster"],[data-wortflip-page="exam"]) :is(.progress,.progressline) { background:#34445f; }
+            html[data-theme="dark"][data-wortflip-page="speaking"] .timing:not(.low) { color:var(--wf-link); }
+            html[data-theme="dark"][data-wortflip-page="speaking"] .photochoice[aria-pressed="true"] { border-color:#77d6bd; }
+            html[data-theme="dark"][data-wortflip-page="exam"] .quiz-expl strong { color:var(--wf-text); }
+            html[data-theme="dark"][data-wortflip-page="exam"] .actionbar .stat {
+              background:var(--wf-surface)!important; color:var(--wf-text)!important; border-color:var(--wf-line);
+            }
+            html[data-theme="dark"][data-wortflip-page="exam"] #wordcount { color:var(--wf-text)!important; }
+
+            /* 30-minute player: originally dark-only. */
+            html[data-wortflip-page="listening"][data-theme="light"] { background:#f4f6fb; color:#172944; }
+            html[data-wortflip-page="listening"][data-theme="light"] body { background:radial-gradient(circle at 50% 0%,#e0e9fb 0%,#f4f6fb 430px); }
+            html[data-wortflip-page="listening"][data-theme="light"] body.wortflip-embedded { background:transparent!important; }
+            html[data-wortflip-page="listening"][data-theme="light"] .panel { background:#fff; border-color:#cbd9ed; box-shadow:0 12px 36px #26355712; }
+            html[data-wortflip-page="listening"][data-theme="light"] :is(label,.intro,#status,.note,.rate-info) { color:#415675; }
+            html[data-wortflip-page="listening"][data-theme="light"] :is(a,.mini,h1 span) { color:#5340a6; }
+            html[data-wortflip-page="listening"][data-theme="light"] select { background:#fff; color:#172944; border-color:#a6bad2; }
+            html[data-wortflip-page="listening"][data-theme="light"] button:not(#theme-toggle) { background:#5b4ab3; color:white; }
+            html[data-wortflip-page="listening"][data-theme="light"] #refresh-voices { background:#dce7f5; color:#243b5c; }
+            html[data-wortflip-page="listening"][data-theme="light"] .check input { accent-color:#5948b1; }
+
+            /* Reading trainer: originally dark-only. */
+            html[data-wortflip-page="reading"][data-theme="light"] {
+              --bg:#f4f6fb; --paper:#fff; --paper2:#edf2fa; --line:#b8c8dd; --ink:#172944;
+              --muted:#4b617c; --accent:#176a59; --accent2:#5343a2; --danger:#a4384d;
+              background:var(--bg); color:var(--ink);
+            }
+            html[data-wortflip-page="reading"][data-theme="light"] body { background:linear-gradient(180deg,#e1e9fa 0,#f4f6fb 400px); }
+            html[data-wortflip-page="reading"][data-theme="light"] .tag { color:#3e5475; border-color:#adbed6; }
+            html[data-wortflip-page="reading"][data-theme="light"] .tab[aria-selected="true"] { background:#d6f0e9; border-color:#72ad9c; color:#16493e; }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.toolbar select,.lesen-audio-bar select,.btn) { background:#edf2fa; border-color:#b4c5dc; color:var(--ink); }
+            html[data-wortflip-page="reading"][data-theme="light"] .btn-primary { background:#d5eee4; border-color:#78b39f; color:#155547; }
+            html[data-wortflip-page="reading"][data-theme="light"] .btn-danger { background:#fce5ea; border-color:#cc8d9b; color:#8d3346; }
+            html[data-wortflip-page="reading"][data-theme="light"] .progress { background:#dde6f2; }
+            html[data-wortflip-page="reading"][data-theme="light"] .progress div { background:#218a70; }
+            html[data-wortflip-page="reading"][data-theme="light"] .flashcard { background:linear-gradient(140deg,#edf0ff,#fafbff); border-color:#a7a5d6; }
+            html[data-wortflip-page="reading"][data-theme="light"] .flashcard.flipped { background:linear-gradient(140deg,#d9f4eb,#f8fffc); border-color:#87bcae; }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.flash-hint,.lesen-audio-bar label,.lesen-audio-status) { color:var(--muted); }
+            html[data-wortflip-page="reading"][data-theme="light"] .answerbox b { color:#176a59; }
+            html[data-wortflip-page="reading"][data-theme="light"] .note { background:#f0ebfb; color:#4e3e76; border-color:#a395d8; }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.reading-set h3,.opt-head) { color:var(--ink); }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.task,.situation,.option,.choice,.timer,.step) {
+              background:#f1f5fb; color:var(--ink); border-color:#bbcbe1;
+            }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.option:has(input:checked),.choice:has(input:checked)) {
+              background:#d9f1e9; border-color:#65a692; outline-color:#65a692;
+            }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.option input,.choice input) { accent-color:#187965; }
+            html[data-wortflip-page="reading"][data-theme="light"] .article { background:#f8fafc; color:#172944; }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.question,footer) { border-color:#cbd8e8; }
+            html[data-wortflip-page="reading"][data-theme="light"] :is(.feedback,.result) { background:#e0f3eb; border-color:#82b5a2; color:#1e594b; }
+            html[data-wortflip-page="reading"][data-theme="light"] .feedback.bad { background:#fbe9ed; border-color:#c590a0; color:#82384a; }
+            html[data-wortflip-page="reading"][data-theme="light"] .timer.warning { color:#a45a1f; }
+            html[data-wortflip-page="reading"][data-theme="light"] .lesen-audio-bar button { background:#d8f0e8; color:#155547; border-color:#80b5a3; }
+            html[data-wortflip-page="reading"][data-theme="light"] .lesen-audio-bar button:hover { background:#bde8d9; }
+            html[data-wortflip-page="reading"][data-theme="dark"] .article { background:#202f49; color:#e9f1ff; }
+            html[data-wortflip-page="reading"][data-theme="dark"] .article strong { color:#fff; }
+          }
+          @media print {
+            html:not([data-wortflip-page="home"]) #theme-toggle { display:none!important; }
+          }
+          ''', encoding='utf-8')
+
+          from pathlib import Path
+          import re
+          from html.parser import HTMLParser
+
+          PAGES = {
+              "index.html": ("home", None),
+              "listening/30-minute.html": ("listening", 'class="top"'),
+              "listening/b1-exam-test-trainer.html": ("exam", None),
+              "listening/berlin-b1-booster.html": ("booster", 'class="nav"'),
+              "listening/berlin-b1-lesen.html": ("reading", 'class="top"'),
+              "listening/berlin-b1-sprechen-schreiben.html": ("speaking", 'class="headnav"'),
+          }
+          MARKER = 'data-wortflip-page='
+          SCRIPT_PATTERN = re.compile(r'<script\b[^>]*>[\s\S]*?</script\s*>', re.I)
+          TOGGLE = ('<button type="button" id="theme-toggle" aria-pressed="false" '
+                    'aria-label="Switch to dark mode"><span id="theme-icon" aria-hidden="true">☾</span> '
+                    '<span id="theme-label">Dark mode</span></button>')
+          def require(condition, message):
+              if not condition:
+                  raise RuntimeError(message)
+
+          class ThemeCheck(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.ids = {}
+                  self.scripts = []
+                  self.styles = []
+                  self.page = None
+              def handle_starttag(self, tag, attrs):
+                  d = dict(attrs)
+                  if 'id' in d:
+                      self.ids[d['id']] = self.ids.get(d['id'], 0) + 1
+                  if tag == 'html': self.page = d.get("data-wortflip-page")
+                  if tag == 'script': self.scripts.append(d.get('src', ''))
+                  if tag == 'link' and d.get('rel') == 'stylesheet': self.styles.append(d.get('href', ''))
+
+          def patch_html(path, kind, nav):
+              html = path.read_text(encoding="utf-8")
+              relative = './assets/' if kind == 'home' else '../assets/'
+              if MARKER not in html:
+                  # Keep the home button and its original visual CSS, but consolidate the two
+                  # old home-only theme scripts into the shared external file.
+                  if kind == 'home':
+                      old_scripts = [m.group() for m in SCRIPT_PATTERN.finditer(html)
+                                     if 'wortspiel-ui-theme' in m.group()
+                                     and "data-theme" in m.group()]
+                      require(len(old_scripts) == 2, f"{path}: expected two original home theme scripts")
+                      for script in old_scripts:
+                          html = html.replace(script, '', 1)
+                  else:
+                      require('id="theme-toggle"' not in html, f"{path}: unexpected existing theme button")
+                      # Insert the toggle into each existing top navigation, not into exercises.
+                      if nav:
+                          pattern = re.compile(r'(<div\s+' + re.escape(nav) + r'[^>]*>)([\s\S]*?)(</div>)', re.I)
+                          html, n = pattern.subn(lambda m: m.group(1)+m.group(2)+TOGGLE+m.group(3), html, count=1)
+                      else:
+                          pattern = re.compile(r'(<header\b[^>]*>\s*<a\b[^>]*>[\s\S]*?</a>)', re.I)
+                          html, n = pattern.subn(lambda m: m.group(1)+' '+TOGGLE, html, count=1)
+                      require(n == 1, f"{path}: cannot locate header navigation")
+
+                  html, n = re.subn(r'<html\b', '<html data-wortflip-page="'+kind+'"', html, count=1, flags=re.I)
+                  require(n == 1, f"{path}: missing html root")
+                  # Synchronous head initialization happens before any stylesheet/body renders.
+                  pattern = r'(<meta\b[^>]*name=["\']theme-color["\'][^>]*>)'
+                  html, n = re.subn(pattern, lambda m: m.group(1)+'\n<script src="'+relative+'wortflip-theme.js"></script>',html,count=1,flags=re.I)
+                  require(n == 1, f"{path}: missing theme-color meta tag")
+                  html, n = re.subn(r'</head\s*>', '<link rel="stylesheet" href="'+relative+'wortflip-theme.css">\n</head>', html, count=1, flags=re.I)
+                  require(n == 1, f"{path}: missing closing head")
+                  path.write_text(html, encoding="utf-8")
+              check = ThemeCheck()
+              check.feed(html)
+              require(check.page == kind, f"{path}: wrong page theme marker")
+              for id in ('theme-toggle','theme-icon','theme-label'):
+                  require(check.ids.get(id) == 1, f"{path}: invalid count for {id}")
+              require(check.scripts.count(relative+'wortflip-theme.js') == 1, f"{path}: missing or duplicate shared theme script")
+              require(check.styles.count(relative+'wortflip-theme.css') == 1, f"{path}: missing or duplicate shared stylesheet")
+              print(f"Verified theme on {path}")
+
+          for filename, (kind,nav) in PAGES.items():
+              patch_html(Path(filename),kind,nav)
+
+          # Invalidate the app cache and make the common theme assets available offline.
+          sw_path = Path("sw.js")
+          sw = sw_path.read_text(encoding="utf-8")
+          match = re.search(r"(?m)^(const CACHE_NAME\s*=\s*')([^']+)(';)$",sw)
+          require(bool(match),"Unexpected service-worker cache definition")
+          suffix = '-universal-theme-v1'
+          if suffix not in match.group(2):
+              sw = sw[:match.start(2)] + match.group(2)+suffix + sw[match.end(2):]
+          for asset in ('./assets/wortflip-theme.js','./assets/wortflip-theme.css'):
+              if "'"+asset+"'" not in sw:
+                  sw,n = re.subn(r"(const ASSETS\s*=\s*\[)",lambda m:m.group(1)+"\n  '"+asset+"',",sw,count=1)
+                  require(n==1,"Unexpected service-worker precache definition")
+          sw_path.write_text(sw, encoding="utf-8")
+          print("Verified service-worker cache and offline theme assets.")
+          PY
+
+      - name: Verify syntax and safe changes
+        run: |
+          node --check assets/wortflip-theme.js
+          node --check sw.js
+          git diff --check
+          git status --short
+
+      - name: Commit and push theme upgrade
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- index.html sw.js assets/wortflip-theme.js assets/wortflip-theme.css             listening/30-minute.html listening/b1-exam-test-trainer.html             listening/berlin-b1-booster.html listening/berlin-b1-lesen.html             listening/berlin-b1-sprechen-schreiben.html
+          if git diff --cached --quiet; then
+            echo 'Universal theme is already installed.'
+          else
+            git diff --cached --check
+            git commit -m 'Install consistent WortFlip light and dark mode'
+            git push origin main
+          fi
